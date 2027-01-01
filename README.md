@@ -1,1 +1,17 @@
 # pelotao
+
+    python build.py      # builds dist/index.html, which opens straight in a browser
+
+- `src/page.html`: the site
+- `data/*.json`: all the data
+- `update.py`: daily data update (checks only, for now)
+- `.github/workflows/daily.yml`: runs daily at 00:17 Lisbon time and on every push
+
+## Putting it online
+1. Create a new public repository on GitHub and upload these files, keeping the `.github` folder.
+2. In the repository: Settings > Pages > Source: **GitHub Actions**.
+3. Actions tab > "Update and deploy" > Run workflow.
+
+## Before publishing
+Check reuse rights. Route profiles come partly from cyclingstage.com files and graphics,
+which have no stated reuse licence.

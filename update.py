@@ -31,7 +31,7 @@ class Tables(HTMLParser):
                 self.skip += 1
             return
         if tag == "table":
-            self.stack.append({"title": self.heading, "rows": []})
+            self.stack.append({"title": self.heading, "section": self.heading, "rows": []})
         elif tag == "tr" and self.stack:
             self.stack[-1]["rows"].append([])
         elif tag in ("td", "th", "caption", "h2", "h3", "h4"):
@@ -82,7 +82,7 @@ def ranking(table):
         name = re.sub(r"\(\s*[A-Z]{3}\s*\)", "", r[rider]).strip(" *†‡#")
         time_ = r[-1].replace("'", "′").replace('"', "″")
         out.append({"pos": int(r[0].rstrip(".")), "name": name, "nat": m[1] if m else "",
-                    "team": r[team], "gap": re.sub(r"^\+\s*", "+", time_)})
+                    "team": r[team], "gap": re.sub(r"′(?=\d)", "′ ", re.sub(r"^\+\s*", "+", time_))})
     return out
 
 
@@ -91,6 +91,9 @@ def parse(html, last_stage=None):
     found = {"stages": {}, "gc": None, "jerseys": {}}
     for t in tables(html):
         title, rows = t["title"].lower(), ranking(t)
+        # standings copied in from another page are all captioned "Result"; the heading says which is which
+        if title.strip() == "result" and "classification" in t["section"].lower():
+            title = t["section"].lower()
         if not rows:
             continue
         rows = [r for r in rows if r["pos"] <= 10]
@@ -160,7 +163,8 @@ class Store:
         for name in ("races", "riders", "stages", "wikipedia"):
             self.raw[name] = (folder / f"{name}.json").read_text(encoding="utf-8")
             setattr(self, name, json.loads(self.raw[name]))
-        self.known = {fold(r["name"]): key for key, r in self.riders.items()}
+        self.known = {fold(n): key for key, r in self.riders.items() for n in [r["name"], *r.get("aka", [])]}
+        self.notes = []
 
     def save(self):
         for name in ("races", "riders", "stages"):
@@ -179,6 +183,12 @@ class Store:
             key = self.known.get(fold(r["name"]))
             if not key:
                 key = rider_id(r["name"])
+                surname, initial = fold(r["name"].split()[-1]), fold(r["name"])[:1]
+                like = [x["name"] for x in self.riders.values()
+                        if fold(x["name"].split()[-1]) == surname and fold(x["name"])[:1] == initial]
+                if like:
+                    self.notes.append(f"new rider {r['name']} may be the same person as {', '.join(like)}: "
+                                      "if so, add it to that rider's \"aka\" list in riders.json")
                 self.riders[key] = {"name": r["name"], "nat": r["nat"], "source": "Wikipedia", "sourceUrl": url,
                                     "status": "to verify", "checked": today}
                 self.known[fold(r["name"])] = key
@@ -187,8 +197,8 @@ class Store:
 
 
 def pages(store, key, year):
-    base = f"{year}_{store.wikipedia[key]}"
-    titles = [base]
+    base = f"{year}_{store.wikipedia[key]}"  # a list holds other names the article may have
+    titles = [base] if isinstance(store.wikipedia[key], str) else [f"{year}_{name}" for name in store.wikipedia[key]]
     if key in GRAND_TOURS:
         titles += [f"{base},_Stage_{a}_to_Stage_{b}" for a, b in ((1, 11), (12, 21))]
     return titles
@@ -283,7 +293,7 @@ def update(store, today, fetch=fetch):
                          and not (s.get("result") or s.get("teamResult"))]
                 if empty:
                     skipped.append(f"{race['name']} {year}: no result for stage {', '.join(map(str, sorted(empty)))}")
-    return saved, skipped
+    return saved, skipped + store.notes
 
 
 def backtest(store, year, fetch=fetch):
@@ -302,8 +312,8 @@ def backtest(store, year, fetch=fetch):
             pairs.append(("final", edition["gc"], found["gc"]))
         for label, mine, theirs in pairs:
             total += 1
-            names = [fold(store.riders[r["rider"]]["name"]) for r in mine if r.get("rider")]
-            if theirs and [fold(r["name"]) for r in theirs][:len(names)] == names:
+            ids = [r["rider"] for r in mine if r.get("rider")]  # team time trials have none
+            if theirs is not None and [store.known.get(fold(r["name"])) for r in theirs][:len(ids)] == ids:
                 same += 1
             else:
                 print(f"DIFFERS {race['name']} {label}: {'not found' if not theirs else 'order or names differ'}")

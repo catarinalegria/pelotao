@@ -70,6 +70,17 @@ class Tests(unittest.TestCase):
         self.run_on(table("Stage 1 Result", RIDERS[::-1]), 21)
         self.assertEqual(json.dumps(self.store.stages), before)
 
+    def test_other_spelling_and_result_captions(self):
+        self.store.known[u.fold("Ridr A")] = "r-rider-a"  # an "aka" entry
+        points = '<h3>Points classification</h3>' + table("Result", ["Ridr A"] + RIDERS[1:])
+        saved, _ = self.run_on(PAGE.split(table("Final points classification (1–10)"))[0] + points, 21)
+        self.assertEqual(self.store.races["c-x"]["editions"]["2027"]["jerseys"], [{"title": "Points", "rider": "r-rider-a"}])
+        self.assertEqual(len(self.store.riders), 10)
+
+    def test_flags_possible_duplicate(self):
+        _, notes = self.run_on(table("Stage 1 Result", ["Roberto A"] + RIDERS[1:]), 20)
+        self.assertTrue(any("may be the same person as Rider A" in n for n in notes), notes)
+
     def test_missing_page_and_errors(self):
         self.assertEqual(self.run_on(None, 20), ([], []))
 

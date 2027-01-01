@@ -294,7 +294,7 @@ footer.wrap{max-width:none;background:var(--k1);color:var(--t1);border:0!importa
 <script>
 const L=s=>s.split(';').map(x=>x.split(','));
 // ---- data: every fact on the site comes from the tables (built-in copy first, then the live database)
-let PROF,PAST,LIVE,ALGNEXT,T,Y,NAT,ENTRIES,CAL,TDF,TGAIN,TFAV,TRES,SURE,FAVS,NEWS,MOVES,SQUADS,SOURCED,ELE,CLIMBS,GAIN,TRACED,ALM,CONTENDERS,TDF_ENTRIES,HASRES,R;
+let PROF,PAST,LIVE,ALGNEXT,OFFICIAL,T,Y,NAT,ENTRIES,CAL,TDF,TGAIN,TFAV,TRES,SURE,FAVS,NEWS,MOVES,SQUADS,SOURCED,ELE,CLIMBS,GAIN,TRACED,ALM,CONTENDERS,TDF_ENTRIES,HASRES,R;
 function hydrate(db){
  const P=db.riders,name=id=>id?P[id].name:'',by=(o,f)=>Object.values(o).sort((a,b)=>f(a)-f(b));
  const teams=Object.values(db.teams);
@@ -338,6 +338,9 @@ function hydrate(db){
   d.start=lineups(e.startlist);d.sources=e.sources||[];d.km=e.km;d.dateNote=e.dateNote;
   d.next=stages(key,2027).map(nextStage);
  });
+ // an official startlist replaces the announced riders
+ OFFICIAL=Object.fromEntries(Object.entries(db.races).filter(([,c])=>c.editions[2027]?.startlist_full).map(([k])=>[k,true]));
+ if(OFFICIAL['c-tour-de-france'])SURE=TDF_ENTRIES.flatMap(([,l])=>l.map(r=>r[0]));
  ALGNEXT={y:{},start:ENTRIES,sources:[],next:stages('algarve',2027).map(nextStage)};
  // 2027 results, as the daily update adds them (a race can be part-way through)
  LIVE={};
@@ -528,12 +531,12 @@ function tdf(){
  const results=past&&`<section id="results" style="padding-top:0"><div class="cols"><div><h2>Stage ${stage} result</h2><table><thead><tr><th>Pos</th><th>${ttt?'Team':'Rider'}</th><th class="r">Time</th></tr></thead><tbody>${rows.map(([n,t,g],i)=>`<tr><td>${i+1}</td><td>${ttt?`<b>${t}</b>`:`${link(n)}<span class="sub">${t}</span>`}</td><td class="r">${g}</td></tr>`).join('')}</tbody></table></div>
  <div><h2>Final overall</h2><table><thead><tr><th>Pos</th><th>Rider</th><th class="r">Time</th></tr></thead><tbody>${TDF.gc.map(([n,t,g],i)=>`<tr><td>${i+1}</td><td>${link(n)}<span class="sub">${t}</span></td><td class="r">${g}</td></tr>`).join('')}</tbody></table></div></div>
  <p class="note">Source: ${src('https://en.wikipedia.org/wiki/2026_Tour_de_France','Wikipedia, 2026 Tour de France')} and its stage pages. Team classification: Lidl–Trek.</p></section>`;
- const starters=`<section id="start"><div class="proftop"><h2>Contenders</h2><span class="note">Announced plans, not an official startlist</span></div>
+ const starters=`<section id="start"><div class="proftop"><h2>${OFFICIAL['c-tour-de-france']?'Startlist':'Contenders'}</h2><span class="note">${OFFICIAL['c-tour-de-france']?'':'Announced plans, not an official startlist'}</span></div>
  <div class="lineups">${TDF_ENTRIES.map(([t,l])=>lineup(t,l)).join('')}</div>
- <p class="note" style="margin-top:20px">Sources: ${src('https://www.domestiquecycling.com/en/news/giro-tour-or-vuelta-the-early-grand-tour-plans-for-2027s-gc-contenders/','Domestique')}, ${src(TOPC[1],'TopCycling')}. Route: ${src('https://en.wikipedia.org/wiki/2027_Tour_de_France','Wikipedia, 2027 Tour de France')}.</p></section>`;
+ <p class="note" style="margin-top:20px">Sources: ${OFFICIAL['c-tour-de-france']?src('https://en.wikipedia.org/wiki/List_of_teams_and_cyclists_in_the_2027_Tour_de_France','Wikipedia, riders'):`${src('https://www.domestiquecycling.com/en/news/giro-tour-or-vuelta-the-early-grand-tour-plans-for-2027s-gc-contenders/','Domestique')}, ${src(TOPC[1],'TopCycling')}`}. Route: ${src('https://en.wikipedia.org/wiki/2027_Tour_de_France','Wikipedia, 2027 Tour de France')}.</p></section>`;
  return `<div class="band"><div class="wrap"><div><p class="crumb"><a href="#races">Races</a> / Tour de France</p><p class="rtag">${raceTag(CAL.find(c=>c.name==='Tour de France'))}<span>UCI WorldTour, Grand Tour</span></p><h1>Tour de France</h1></div>
  <div class="facts"><div><b>2–25 Jul</b>2027, from Edinburgh to Paris</div><div><b>${days>0?days:'—'}</b>${days>0?'days to go':'race dates reached'}</div></div></div></div>
- <div class="tabs"><div class="wrap">${[2027,2026,2025].map(y=>`<button class="pill" data-y="${y}" aria-pressed="${y===year}">${y}</button>`).join('')}<span style="margin-left:auto"></span>${[['stages','Stages'],past?['results','Results']:['start','Contenders']].map(([i,l])=>`<button data-go="${i}">${l}</button>`).join('')}</div></div>
+ <div class="tabs"><div class="wrap">${[2027,2026,2025].map(y=>`<button class="pill" data-y="${y}" aria-pressed="${y===year}">${y}</button>`).join('')}<span style="margin-left:auto"></span>${[['stages','Stages'],past?['results','Results']:['start',OFFICIAL['c-tour-de-france']?'Startlist':'Contenders']].map(([i,l])=>`<button data-go="${i}">${l}</button>`).join('')}</div></div>
  <div class="wrap"><section id="stages">${past?leaders(TDF.gc[0]?.[0],TDF.jer):''}<h2>Stages</h2><div class="stages">${cards}</div>${past?'':stageFavs()}${info}</section>${past?results:starters}</div>`;
 }
 const sur=n=>n.slice(n.indexOf(' ')+1);
@@ -572,9 +575,9 @@ function raced(c){
   const note=x?`${one||!x.km?'':x.km+' km, '}${x.name||'Route TBD'}. Route: ${ext(x.src[1],x.src[0])}. ${x.src[0]==='Wikipedia'?'':'Type is our reading of the route. '}${about()}`:PROF[pid(stage-1)]?about():`The organiser has not announced the 2027 route yet.`;
   const n=d.start.reduce((a,[,l])=>a+l.length,0);
   body=`${wrapStages(cards)}${fav}${prof(note)}</section>
-  <section id="start"><div class="proftop"><h2>Startlist</h2><span class="note">${d.start.length} ${d.start.length===1?'team':'teams'} and ${n} ${n===1?'rider':'riders'} confirmed so far</span></div>
-  <div class="lineups">${[...d.start,['Other teams',[]]].map(([t,l])=>lineup(t,l)).join('')}</div>
-  ${d.sources.length?`<p class="note" style="margin-top:20px">Sources: ${d.sources.map(([n,u])=>ext(u,n)).join(', ')}, checked 29 December 2026.</p>`:''}</section>`;
+  <section id="start"><div class="proftop"><h2>Startlist</h2><span class="note">${d.start.length} ${d.start.length===1?'team':'teams'} and ${n} ${n===1?'rider':'riders'}${OFFICIAL[c.key]?'':' confirmed so far'}</span></div>
+  <div class="lineups">${[...d.start,...(OFFICIAL[c.key]?[]:[['Other teams',[]]])].map(([t,l])=>lineup(t,l)).join('')}</div>
+  ${d.sources.length?`<p class="note" style="margin-top:20px">Sources: ${d.sources.map(([n,u])=>ext(u,n)).join(', ')}, ${OFFICIAL[c.key]?'official startlist':'checked 29 December 2026'}.</p>`:''}</section>`;
  }else{
   const tbl=rows=>`<table><thead><tr><th>Pos</th><th>Rider</th><th class="r">Time</th></tr></thead><tbody>${rows.map(([n,t,g],i)=>`<tr><td>${i+1}</td><td>${link(n)}<span class="sub">${t}</span></td><td class="r">${g}</td></tr>`).join('')}</tbody></table>`;
   const ttt=rows=>`<table><thead><tr><th>Pos</th><th>Team</th><th class="r">Time</th></tr></thead><tbody>${rows.map((r,i)=>`<tr><td>${i+1}</td><td>${r.team}<span class="sub">Team time trial</span></td><td class="r">${r.time||r.gap}</td></tr>`).join('')}</tbody></table>`;

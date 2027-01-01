@@ -19,6 +19,7 @@ def store(tmp):
         "riders": {u.rider_id(n): {"name": n} for n in RIDERS},
         "stages": {},
         "wikipedia": {"c-x": "X_Race"},
+        "teams": {},
     }
     data["news"] = {"n1": {"title": "Old", "sourceUrl": "https://x/old", "order": 0}}
     for name, value in data.items():
@@ -125,6 +126,25 @@ class Tests(unittest.TestCase):
         self.assertEqual([n["title"] for n in self.store.news.values()], ["Longname Rider wins", "Old"])
         self.assertEqual(u.news(self.store, day, lambda url: feed), ([], []))
         self.assertIn("could not read", u.news(self.store, day, lambda url: b"<html>")[1][0])
+
+    def test_grand_tour_startlist(self):
+        key = "c-tour-de-france"
+        self.store.races[key] = {"name": "Tour", "editions": {"2027": {"from": "07-02", "to": "07-25", "startlist": []}}}
+        self.store.wikipedia[key] = "Tour_de_France"
+        names = [f"Start Rider{i}" for i in range(184)]
+        self.store.known.update({u.fold(n): u.rider_id(n) for n in names[:60]})
+        self.store.riders.update({u.rider_id(n): {"name": n} for n in names[:60]})
+        row = lambda i: f"<tr><td>{i + 1}</td><td>{names[i]} ‡</td><td><img> Portugal</td><td>Team {i // 8}</td></tr>"
+        page = lambda count: "<table><caption>By starting number</caption><tr><th>No.</th><th>Name</th><th>Nationality</th><th>Team</th></tr>" + "".join(map(row, range(count))) + "</table>"
+        day = datetime.date(2027, 6, 25)
+        self.assertEqual(u.startlists(self.store, datetime.date(2027, 5, 1), lambda t: page(184)), ([], []))
+        self.assertIn("incomplete", u.startlists(self.store, day, lambda t: page(40))[1][0])
+        saved, _ = u.startlists(self.store, day, lambda t: page(184))
+        self.assertEqual(saved, ["Tour 2027 startlist (184 riders)"])
+        edition = self.store.races[key]["editions"]["2027"]
+        self.assertEqual((len(edition["startlist"]), edition["startlist_full"]), (23, True))
+        self.assertEqual(self.store.riders["r-start-rider100"]["nat"], "POR")
+        self.assertEqual(u.startlists(self.store, day, lambda t: page(184)), ([], []))
 
 
 if __name__ == "__main__":

@@ -1,4 +1,4 @@
-"""Daily data update: results and announced routes from Wikipedia, headlines from Cyclingnews.
+"""Daily data update: results, announced routes and Grand Tour startlists from Wikipedia, headlines from Cyclingnews.
 
 Typed-in data is completed, never replaced. A results table is saved only if it
 passes the checks in `check`, otherwise it is reported.
@@ -163,7 +163,7 @@ def fetch(title):
 class Store:
     def __init__(self, folder=DATA):
         self.folder, self.raw = folder, {}
-        for name in ("races", "riders", "stages", "wikipedia", "news"):
+        for name in ("races", "riders", "stages", "wikipedia", "news", "teams"):
             self.raw[name] = (folder / f"{name}.json").read_text(encoding="utf-8")
             setattr(self, name, json.loads(self.raw[name]))
         self.known = {fold(n): key for key, r in self.riders.items() for n in [r["name"], *r.get("aka", [])]}
@@ -337,8 +337,70 @@ def routes(store, today, fetch=fetch):
     return saved, skipped
 
 
+COUNTRIES = dict(pair.split(":") for pair in (
+    "Australia:AUS,Austria:AUT,Belgium:BEL,Canada:CAN,Chile:CHI,Colombia:COL,Croatia:CRO,Czechia:CZE,Czech Republic:CZE,"
+    "Denmark:DEN,Ecuador:ECU,Eritrea:ERI,Estonia:EST,Ethiopia:ETH,France:FRA,Germany:GER,Great Britain:GBR,Guatemala:GUA,"
+    "Hungary:HUN,Ireland:IRL,Israel:ISR,Italy:ITA,Japan:JPN,Kazakhstan:KAZ,Latvia:LAT,Lithuania:LTU,Luxembourg:LUX,Malta:MLT,"
+    "Mexico:MEX,Monaco:MON,Netherlands:NED,New Zealand:NZL,Norway:NOR,Poland:POL,Portugal:POR,Rwanda:RWA,Slovakia:SVK,"
+    "Slovenia:SLO,South Africa:RSA,Spain:ESP,Sweden:SWE,Switzerland:SUI,Ukraine:UKR,United States:USA,Uruguay:URU,"
+    "Uzbekistan:UZB,Venezuela:VEN").split(","))
+
+
+def start_rows(html):
+    """[(team, name, country code)] from a Grand Tour's list of riders."""
+    for table in tables(html):
+        rows = [r for r in table["rows"] if r]
+        head = [c.lower() for c in rows[0]] if rows else []
+        if not {"no.", "name", "nationality", "team"} <= set(head):
+            continue
+        name, nat, team = (head.index(x) for x in ("name", "nationality", "team"))
+        return [(r[team], r[name].strip(" *†‡#"), COUNTRIES.get(r[nat], ""))
+                for r in rows[1:] if len(r) == len(head) and r[0].isdigit() and r[name].strip(" *†‡#") and r[team]]
+    return []
+
+
+def startlists(store, today, fetch=fetch):
+    """The official riders of each Grand Tour, from two weeks before it until the day it starts."""
+    saved, skipped, year, stamp = [], [], today.year, today.isoformat()
+    for key in GRAND_TOURS:
+        race = store.races.get(key)
+        dates = race and span(race, year)
+        if not dates or not dates[0] - datetime.timedelta(days=14) <= today <= dates[0]:
+            continue
+        edition = race["editions"][str(year)]
+        title = f"List_of_teams_and_cyclists_in_the_{year}_{store.wikipedia[key]}"
+        try:
+            html = fetch(title)
+        except Exception as error:
+            skipped.append(f"{race['name']} {year} startlist: could not fetch ({error})")
+            continue
+        if html is None:
+            continue
+        rows = start_rows(html)
+        teams = {}
+        for team, name, nat in rows:
+            teams.setdefault(team, []).append((name, nat))
+        if len(rows) < 150 or len(teams) < 18 or len({fold(r[1]) for r in rows}) != len(rows) \
+                or sum(fold(r[1]) in store.known for r in rows) < 50:
+            skipped.append(f"{race['name']} {year} startlist: the list looks incomplete, not saved")
+            continue
+        url = "https://en.wikipedia.org/wiki/" + urllib.parse.quote(title, safe=",_()'")
+        startlist = []
+        for team, riders in teams.items():
+            ids = store.results([{"name": n, "nat": c, "team": team, "gap": ""} for n, c in riders], url, stamp)
+            startlist.append({"team": team, "riders": [r["rider"] for r in ids]})
+            for (_, nat), r in zip(riders, ids):
+                if nat and not store.riders[r["rider"]].get("nat"):
+                    store.riders[r["rider"]]["nat"] = nat
+        if edition.get("startlist") != startlist:
+            edition.update(startlist=startlist, startlist_full=True, sources=[["Wikipedia", url]], startlist_checked=stamp)
+            saved.append(f"{race['name']} {year} startlist ({len(rows)} riders)")
+    return saved, skipped
+
+
 FEED = "https://www.cyclingnews.com/rss/"
-NOT_ROAD_MEN = re.compile(r"women|femmes|femenin|ladies|cyclo-?cross|gravel|mountain[- ]bike|\bmtb\b|track", re.I)
+NOT_ROAD_MEN = re.compile(r"women|femmes|femenin|ladies|cyclo-?cross|superprestige|x2o|world[- ]cup|gravel|"
+                          r"mountain[- ]bike|\bmtb\b|\btrack\b|cycling-culture|cycling-tech", re.I)
 
 
 def download(url):
@@ -353,8 +415,11 @@ def news(store, today, get=download):
         items = ElementTree.fromstring(get(FEED)).findall(".//item")
     except Exception as error:
         return [], [f"News: could not read the feed ({error})"]
-    names = [fold(r["name"]) for r in store.riders.values()] + [fold(r["name"]) for r in store.races.values()]
+    # a headline counts if it has a rider's full or family name, or a race's or team's name
+    names = [fold(r["name"]) for r in [*store.riders.values(), *store.races.values(), *store.teams.values()]]
     names = [n for n in names if len(n) >= 8]
+    family = {fold(r["name"].split()[-1]) for r in store.riders.values()}
+    family = {n for n in family if len(n) >= 6}
     seen = {n.get("sourceUrl") for n in store.news.values()}
     added = []
     for item in items:
@@ -365,7 +430,7 @@ def news(store, today, get=download):
             continue
         if not title or not link.startswith("https://") or link in seen or NOT_ROAD_MEN.search(title + " " + link):
             continue
-        if not 0 <= (today - when.date()).days <= 3 or not any(n in fold(title) for n in names):
+        if not 0 <= (today - when.date()).days <= 3 or not (any(n in fold(title) for n in names) or family & {fold(w) for w in re.split(r"[\s'’]+", title)}):
             continue
         seen.add(link)
         added.append({"date": f"{when.day} {MONTHS[when.month - 1][:3]}", "year": when.year, "title": title, "text": "",
@@ -497,7 +562,7 @@ def main():
         backtest(store, int(sys.argv[sys.argv.index("--backtest") + 1]))
         return
     today, saved, skipped = datetime.date.today(), [], []
-    for job in (update, routes, news):
+    for job in (update, routes, startlists, news):
         try:
             done, problems = job(store, today)
         except Exception as error:  # one part failing must not stop the others or the site build

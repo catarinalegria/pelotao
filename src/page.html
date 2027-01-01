@@ -288,13 +288,13 @@ footer.wrap{max-width:none;background:var(--k1);color:var(--t1);border:0!importa
   </div>
 </div></header>
 <main id="app"></main>
-<footer class="wrap note" style="padding-block:24px 40px;border-top:1px solid var(--line)">Prototype with partial data, retrieved 27–30 Dec 2026. Results and 2027 WorldTour dates from Wikipedia (Figueira results from Domestique, the last week of the 2026 Vuelta from BikeRaceInfo). Rider news from the race organiser, Maisfutebol, TopCycling and TOUR Magazin. Only the top 10 of each classification is loaded.</footer>
+<footer class="wrap note" style="padding-block:24px 40px;border-top:1px solid var(--line)">Prototype with partial data, retrieved 27–30 Dec 2026. Results and 2027 WorldTour dates from Wikipedia (Figueira results from Domestique, the last week of the 2026 Vuelta from BikeRaceInfo). Headlines from Cyclingnews. Rider news from the race organiser, Maisfutebol, TopCycling and TOUR Magazin. Only the top 10 of each classification is loaded.</footer>
 
 <script type="application/json" id="db">__DATA__</script>
 <script>
 const L=s=>s.split(';').map(x=>x.split(','));
 // ---- data: every fact on the site comes from the tables (built-in copy first, then the live database)
-let PROF,PAST,LIVE,T,Y,NAT,ENTRIES,CAL,TDF,TGAIN,TFAV,TRES,SURE,FAVS,NEWS,MOVES,SQUADS,SOURCED,ELE,CLIMBS,GAIN,TRACED,ALM,CONTENDERS,TDF_ENTRIES,HASRES,R;
+let PROF,PAST,LIVE,ALGNEXT,T,Y,NAT,ENTRIES,CAL,TDF,TGAIN,TFAV,TRES,SURE,FAVS,NEWS,MOVES,SQUADS,SOURCED,ELE,CLIMBS,GAIN,TRACED,ALM,CONTENDERS,TDF_ENTRIES,HASRES,R;
 function hydrate(db){
  const P=db.riders,name=id=>id?P[id].name:'',by=(o,f)=>Object.values(o).sort((a,b)=>f(a)-f(b));
  const teams=Object.values(db.teams);
@@ -326,6 +326,7 @@ function hydrate(db){
  TDF.gc=tour[2026].gc.map(r=>[name(r.rider),r.team,r.gap]);TDF.jer=tour[2026].jerseys.map(j=>[j.title,name(j.rider)]);
  TFAV=stages('c-tour-de-france',2027).map(x=>[x.picks.suits,x.picks.riders.map(name)]);
  PAST={};
+ const nextStage=x=>({n:x.n,date:x.date,name:x.name,km:x.km,type:x.type,suits:x.picks?.suits,picks:x.picks?.riders.map(name),src:[x.source,x.sourceUrl]});
  races.filter(([k])=>k!=='algarve').forEach(([key,c])=>{
   const res=l=>(l||[]).map(r=>[name(r.rider),r.team,r.gap]);
   (key==='c-tour-de-france'?[2025]:[2025,2026]).forEach(y=>{const e=c.editions[y];if(!e||!e.gc)return;
@@ -335,8 +336,9 @@ function hydrate(db){
  });
  Object.entries(PAST).forEach(([key,d])=>{const e=db.races[key].editions[2027];
   d.start=lineups(e.startlist);d.sources=e.sources||[];d.km=e.km;d.dateNote=e.dateNote;
-  d.next=stages(key,2027).filter(x=>x.picks).map(x=>({n:x.n,date:x.date,name:x.name,km:x.km,type:x.type,suits:x.picks.suits,picks:x.picks.riders.map(name),src:[x.source,x.sourceUrl]}));
+  d.next=stages(key,2027).map(nextStage);
  });
+ ALGNEXT={y:{},start:ENTRIES,sources:[],next:stages('algarve',2027).map(nextStage)};
  // 2027 results, as the daily update adds them (a race can be part-way through)
  LIVE={};
  Object.entries(db.races).forEach(([key,c])=>{
@@ -350,7 +352,8 @@ function hydrate(db){
  HASRES=new Set(Object.values(db.stages).filter(s=>s.result&&s.result.length).map(s=>s.race).concat(Object.keys(PAST),Object.keys(LIVE)));
  CLIMBS={};Object.values(db.stages).forEach(s=>{if(s.climbs)CLIMBS[(s.race==='algarve'?'':'t')+s.year+'-'+s.n]=s.climbs});
  ELE={};TRACED=[];PROF={};Object.values(db.profiles).forEach(p=>{ELE[p.key]=p.points;PROF[p.key]=p;if(p.traced)TRACED.push(p.key);if(p.climbs)CLIMBS[p.key]=p.climbs});
- NEWS=by(db.news,n=>n.order).map(n=>[n.date,n.title,n.text,n.source,n.sourceUrl]);
+ const esc=v=>String(v||'').replace(/[&<>"']/g,ch=>'&#'+ch.charCodeAt(0)+';');
+ NEWS=by(db.news,n=>n.order).map(n=>[n.date+' '+(n.year||2026),esc(n.title),esc(n.text),esc(n.source),/^https:/.test(n.sourceUrl)?esc(n.sourceUrl):'#']);
  MOVES=by(db.transfers,m=>m.order).map(m=>[name(m.rider),m.from,m.to]);
 }
 function buildRiders(){
@@ -387,7 +390,7 @@ let year=2027,stage=2;
 const shapes={Flat:'M0 120 L90 110 180 122 260 104 340 118 430 108 520 122 600 118',Mountain:'M0 118 L100 98 170 112 260 66 330 92 420 60 480 84 600 18',Hilly:'M0 112 L80 86 150 108 240 70 320 104 400 78 480 106 600 110','Time trial':'M0 120 L150 112 300 100 450 114 600 118'};
 
 function race(){
- if(year===2027&&LIVE.algarve)return raced(CAL.find(c=>c.key==='algarve'));
+ if(year===2027&&(LIVE.algarve||ALGNEXT.next.length))return raced(CAL.find(c=>c.key==='algarve'));
  const days=Math.ceil((Date.UTC(2027,1,17)-Date.now())/864e5);
  return `<div class="band"><div class="wrap"><div><p class="crumb"><a href="#races">Races</a> / Volta ao Algarve</p><p class="rtag">${raceTag(CAL.find(c=>c.name==='Volta ao Algarve'))}<span>UCI ProSeries, Portugal</span></p><h1>Volta ao Algarve</h1></div>
  <div class="facts"><div><b>17–21 Feb</b>2027, 53rd edition</div><div><b>${days>0?days:'—'}</b>${days>0?'days to go':'race dates reached'}</div></div></div></div>
@@ -489,7 +492,7 @@ function hero(){
 }
 function home(){
  return `${hero()}<div class="wrap"><section><div class="shead"><h2>Coming up</h2><a href="#races">Full calendar →</a></div><div class="ngrid">${upcoming().slice(0,6).map(nextCard).join('')}</div></section>
- <section class="cols duo" style="border-top:1px solid var(--line)"><div><h2>News</h2>${NEWS.map(([d,h,t,src,u])=>`<article style="padding:14px 0;border-bottom:1px solid var(--line)"><span class="note">${d} 2026</span><h3><a href="${u}" target="_blank" rel="noopener">${h}</a></h3><p style="margin:4px 0">${t}</p><span class="note">Source: ${src}</span></article>`).join('')}</div>
+ <section class="cols duo" style="border-top:1px solid var(--line)"><div><h2>News</h2>${NEWS.map(([d,h,t,src,u])=>`<article style="padding:14px 0;border-bottom:1px solid var(--line)"><span class="note">${d}</span><h3><a href="${u}" target="_blank" rel="noopener">${h}</a></h3>${t?`<p style="margin:4px 0">${t}</p>`:''}<span class="note">Source: ${src}</span></article>`).join('')}</div>
  <div><h2>Transfers for 2027</h2><div class="tcard"><table class="moves"><thead><tr><th>Rider</th><th>From</th><th>To</th></tr></thead><tbody>${MOVES.map(([n,a,b])=>`<tr><td>${link(n)}</td><td class="note">${a}</td><td><b>${b}</b></td></tr>`).join('')}</tbody></table><p class="note">A selection of men's moves from <a href="https://www.cyclingweekly.com/racing/all-the-pro-cycling-transfers-for-2027" target="_blank" rel="noopener"><u>Cycling Weekly</u></a>, as listed in October 2026.</p></div></div></section></div>`;
 }
 let month='all',mode='list',calM=1;
@@ -542,7 +545,7 @@ function stageFavs(){
  <p class="note">Our picks from the kind of stage, not an official list. “Confirmed” means the rider or team has announced they are riding the Tour, not that there is an official startlist. Rider types follow <a href="https://www.cyclingstage.com/tour-de-france-2027-route/stage-${stage}-tdf-2027/" target="_blank" rel="noopener"><u>cyclingstage.com</u></a> or the stage type.</p></div>`;
 }
 function raced(c){
- const d=PAST[c.key]||{y:{},next:[],start:[],sources:[]},y=year,live=y===2027&&LIVE[c.key],e=live||d.y[y],one=c.from===c.to;
+ const d=PAST[c.key]||(c.key==='algarve'?ALGNEXT:{y:{},next:[],start:[],sources:[]}),y=year,live=y===2027&&LIVE[c.key],e=live||d.y[y],one=c.from===c.to;
  if(one)stage=1;
  const ext=(u,n)=>`<a href="${u}" target="_blank" rel="noopener"><u>${n}</u></a>`;
  const dates=Array.from({length:one?1:+c.to.slice(3)-+c.from.slice(3)+1},(_,i)=>day(c.from.slice(0,3)+String(+c.from.slice(3)+i).padStart(2,'0')));
@@ -563,10 +566,10 @@ function raced(c){
  if(!e){
   const list=d.next.length?d.next:dates.map(date=>({date})),x=d.next[stage-1];
   const cards=list.map((v,i)=>card(i,stageName(i),v.date,v.name||'Route TBD',v.km,v.type,v.picks?star(v.picks):'')).join('');
-  const fav=x?`<div class="prof sfav"><div class="proftop"><h2>${one?'Race':'Stage '+stage} favourites</h2><span class="note">Suits: ${x.suits.toLowerCase()}</span></div>
+  const fav=x?.picks?`<div class="prof sfav"><div class="proftop"><h2>${one?'Race':'Stage '+stage} favourites</h2><span class="note">Suits: ${x.suits.toLowerCase()}</span></div>
   <div class="favs">${x.picks.map(n=>`<div class="fav">${face(n)}<span><b>${link(n)}</b><span class="sub">${R[slug(n)]?.nat||''}${d.start.some(([,l])=>l.some(r=>r[0]===n))?' · Confirmed':' · Not yet confirmed'}</span></span></div>`).join('')}</div>
   <p class="note">Our picks from the kind of ${one?'race':'stage'}, not an official list. “Confirmed” means the rider or team has announced they are riding, not that there is an official startlist.</p></div>`:'';
-  const note=x?`${one?'':x.km+' km, '}${x.name}. Route: ${ext(x.src[1],x.src[0])}. Type is our reading of the route. ${about()}`:PROF[pid(stage-1)]?about():`The organiser has not announced the 2027 route yet.`;
+  const note=x?`${one||!x.km?'':x.km+' km, '}${x.name||'Route TBD'}. Route: ${ext(x.src[1],x.src[0])}. ${x.src[0]==='Wikipedia'?'':'Type is our reading of the route. '}${about()}`:PROF[pid(stage-1)]?about():`The organiser has not announced the 2027 route yet.`;
   const n=d.start.reduce((a,[,l])=>a+l.length,0);
   body=`${wrapStages(cards)}${fav}${prof(note)}</section>
   <section id="start"><div class="proftop"><h2>Startlist</h2><span class="note">${d.start.length} ${d.start.length===1?'team':'teams'} and ${n} ${n===1?'rider':'riders'} confirmed so far</span></div>
@@ -720,14 +723,14 @@ function pvData(){
 // other races: the 2027 route when announced, otherwise the latest edition
 function pvPast(c,head){
  const d=PAST[pvKey],y=d.y[2026]?2026:2025,e=d.y[y],nx=d.next.length>0,one=c.from===c.to,list=nx?d.next:e.stages,x=list[pvStage-1];
- const km=num(Math.round(list.reduce((a,s)=>a+s.km,0)));
+ const km=list.every(s=>s.km)?num(Math.round(list.reduce((a,s)=>a+s.km,0)))+' km':'TBD';
  const gains=list.map((_,i)=>PROF[pvKey+(nx?2027:y)+'-'+(i+1)]?.gain);
  const block=x&&!one?`<div class="pvtabs" role="group" aria-label="Stage">${list.map((v,i)=>`<button type="button" data-pv="${i+1}" aria-pressed="${i+1===pvStage}" aria-label="${v.label||'Stage '+v.n}">${v.n||'P'}</button>`).join('')}</div>`:'';
- const prof=x?`<div class="prof"><div class="proftop"><h3>${one?'':(x.label||'Stage '+x.n)+': '}${x.name}</h3><span class="note">${x.km!=null?num(x.km)+' km · ':''}${x.type||''}${gains[pvStage-1]!=null?' · '+num(gains[pvStage-1])+' m D+':''}</span></div>${ELE[pvKey+(nx?2027:y)+'-'+pvStage]?realProfile(ELE[pvKey+(nx?2027:y)+'-'+pvStage],pvKey+(nx?2027:y)+'-'+pvStage):'<div class="tbd">Profile TBD</div>'}</div>`:'';
+ const prof=x?`<div class="prof"><div class="proftop"><h3>${one?'':(x.label||'Stage '+x.n)+': '}${x.name||'Route TBD'}</h3><span class="note">${x.km!=null?num(x.km)+' km · ':''}${x.type||''}${gains[pvStage-1]!=null?' · '+num(gains[pvStage-1])+' m D+':''}</span></div>${ELE[pvKey+(nx?2027:y)+'-'+pvStage]?realProfile(ELE[pvKey+(nx?2027:y)+'-'+pvStage],pvKey+(nx?2027:y)+'-'+pvStage):'<div class="tbd">Profile TBD</div>'}</div>`:'';
  // one-day races: the announced 2027 route (TBD where unpublished), otherwise the latest edition's figures
  const oneKm=x?x.km:e.km,oneUp=PROF[pvKey+(nx?2027:y)+'-1']?.gain,lab=t=>nx?'Total '+t:y+' '+t;
  const oneStats=[...(oneKm!=null?[[lab('distance'),num(oneKm)+' km']]:nx?[[lab('distance'),'TBD']]:[]),...(oneUp!=null?[[lab('climbing'),num(oneUp)+' m D+']]:[[lab('climbing'),nx?'TBD':'Not published']])];
- const stats=[...(one?oneStats:[...(x?[['Total distance',km+' km']]:!e.km?[]:[[y+' distance',num(e.km)+' km']]),...(gains.length&&gains.every(g=>g!=null)?[['Total climbing',num(gains.reduce((a,b)=>a+b,0))+' m D+']]:[])]),[y+' winner',e.gc[0][0]]];
+ const stats=[...(one?oneStats:[...(x?[['Total distance',km]]:!e.km?[]:[[y+' distance',num(e.km)+' km']]),...(gains.length&&gains.every(g=>g!=null)?[['Total climbing',num(gains.reduce((a,b)=>a+b,0))+' m D+']]:[])]),[y+' winner',e.gc[0][0]]];
  const intro=nx?'':`The 2027 route has not been announced.${list.length?` This is the ${y} route.`:''}`;
  dlg.innerHTML=`<div class="pvin">${head}${intro?`<p class="sub">${intro}</p>`:''}${block}${prof||(one&&ELE[pvKey+y+'-1']?`<div class="prof"><div class="proftop"><h3>${y} profile</h3><span class="note">${num(e.km)} km</span></div>${realProfile(ELE[pvKey+y+'-1'],pvKey+y+'-1')}</div>`:'<div class="tbd">Route and profile TBD</div>')}<dl class="pvstats">${stats.map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl><a class="hbtn pvgo" href="#${pvKey}">View race →</a></div>`;
 }

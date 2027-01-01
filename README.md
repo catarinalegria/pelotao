@@ -4,7 +4,7 @@
 
 - `src/page.html`: the site
 - `data/*.json`: all the data
-- `update.py`: daily data update; fills new results from Wikipedia (`--backtest 2026` compares without writing)
+- `update.py`: daily data update; new results and announced routes from Wikipedia, headlines from Cyclingnews (`--backtest 2026` compares results without writing)
 - `test_update.py`: offline tests for it
 - `.github/workflows/daily.yml`: runs daily at 00:17 Lisbon time and on every push
 

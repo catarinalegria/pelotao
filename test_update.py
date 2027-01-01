@@ -20,6 +20,7 @@ def store(tmp):
         "stages": {},
         "wikipedia": {"c-x": "X_Race"},
     }
+    data["news"] = {"n1": {"title": "Old", "sourceUrl": "https://x/old", "order": 0}}
     for name, value in data.items():
         (tmp / f"{name}.json").write_text(json.dumps(value), encoding="utf-8")
     return u.Store(tmp)
@@ -88,6 +89,42 @@ class Tests(unittest.TestCase):
             raise OSError("429")
         _, skipped = u.update(self.store, datetime.date(2027, 1, 20), boom)
         self.assertIn("could not fetch", skipped[0])
+
+    def test_route_added_then_only_completed(self):
+        self.store.races["c-x"]["editions"]["2027"].update({"from": "03-07", "to": "03-08"})
+        head = "<tr><th>Stage</th><th>Date</th><th>Course</th><th>Distance</th><th colspan=2>Type</th></tr>"
+        row = lambda n, d, km, kind: f"<tr><th>{n}</th><td>{d} March</td><td>A to B (Spain)</td><td>{km} km (1 mi)</td><td><img></td><td>{kind}</td></tr>"
+        page = f"<table><caption>Stage characteristics</caption>{head}{row(1, 7, '171.2', 'Flat stage')}{row(2, 8, '1,140', 'Medium mountain stage')}</table>"
+        day = datetime.date(2027, 2, 1)
+        self.store.stages["typed"] = {"race": "c-x", "year": 2027, "n": 1, "name": "Typed", "km": 170, "type": ""}
+        saved, _ = u.routes(self.store, day, lambda t: page)
+        self.assertEqual(saved, ["X 2027 route (2 stages)"])
+        typed, new = self.store.stages["typed"], self.store.stages["x-2027-2"]
+        self.assertEqual((typed["name"], typed["km"], typed["type"]), ("Typed", 170, "Flat"))
+        self.assertEqual((new["name"], new["km"], new["type"], new["date"]), ("A – B", 1140.0, "Hilly", "8 Mar"))
+        self.assertEqual(u.routes(self.store, day, lambda t: page), ([], []))
+
+    def test_route_from_wrong_dates_is_refused(self):
+        self.store.races["c-x"]["editions"]["2027"].update({"from": "03-07", "to": "03-08"})
+        head = "<tr><th>Stage</th><th>Date</th><th>Route</th><th>Distance</th></tr>"
+        rows = "".join(f"<tr><th>{n}</th><td>{n} May</td><td>A to B</td><td>10 km</td></tr>" for n in (1, 2))
+        saved, skipped = u.routes(self.store, datetime.date(2027, 2, 1), lambda t: f"<table>{head}{rows}</table>")
+        self.assertEqual((saved, self.store.stages), ([], {}))
+        self.assertTrue(skipped)
+
+    def test_news(self):
+        def item(title, link, date="Wed, 20 Jan 2027 10:00:00 +0000"):
+            return f"<item><title>{title}</title><link>{link}</link><pubDate>{date}</pubDate></item>"
+        self.store.riders["r-long"] = {"name": "Longname Rider"}
+        feed = ("<rss><channel>" + item("Longname Rider wins", "https://x/1") + item("Longname Rider wins women's race", "https://x/2")
+                + item("Nobody we know", "https://x/3") + item("Longname Rider old", "https://x/4", "Fri, 01 Jan 2027 10:00:00 +0000")
+                + item("Longname Rider bad link", "javascript:alert(1)") + "</channel></rss>").encode()
+        day = datetime.date(2027, 1, 20)
+        saved, _ = u.news(self.store, day, lambda url: feed)
+        self.assertEqual(saved, ["News: Longname Rider wins"])
+        self.assertEqual([n["title"] for n in self.store.news.values()], ["Longname Rider wins", "Old"])
+        self.assertEqual(u.news(self.store, day, lambda url: feed), ([], []))
+        self.assertIn("could not read", u.news(self.store, day, lambda url: b"<html>")[1][0])
 
 
 if __name__ == "__main__":

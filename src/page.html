@@ -70,6 +70,9 @@ select{padding:8px 12px;border:1px solid var(--line);border-radius:8px;backgroun
 .face{width:88px;height:88px;border-radius:50%;background:var(--alt);border:2px solid var(--line);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:24px;color:var(--muted);overflow:hidden;margin-bottom:8px}
 .face img{width:100%;height:100%;object-fit:cover}
 .add{display:inline-block;font-size:12px;text-decoration:underline;cursor:pointer;color:var(--muted);padding:4px 0}
+.add{background:none;border:0;font-family:inherit}
+#toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);max-width:min(520px,calc(100% - 32px));background:var(--fg);color:var(--bg);padding:10px 16px;border-radius:8px;font-size:14px;z-index:50}
+#toast[hidden]{display:none}
 .add input{position:absolute;opacity:0;width:1px;height:1px}.add:focus-within{outline:3px solid var(--accent)}
 .team{padding-block:24px;border-bottom:1px solid var(--line);scroll-margin-top:12px}
 .race{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:12px 32px;padding:16px 0;border-bottom:1px solid var(--line);align-items:center}
@@ -680,17 +683,59 @@ function squad(name,old){
  return[...now.map(n=>[n,'2027 report']),...rec.map(n=>[n,'2026 team'])];
 }
 function teams(){
- return `<div class="wrap"><section><h2>2027 WorldTeams</h2><p class="note">17 teams registered by the UCI. Squads are partial. "2027 report" means a December 2026 or transfer report places the rider there. "2026 team" means last season's team, not yet checked for 2027. Photos you add stay in this browser only.</p>
+ return `<div class="wrap"><section><h2>2027 WorldTeams</h2><p class="note">17 teams registered by the UCI. Squads are partial. "2027 report" means a December 2026 or transfer report places the rider there. "2026 team" means last season's team, not yet checked for 2027. ${ghKey()?'Photos you add are saved to GitHub and show for everyone.':'Photos you add stay in this browser only.'}</p>${keyBox()}
  <div class="filters"><select id="fJump" aria-label="Go to team"><option value="">Go to team…</option>${SQUADS.map(([n],i)=>`<option value="${i}">${n}</option>`).join('')}</select></div>
  ${SQUADS.map(([n,old],i)=>{const l=squad(n,old);return`<div class="team" id="team${i}"><h2>${n}</h2>${l.length?`<div class="squad">${l.map(([rn,st])=>`<div>${face(rn)}<div>${link(rn)}</div><span class="sub">${st}</span><label class="add">Add photo<input type="file" accept="image/*" data-photo="${slug(rn)}" aria-label="Add photo of ${rn}"></label></div>`).join('')}</div>`:'<p class="note">No riders loaded yet.</p>'}</div>`}).join('')}</section></div>`;
 }
+// Saving to GitHub works only on the live site, with an access key kept in the owner's browser
+const GH='https://api.github.com/repos/catarinalegria/pelotao';
+const onSite=location.hostname.endsWith('.github.io');
+const ghKey=()=>{if(!onSite)return'';try{return localStorage.getItem('gh-key')||''}catch(e){return''}};
+const keyBox=()=>!onSite?'':ghKey()?'<p class="note"><button type="button" class="add" data-gh="off">Disconnect GitHub on this browser</button></p>'
+ :'<details class="note"><summary>Save photos for everyone (site owner)</summary><p><input type="password" id="ghKey" placeholder="GitHub access key" autocomplete="off" aria-label="GitHub access key"> <button type="button" data-gh="on">Connect</button></p></details>';
+let queue=Promise.resolve(),toastTimer;
+function toast(text){
+ let t=document.getElementById('toast');
+ if(!t){t=document.createElement('div');t.id='toast';t.setAttribute('role','status');document.body.append(t)}
+ t.textContent=text;t.hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.hidden=true,8000);
+}
+async function gh(key,path,method='GET',body){
+ const r=await fetch(GH+path,{method,cache:'no-store',headers:{Authorization:'Bearer '+key,Accept:'application/vnd.github+json'},body:body&&JSON.stringify(body)});
+ if(r.ok)return r.json();
+ const e=new Error(r.status===401?'GitHub did not accept the key. It may have expired.':r.status===403||r.status===404?'The key is not allowed to change this repository.':'GitHub answered with error '+r.status+'. Try again.');
+ e.status=r.status;throw e;
+}
+const photoStem=v=>v.replace(/ø/gi,'o').replace(/ł/gi,'l').replace(/æ/gi,'ae').normalize('NFKD').toLowerCase().replace(/[^a-z0-9]/g,'');
+async function savePhoto(name,data,retry=true){
+ const key=ghKey(),file=name+'.jpg';
+ const same=(await gh(key,'/contents/photos?ref=main')).filter(f=>/\.(jpe?g|png|webp)$/i.test(f.name)&&photoStem(f.name.replace(/\.\w+$/,''))===photoStem(name));
+ const old=same.find(f=>f.name.normalize()===file.normalize());
+ try{
+  await gh(key,'/contents/photos/'+encodeURIComponent(file),'PUT',{message:'Add photo of '+name,content:data.split(',')[1],sha:old?.sha,branch:'main'});
+ }catch(e){if(retry&&e.status===409)return savePhoto(name,data,false);throw e}
+ // an older picture under another file name would otherwise win over the new one
+ for(const f of same)if(f!==old)await gh(key,'/contents/photos/'+encodeURIComponent(f.name),'DELETE',{message:'Replace photo of '+name,sha:f.sha,branch:'main'});
+}
+document.addEventListener('click',async e=>{
+ const b=e.target.closest('[data-gh]');if(!b)return;
+ if(b.dataset.gh==='off'){try{localStorage.removeItem('gh-key')}catch(x){}render();return}
+ const key=document.getElementById('ghKey').value.trim();if(!key)return;
+ try{
+  const repo=await gh(key,'');if(!repo.permissions?.push)throw new Error('The key is not allowed to change this repository.');
+  localStorage.setItem('gh-key',key);render();toast('Connected. Photos you add are now saved to GitHub.');
+ }catch(x){toast('Not connected. '+x.message)}
+});
 function addPhoto(input){
  const f=input.files[0],k=input.dataset.photo;if(!f)return;
  const img=new Image(),url=URL.createObjectURL(f);
  img.onload=()=>{const c=document.createElement('canvas'),m=Math.min(img.width,img.height);c.width=c.height=200;
   c.getContext('2d').drawImage(img,(img.width-m)/2,(img.height-m)/2,m,m,0,0,200,200);URL.revokeObjectURL(url);
   PH[k]=c.toDataURL('image/jpeg',.82);try{localStorage.setItem('ph-'+k,PH[k])}catch(e){}
-  if(!PHOTOS[k])document.querySelectorAll('[data-face="'+k+'"]').forEach(d=>d.innerHTML=`<img src="${PH[k]}" alt="">`)};
+  const upload=!!ghKey();if(upload)delete PHOTOS[k]; // show the new picture while GitHub rebuilds the site
+  if(!PHOTOS[k])document.querySelectorAll('[data-face="'+k+'"]').forEach(d=>d.innerHTML=`<img src="${PH[k]}" alt="">`);
+  if(upload){const name=input.getAttribute('aria-label').replace('Add photo of ',''),data=PH[k];toast(`Saving the photo of ${name}…`);
+   queue=queue.then(()=>savePhoto(name,data)).then(()=>toast(`Saved. ${name}'s photo shows for everyone in a few minutes.`),e=>toast(`${name}: not saved to GitHub. ${e.message}`))}
+  input.value=''};
  img.src=url;
 }
 const app=document.getElementById('app'),q=document.getElementById('q'),hits=document.getElementById('hits');

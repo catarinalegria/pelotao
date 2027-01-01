@@ -31,8 +31,10 @@ def photos():
             continue
         key = keys.get(fold(f.stem))
         if not key:
-            print(f"::warning::Photo {f.name}: no rider has this name")
-            continue
+            # riders only named in a squad have no record yet, so go by the file name
+            plain = re.sub("[\u0300-\u036f]", "", unicodedata.normalize("NFD", f.stem)).lower()
+            key = "r-" + re.sub(r"[^a-z0-9]+", "-", plain)
+            print(f"::notice::Photo {f.name}: no rider record with this name, check the spelling if it does not show")
         out.mkdir(parents=True, exist_ok=True)
         target = key[2:].strip("-") + f.suffix.lower()
         shutil.copyfile(f, out / target)

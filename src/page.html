@@ -294,7 +294,7 @@ footer.wrap{max-width:none;background:var(--k1);color:var(--t1);border:0!importa
 <script>
 const L=s=>s.split(';').map(x=>x.split(','));
 // ---- data: every fact on the site comes from the tables (built-in copy first, then the live database)
-let PROF,PAST,T,Y,NAT,ENTRIES,CAL,TDF,TGAIN,TFAV,TRES,SURE,FAVS,NEWS,MOVES,SQUADS,SOURCED,ELE,CLIMBS,GAIN,TRACED,ALM,CONTENDERS,TDF_ENTRIES,HASRES,R;
+let PROF,PAST,LIVE,T,Y,NAT,ENTRIES,CAL,TDF,TGAIN,TFAV,TRES,SURE,FAVS,NEWS,MOVES,SQUADS,SOURCED,ELE,CLIMBS,GAIN,TRACED,ALM,CONTENDERS,TDF_ENTRIES,HASRES,R;
 function hydrate(db){
  const P=db.riders,name=id=>id?P[id].name:'',by=(o,f)=>Object.values(o).sort((a,b)=>f(a)-f(b));
  const teams=Object.values(db.teams);
@@ -335,9 +335,19 @@ function hydrate(db){
  });
  Object.entries(PAST).forEach(([key,d])=>{const e=db.races[key].editions[2027];
   d.start=lineups(e.startlist);d.sources=e.sources||[];d.km=e.km;d.dateNote=e.dateNote;
-  d.next=stages(key,2027).map(x=>({n:x.n,date:x.date,name:x.name,km:x.km,type:x.type,suits:x.picks.suits,picks:x.picks.riders.map(name),src:[x.source,x.sourceUrl]}));
+  d.next=stages(key,2027).filter(x=>x.picks).map(x=>({n:x.n,date:x.date,name:x.name,km:x.km,type:x.type,suits:x.picks.suits,picks:x.picks.riders.map(name),src:[x.source,x.sourceUrl]}));
  });
- HASRES=new Set(Object.values(db.stages).filter(s=>s.result&&s.result.length).map(s=>s.race).concat(Object.keys(PAST)));
+ // 2027 results, as the daily update adds them (a race can be part-way through)
+ LIVE={};
+ Object.entries(db.races).forEach(([key,c])=>{
+  const e=c.editions[2027];if(!e||!e.from)return;
+  const res=l=>(l||[]).map(r=>[name(r.rider),r.team,r.gap]),one=e.from===e.to,docs=one?[]:stages(key,2027),done=docs.filter(x=>x.result?.length||x.teamResult);
+  if(!e.gc?.length&&!done.length)return;
+  const src=e.gc?.length?e:done[done.length-1];
+  LIVE[key]={name:c.name,gc:res(e.gc),jer:(e.jerseys||[]).map(j=>[j.title,name(j.rider)]),date:one?+e.to.slice(3)+' '+'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ')[+e.to.slice(0,2)-1]:'',km:e.km,src:[src.source,src.sourceUrl],
+   stages:docs.map(x=>({n:x.n,label:x.label||(x.n?'Stage '+x.n:'Prologue'),date:x.date||(x.day?x.day+' Jul':''),name:x.name||(x.start?(x.start===x.finish?x.start:x.start+' – '+x.finish):''),km:x.km,type:x.type,note:x.note,winnerText:x.winnerText,team:x.teamResult,res:res(x.result)}))};
+ });
+ HASRES=new Set(Object.values(db.stages).filter(s=>s.result&&s.result.length).map(s=>s.race).concat(Object.keys(PAST),Object.keys(LIVE)));
  CLIMBS={};Object.values(db.stages).forEach(s=>{if(s.climbs)CLIMBS[(s.race==='algarve'?'':'t')+s.year+'-'+s.n]=s.climbs});
  ELE={};TRACED=[];PROF={};Object.values(db.profiles).forEach(p=>{ELE[p.key]=p.points;PROF[p.key]=p;if(p.traced)TRACED.push(p.key);if(p.climbs)CLIMBS[p.key]=p.climbs});
  NEWS=by(db.news,n=>n.order).map(n=>[n.date,n.title,n.text,n.source,n.sourceUrl]);
@@ -362,6 +372,11 @@ const fresh=new Set();
  e.stages.forEach(x=>add(x.res,{st:x.n,stage:1,label:x.label,type:x.type}));
  add(e.gc,{st:0,one:!e.stages.length});
 }));
+ Object.entries(LIVE).forEach(([race,e])=>{
+  const add=(rows,x)=>rows.forEach(([n,t],p)=>{const k=slug(n),r=R[k]||(R[k]={name:n,team:t,nat:NAT[n]||'',teams:{},res:[]});r.teams[2027]=t;r.team=t;r.res.push({y:2027,race,pos:p+1,...x})});
+  e.stages.forEach(x=>add(x.res,{st:x.n,stage:1,label:x.label,type:x.type||''}));
+  add(e.gc,{st:0,one:!e.stages.length});
+ });
 }
 const slug=n=>'r-'+n.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-');
 hydrate(JSON.parse(document.getElementById('db').textContent));buildRiders();
@@ -372,6 +387,7 @@ let year=2027,stage=2;
 const shapes={Flat:'M0 120 L90 110 180 122 260 104 340 118 430 108 520 122 600 118',Mountain:'M0 118 L100 98 170 112 260 66 330 92 420 60 480 84 600 18',Hilly:'M0 112 L80 86 150 108 240 70 320 104 400 78 480 106 600 110','Time trial':'M0 120 L150 112 300 100 450 114 600 118'};
 
 function race(){
+ if(year===2027&&LIVE.algarve)return raced(CAL.find(c=>c.key==='algarve'));
  const days=Math.ceil((Date.UTC(2027,1,17)-Date.now())/864e5);
  return `<div class="band"><div class="wrap"><div><p class="crumb"><a href="#races">Races</a> / Volta ao Algarve</p><p class="rtag">${raceTag(CAL.find(c=>c.name==='Volta ao Algarve'))}<span>UCI ProSeries, Portugal</span></p><h1>Volta ao Algarve</h1></div>
  <div class="facts"><div><b>17–21 Feb</b>2027, 53rd edition</div><div><b>${days>0?days:'—'}</b>${days>0?'days to go':'race dates reached'}</div></div></div></div>
@@ -392,7 +408,9 @@ function realProfile(pts,key=pk()){
  const marks=(CLIMBS[key]||[]).map(([k,n,c],i)=>{up=!up&&(k-prev)/km<.2;prev=k;tall=tall||up;return `<span data-i="${i}" class="${up?'up':''}${k>km*.97?' end':''}" style="left:${k/km*100}%"><b>${n}</b><em data-c="${c}">${c}</em></span>`}).join('');
  return `<div class="ele">${marks?`<div class="marks${tall?' tall':''}">${marks}</div>`:''}<div class="yl"><span>${top} m</span><span>${low} m</span></div><div class="plot" data-k="${key}" data-low="${low}" data-top="${top}"><svg viewBox="0 0 600 140" preserveAspectRatio="none" role="img" aria-label="Elevation profile, highest point ${Math.round(hi[1])} metres at kilometre ${hi[0].toFixed(1)}"><path d="${line} L600 140 L0 140Z" style="fill:var(--alt)"/><path d="${line}" vector-effect="non-scaling-stroke" style="fill:none;stroke:var(--accent);stroke-width:2.5"/></svg><i class="seg" hidden></i><i class="cur" hidden></i><i class="pt" hidden></i><div class="tip" hidden></div></div><div class="xl">${ticks.map(k=>`<span style="left:${k/km*100}%">${k}</span>`).join('')}<span style="left:100%">${km.toFixed(km<40?1:0)} km</span></div></div>`;
 }
-const pk=()=>(PAST[route]&&(route!=='c-tour-de-france'||year===2025)?route:route==='c-tour-de-france'?'t':'')+year+'-'+stage;
+// profile keys: '2027-1' Algarve, 't2027-1' Tour de France (2025 is keyed like other races), '<race>2027-1' the rest
+const profKey=(key,y)=>key==='algarve'?'':key==='c-tour-de-france'&&y!==2025?'t':key;
+const pk=()=>(CAL.some(c=>c.key===route)?profKey(route,year):'')+year+'-'+stage;
 const profile2=(path,note)=>`<div class="prof"><div class="proftop"><h3>Stage ${stage} profile</h3><span class="note">${note}</span></div>${ELE[pk()]?realProfile(ELE[pk()]):path?`<svg viewBox="0 0 600 140" preserveAspectRatio="none" role="img" aria-label="Illustrative profile"><path d="${path} L600 140 L0 140Z" style="fill:var(--alt)"/><path d="${path}" vector-effect="non-scaling-stroke" style="fill:none;stroke:var(--accent);stroke-width:3"/></svg>`:'<div class="tbd">Profile TBD</div>'}</div>`;
 // hover or touch: distance, altitude and climbing accumulated along the traced line
 function readout(e){
@@ -497,7 +515,7 @@ function calendar(){
 }
 const tdfName=x=>x[1]===x[2]?x[1]:x[1]+' – '+x[2];
 function tdf(){
- if(year===2025&&PAST['c-tour-de-france'])return raced(CAL.find(c=>c.key==='c-tour-de-france'));
+ if(year===2025&&PAST['c-tour-de-france']||year===2027&&LIVE['c-tour-de-france'])return raced(CAL.find(c=>c.key==='c-tour-de-france'));
  const d=TDF[year],x=d[stage-1],days=Math.ceil((Date.UTC(2027,6,2)-Date.now())/864e5),past=year===2026;
  const src=(u,n)=>`<a href="${u}" target="_blank" rel="noopener"><u>${n}</u></a>`;
  const cards=d.map((x,i)=>`<button data-s="${i+1}" aria-pressed="${i+1===stage}"><small>Stage ${i+1}, ${x[0]} Jul</small><b>${tdfName(x)}</b>${stats([['len','Length',x[3]+' km'],[x[4]==='Team time trial'?'Time trial':x[4],'Type',x[4]],['up','Climbing',TGAIN[year][i].toLocaleString('en-GB')+' m D+']])}${past?winTag(x[4]==='Team time trial'?x[5]:sur(x[5]),'Stage winner'):`<span class="cfav" title="Stage favourites"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z"/></svg><span class="vh">Favourites: </span><span>${TFAV[i][1].slice(0,2).map(sur).join(', ')}</span></span>`}</button>`).join('');
@@ -524,17 +542,17 @@ function stageFavs(){
  <p class="note">Our picks from the kind of stage, not an official list. “Confirmed” means the rider or team has announced they are riding the Tour, not that there is an official startlist. Rider types follow <a href="https://www.cyclingstage.com/tour-de-france-2027-route/stage-${stage}-tdf-2027/" target="_blank" rel="noopener"><u>cyclingstage.com</u></a> or the stage type.</p></div>`;
 }
 function raced(c){
- const d=PAST[c.key],y=year,e=d.y[y],one=c.from===c.to;
+ const d=PAST[c.key]||{y:{},next:[],start:[],sources:[]},y=year,live=y===2027&&LIVE[c.key],e=live||d.y[y],one=c.from===c.to;
  if(one)stage=1;
  const ext=(u,n)=>`<a href="${u}" target="_blank" rel="noopener"><u>${n}</u></a>`;
  const dates=Array.from({length:one?1:+c.to.slice(3)-+c.from.slice(3)+1},(_,i)=>day(c.from.slice(0,3)+String(+c.from.slice(3)+i).padStart(2,'0')));
  const days=Math.ceil((Date.UTC(2027,+c.from.slice(0,2)-1,+c.from.slice(3))-Date.now())/864e5);
  const star=l=>`<span class="cfav" title="Stage favourites"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z"/></svg><span class="vh">Favourites: </span><span>${l.slice(0,2).map(sur).join(', ')}</span></span>`;
- const pid=i=>c.key+y+'-'+(i+1),up=i=>PROF[pid(i)]?.gain!=null?num(PROF[pid(i)].gain)+' m D+':'TBD';
- const meta=(i,km,type)=>stats([['len','Length',km?km+' km':'TBD'],[type||'Hilly','Type',type||'TBD'],['up','Climbing',up(i)]].filter(r=>y===2027||r[2]!=='TBD'));
- const about=()=>{const p=PROF[pid(stage-1)],read=y<2027&&PAST[c.key].y[y].stages[stage-1]?.type?'Stage type is our reading of the route. ':'';if(!p)return'The profile is not loaded yet.';
+ const pid=i=>profKey(c.key,y)+y+'-'+(i+1),up=i=>PROF[pid(i)]?.gain!=null?num(PROF[pid(i)].gain)+' m D+':'TBD';
+ const meta=(i,km,type)=>stats([['len','Length',km?km+' km':'TBD'],[type||'Hilly','Type',type||'TBD'],['up','Climbing',up(i)]].filter(r=>(y===2027&&!e)||r[2]!=='TBD'));
+ const about=()=>{const p=PROF[pid(stage-1)],read=y<2027&&e.stages[stage-1]?.type?'Stage type is our reading of the route. ':'';if(!p)return'The profile is not loaded yet.';
   return read+(one?(p.traced?'Traced from a published graphic, so altitudes are approximate. ':'')+`Profile${p.gain!=null?' and climbing':''}: ${ext(p.sourceUrl,p.source)}.`+(p.note?' '+p.note:''):p.traced?`Profile traced from the organiser’s graphic (${ext(p.sourceUrl,'cyclingstage.com')}), so altitudes are approximate.`:`${p.gain!=null?`<b>${num(p.gain)} m of climbing</b>, calculated from the route. `:''}Profile: ${ext(p.sourceUrl,p.source)}.`+(p.note?' '+p.note:''))};
- const card=(i,label,date,name,km,type,foot)=>`<button data-s="${i+1}" aria-pressed="${i+1===stage}"><small>${label}, ${date}</small><b>${name}</b>${meta(i,km,type)}${foot}</button>`;
+ const card=(i,label,date,name,km,type,foot)=>`<button data-s="${i+1}" aria-pressed="${i+1===stage}"><small>${label}${date?', '+date:''}</small><b>${name}</b>${meta(i,km,type)}${foot}</button>`;
  const stageName=i=>one?'Race':'Stage '+(i+1),profTitle=one?'Race profile':'Stage '+stage+' profile';
  const prof=note=>profile2('',note).replace('Stage '+stage+' profile',profTitle);
  // one-day races: a row of figures instead of a single stage card
@@ -558,15 +576,15 @@ function raced(c){
   const tbl=rows=>`<table><thead><tr><th>Pos</th><th>Rider</th><th class="r">Time</th></tr></thead><tbody>${rows.map(([n,t,g],i)=>`<tr><td>${i+1}</td><td>${link(n)}<span class="sub">${t}</span></td><td class="r">${g}</td></tr>`).join('')}</tbody></table>`;
   const ttt=rows=>`<table><thead><tr><th>Pos</th><th>Team</th><th class="r">Time</th></tr></thead><tbody>${rows.map((r,i)=>`<tr><td>${i+1}</td><td>${r.team}<span class="sub">Team time trial</span></td><td class="r">${r.time||r.gap}</td></tr>`).join('')}</tbody></table>`;
   const list=e.stages.length?e.stages:[{date:e.date,name:c.name,km:e.km,res:e.gc}],x=list[stage-1]||list[0],lab=(v,i)=>v.label||stageName(i);
-  const cards=list.map((v,i)=>card(i,lab(v,i),v.date,v.name,v.km,v.type,winTag(v.res.length?sur(v.res[0][0]):v.winnerText,one?'Winner':'Stage winner'))).join('');
-  const note=one?`${about()}`:`${x.km?x.km+' km':''}${x.type?(x.km?', ':'')+x.type.toLowerCase():''}${x.km||x.type?'. ':''}${x.res.length?`Winner: <b>${link(x.res[0][0])}</b>. `:x.team?`Winner: <b>${x.winnerText}</b>. `:''}${x.note?x.note+' ':''}${about()}`;
-  body=`${wrapStages(cards)}${ELE[c.key+y+'-'+stage]?prof(note).replace('Stage '+stage,lab(x,stage-1)):one?'':`<p class="note" style="margin-top:16px">${note.replace('The profile is not loaded yet.','')}</p>`}</section>
-  <section id="results" style="padding-top:0"><div class="cols"${one?' style="grid-template-columns:1fr"':''}>${one?'':`<div><h2>${lab(x,stage-1)} ${x.res.length>1||x.team?'result':'winner'}</h2>${x.res.length?tbl(x.res):x.team?ttt(x.team):`<p>${x.winnerText}</p>`}</div>`}<div><h2>${one?'Race result':'Final overall'}</h2>${tbl(e.gc)}</div></div>
+  const cards=list.map((v,i)=>card(i,lab(v,i),v.date,v.name,v.km,v.type,v.res.length||v.winnerText?winTag(v.res.length?sur(v.res[0][0]):v.winnerText,one?'Winner':'Stage winner'):'')).join('');
+  const note=one?`${about()}`:`${x.km?x.km+' km':''}${x.type?(x.km?', ':'')+x.type.toLowerCase():''}${x.km||x.type?'. ':''}${x.res.length?`Winner: <b>${link(x.res[0][0])}</b>. `:x.team&&x.winnerText?`Winner: <b>${x.winnerText}</b>. `:''}${x.note?x.note+' ':''}${about()}`;
+  body=`${wrapStages(cards)}${ELE[pid(stage-1)]?prof(note).replace('Stage '+stage,lab(x,stage-1)):one?'':`<p class="note" style="margin-top:16px">${note.replace('The profile is not loaded yet.','')}</p>`}</section>
+  <section id="results" style="padding-top:0"><div class="cols"${one?' style="grid-template-columns:1fr"':''}>${one?'':`<div><h2>${lab(x,stage-1)} ${x.res.length===1||(!x.res.length&&x.winnerText&&!x.team)?'winner':'result'}</h2>${x.res.length?tbl(x.res):x.team?ttt(x.team):`<p>${x.winnerText||'No result loaded yet.'}</p>`}</div>`}<div><h2>${one?'Race result':'Final overall'}</h2>${e.gc.length?tbl(e.gc):'<p>Not finished yet.</p>'}</div></div>
   <p class="note">Source: ${ext(e.src[1],e.src[0])}. ${!one&&list.every(v=>v.res.length<2)?'Overall top 10. Stages list the winner only.':'Top 10 only.'}</p></section>`;
  }
  return `<div class="band"><div class="wrap"><div><p class="crumb"><a href="#races">Races</a> / ${c.name}</p><p class="rtag">${raceTag(c)}<span>${c.wt?'UCI WorldTour':'UCI ProSeries'}, ${c.country}</span></p><h1>${c.name}</h1></div>
- <div class="facts"><div><b>${when(c)}</b>2027</div><div><b>${days>0?days:'—'}</b>${days>0?'days to go':'race dates reached'}</div></div></div></div>
- <div class="tabs"><div class="wrap">${[2027,2026,2025].filter(v=>v===2027||d.y[v]||v===2026&&c.key==='c-tour-de-france').map(v=>`<button class="pill" data-y="${v}" aria-pressed="${v===y}">${v}</button>`).join('')}<span style="margin-left:auto"></span>${[['stages',one?'Profile':'Stages'],e?['results','Results']:['start','Startlist']].map(([i,l])=>`<button data-go="${i}">${l}</button>`).join('')}</div></div>
+ <div class="facts"><div><b>${when(c)}</b>2027</div>${live?'':`<div><b>${days>0?days:'—'}</b>${days>0?'days to go':'race dates reached'}</div>`}</div></div></div>
+ <div class="tabs"><div class="wrap">${[2027,2026,2025].filter(v=>v===2027||d.y[v]||v===2026&&c.key==='c-tour-de-france'||c.key==='algarve').map(v=>`<button class="pill" data-y="${v}" aria-pressed="${v===y}">${v}</button>`).join('')}<span style="margin-left:auto"></span>${[['stages',one?'Profile':'Stages'],e?['results','Results']:['start','Startlist']].map(([i,l])=>`<button data-go="${i}">${l}</button>`).join('')}</div></div>
  <div class="wrap">${body}</div>`;
 }
 function stub(c){
@@ -584,13 +602,14 @@ function riders(){
  return `<div class="wrap"><section><h2>Riders</h2><div class="filters"><select id="fTeam" aria-label="Team">${opt(Object.values(R).map(r=>r.team),fTeam,'All teams')}</select><select id="fNat" aria-label="Country">${opt(Object.values(R).map(r=>r.nat),fNat,'All countries')}</select></div>
  <table><thead><tr><th>Rider</th><th>Latest team on record</th><th class="r">Country</th></tr></thead><tbody id="rows">${riderRows()}</tbody></table><p class="note">This prototype only holds riders from the Algarve top 10s of 2025 and 2026 and the Tour de France top 10s of 2026.</p></section></div>`;
 }
-let season=2026;
+let season=0;
 // every loaded result of a rider in one shape: race key, year, stage (0 = overall or one-day), position
 function riderResults(r){
  return r.res.map(x=>({y:x.y,race:x.race||(x.tdf?'c-tour-de-france':'algarve'),st:x.stage?x.st||'0':x.st||0,pos:x.pos,type:x.type||'',label:x.label}));
 }
 // name, dates and classification winners of one edition
 function edition(key,y){
+ if(y===2027&&LIVE[key]){const e=LIVE[key];return{name:e.name,dates:e.date?[e.date]:e.stages.map(x=>x.date),jer:e.jer,stage:n=>e.stages.find(x=>x.n==n)?.name}}
  if(key==='algarve')return{name:'Volta ao Algarve',dates:Y[y].stages.map(s=>s[3]),jer:Y[y].jer,stage:n=>Y[y].stages[n-1]?.[0]};
  if(key==='c-tour-de-france'&&y===2026)return{name:'Tour de France',dates:TDF[2026].map(x=>x[0]+' Jul'),jer:TDF.jer,stage:n=>TDF[2026][n-1]?tdfName(TDF[2026][n-1]):''};
  const d=PAST[key],e=d.y[y];
@@ -602,7 +621,7 @@ function confirmed2027(r){
 }
 function profile(k){
  const r=R[k],all=riderResults(r),next=confirmed2027(r);
- const past=[2026,2025].filter(y=>all.some(x=>x.y===y)),years=[...(next.length?[2027]:[]),...past];
+ const past=[2027,2026,2025].filter(y=>all.some(x=>x.y===y)),years=[...new Set([...(next.length?[2027]:[]),...past])];
  const y=years.includes(season)?season:past[0]||years[0];
  const count=l=>({wins:l.filter(x=>x.pos===1).length,pod:l.filter(x=>x.pos<=3).length,top:l.length,gc:l.filter(x=>x.pos===1&&!x.st).length,st:l.filter(x=>x.pos===1&&x.st).length,races:new Set(l.map(x=>x.race)).size});
  const of=v=>all.filter(x=>x.y===v),list=of(y),n=count(list);
@@ -614,7 +633,7 @@ function profile(k){
    when:dates.length>1?dates[0]+' – '+dates[dates.length-1]:dates[0]||'',jer:ed.jer.filter(([,who])=>who===r.name).map(([t])=>t)};
  });
  let body,facts=[];
- if(y===2027){
+ if(y===2027&&!past.includes(2027)){
   body=`<h2>Confirmed for 2027</h2><div class="rlist">${next.map(c=>`<div class="rr"><div class="rrow"><span class="rname"><a href="#${c.key}">${c.name}</a> ${raceTag(c)}<small>${when(c)} · ${c.country}</small></span><span class="tag">Announced</span></div></div>`).join('')}</div><p class="note">Announced plans, not official startlists. They can change.</p>`;
  }else if(!y){body='<h2>Results</h2><p>No results loaded for this rider yet.</p>'}
  else{

@@ -5,7 +5,7 @@ import update as u
 store = u.Store()
 out = pathlib.Path("samples")
 out.mkdir(exist_ok=True)
-for key in store.races:
+for key in ("c-classic-brugge-de-panne", "c-copenhagen-sprint"):
     for number, title in enumerate(u.pages(store, key, 2026)):
         try:
             html = u.fetch(title)

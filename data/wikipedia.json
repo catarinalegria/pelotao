@@ -10,7 +10,11 @@
  "c-tirreno-adriatico": "Tirreno–Adriatico",
  "c-milan-san-remo": "Milan–San_Remo",
  "c-volta-a-catalunya": "Volta_a_Catalunya",
- "c-classic-brugge-de-panne": "Classic_Brugge–De_Panne",
+ "c-classic-brugge-de-panne": [
+  "Ronde_van_Brugge",
+  "Ronde_van_Brugge_(men's_race)",
+  "Classic_Brugge–De_Panne"
+ ],
  "c-e3-saxo-classic": "E3_Saxo_Classic",
  "c-gent-wevelgem": "Gent–Wevelgem",
  "c-dwars-door-vlaanderen": "Dwars_door_Vlaanderen",
@@ -24,7 +28,10 @@
  "c-eschborn-frankfurt": "Eschborn–Frankfurt",
  "c-giro-d-italia": "Giro_d'Italia",
  "c-tour-auvergne-rhone-alpes": "Tour_Auvergne-Rhône-Alpes",
- "c-copenhagen-sprint": "Copenhagen_Sprint",
+ "c-copenhagen-sprint": [
+  "Copenhagen_Sprint_(men's_race)",
+  "Copenhagen_Sprint"
+ ],
  "c-tour-de-suisse": "Tour_de_Suisse",
  "c-tour-de-france": "Tour_de_France",
  "c-clasica-de-san-sebastian": "Clásica_de_San_Sebastián",

@@ -664,13 +664,15 @@ function profile(k){
   body=`${high}<div class="rcols"><div><h2>Results by race</h2><div class="rlist">${rows}</div></div><div>${terrain||cmp?'<h2>Statistics</h2>':''}${terrain}${cmp}</div></div>
   <p class="note">Based on the top 10s loaded for this site; team time trials and cancelled stages are not counted. This is not a full season record.</p>`;
  }
- return `<div class="band"><div class="wrap"><div><p class="crumb"><a href="#riders">Riders</a> / ${r.name}</p><div class="rid">${face(r.name)}<div><h1>${r.name}</h1><p>${[r.teams[y]||r.team,r.nat].filter(Boolean).join(' · ')}</p>${MOVES.filter(m=>m[0]===r.name).map(m=>`<span class="tag">Joins ${m[2]} for 2027</span>`).join('')}</div></div></div>
+ return `<div class="band"><div class="wrap"><div><p class="crumb"><a href="#riders">Riders</a> / ${r.name}</p><div class="rid">${face(r.name)}<div><h1>${r.name}</h1><p>${[r.teams[y]||r.team,r.nat].filter(Boolean).join(' · ')}</p>${credit(r.name)}${MOVES.filter(m=>m[0]===r.name).map(m=>`<span class="tag">Joins ${m[2]} for 2027</span>`).join('')}</div></div></div>
  ${facts.length?`<div class="rsum">${facts.map(([t,sub,c])=>`<div class="rgroup"><h2>${t}, ${y}<small>${sub}</small></h2><div class="facts">${[[c.wins,c.wins===1?'Win':'Wins'],[c.pod,c.pod===1?'Podium':'Podiums'],[c.top,c.top===1?'Top 10':'Top 10s']].map(([v,l])=>`<div><b>${v}</b>${l}</div>`).join('')}</div></div>`).join('')}</div>`:''}</div></div>
  <div class="tabs"><div class="wrap">${years.map(v=>`<button class="pill" data-season="${v}" aria-pressed="${v===y}">${v}</button>`).join('')}</div></div>
  <div class="wrap"><section>${body}</section></div>`;
 }
-const PH={};
-const face=n=>{const k=slug(n);let src=PH[k];if(!src){try{src=localStorage.getItem('ph-'+k)}catch(e){}}return`<div class="face" data-face="${k}">${src&&src.startsWith('data:image/')?`<img src="${src}" alt="${n}">`:n.split(' ').map(w=>w[0]).slice(0,2).join('')}</div>`};
+const PH={},PHOTOS=JSON.parse(document.getElementById('db').textContent).photos||{};
+const credit=n=>{const c=PHOTOS[slug(n)]?.credit;return c?`<p class="note">${c.replace(/[&<>"]/g,ch=>'&#'+ch.charCodeAt(0)+';')}</p>`:''};
+// a photo from the photos folder wins over one added in this browser only
+const face=n=>{const k=slug(n),own=PHOTOS[k]?.src;let src=own||PH[k];if(!src){try{src=localStorage.getItem('ph-'+k)}catch(e){}}return`<div class="face" data-face="${k}">${src&&(own||src.startsWith('data:image/'))?`<img src="${src}" alt="${n}">`:n.split(' ').map(w=>w[0]).slice(0,2).join('')}</div>`};
 function squad(name,old){
  const now=SOURCED[name]||[];
  const taken=new Set([...MOVES.map(m=>m[0]),...Object.values(SOURCED).flat()]);
@@ -688,7 +690,7 @@ function addPhoto(input){
  img.onload=()=>{const c=document.createElement('canvas'),m=Math.min(img.width,img.height);c.width=c.height=200;
   c.getContext('2d').drawImage(img,(img.width-m)/2,(img.height-m)/2,m,m,0,0,200,200);URL.revokeObjectURL(url);
   PH[k]=c.toDataURL('image/jpeg',.82);try{localStorage.setItem('ph-'+k,PH[k])}catch(e){}
-  document.querySelectorAll('[data-face="'+k+'"]').forEach(d=>d.innerHTML=`<img src="${PH[k]}" alt="">`)};
+  if(!PHOTOS[k])document.querySelectorAll('[data-face="'+k+'"]').forEach(d=>d.innerHTML=`<img src="${PH[k]}" alt="">`)};
  img.src=url;
 }
 const app=document.getElementById('app'),q=document.getElementById('q'),hits=document.getElementById('hits');

@@ -6,6 +6,7 @@
 - `data/*.json`: all the data
 - `update.py`: daily data update; new results, announced routes and Grand Tour startlists from Wikipedia, headlines from Cyclingnews (`--backtest 2026` compares results without writing)
 - `test_update.py`: offline tests for it
+- `photos/`: rider photos (see `photos/README.md`)
 - `.github/workflows/daily.yml`: runs daily at 00:17 Lisbon time and on every push
 
 ## Putting it online

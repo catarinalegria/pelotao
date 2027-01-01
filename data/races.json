@@ -1,0 +1,6054 @@
+{
+ "c-tour-down-under": {
+  "name": "Tour Down Under",
+  "country": "Australia",
+  "category": "2.UWT",
+  "worldTour": true,
+  "monument": false,
+  "order": 0,
+  "editions": {
+   "2027": {
+    "from": "01-19",
+    "to": "01-24",
+    "confirmed": [
+     {
+      "rider": "r-oscar-onley",
+      "sourceName": "IDL ProCycling",
+      "url": "https://www.idlprocycling.com/cycling/netcompany-ineoss-oscar-onley-returns-to-the-2027-tour-down-under"
+     },
+     {
+      "rider": "r-jai-hindley",
+      "sourceName": "IDL ProCycling",
+      "url": "https://www.idlprocycling.com/cycling/netcompany-ineoss-oscar-onley-returns-to-the-2027-tour-down-under"
+     },
+     {
+      "rider": "r-michael-storer",
+      "sourceName": "IDL ProCycling",
+      "url": "https://www.idlprocycling.com/cycling/netcompany-ineoss-oscar-onley-returns-to-the-2027-tour-down-under"
+     },
+     {
+      "rider": "r-luke-plapp",
+      "sourceName": "IDL ProCycling",
+      "url": "https://www.idlprocycling.com/cycling/netcompany-ineoss-oscar-onley-returns-to-the-2027-tour-down-under"
+     }
+    ],
+    "startlist": [
+     {
+      "team": "Jayco–AlUla",
+      "riders": [
+       "r-luke-plapp",
+       "r-sam-welsford",
+       "r-hamish-mackenzie",
+       "r-kelland-o-brien",
+       "r-felix-engelhardt",
+       "r-patrick-gamper",
+       "r-andrea-vendrame"
+      ]
+     },
+     {
+      "team": "XDS Astana",
+      "riders": [
+       "r-alessandro-romele",
+       "r-victor-langellotti",
+       "r-urko-berrade",
+       "r-henok-mulubrhan",
+       "r-anton-kuzmin",
+       "r-aaron-gate",
+       "r-nikiforos-arvanitou"
+      ]
+     },
+     {
+      "team": "Netcompany INEOS",
+      "riders": [
+       "r-oscar-onley"
+      ]
+     },
+     {
+      "team": "Red Bull–Bora–Hansgrohe",
+      "riders": [
+       "r-jai-hindley",
+       "r-laurence-pithie"
+      ]
+     },
+     {
+      "team": "Tudor",
+      "riders": [
+       "r-michael-storer"
+      ]
+     },
+     {
+      "team": "Pinarello–Q36.5",
+      "riders": [
+       "r-chris-harper"
+      ]
+     }
+    ],
+    "sources": [
+     [
+      "IDL ProCycling",
+      "https://www.idlprocycling.com/cycling/luke-plapp-sam-welsford-and-the-rest-of-jayco-alula-are-raring-to-go-for-the-2027-tour-down-under"
+     ],
+     [
+      "CyclingUpToDate",
+      "https://cyclinguptodate.com/cycling/tour-down-under-lineup-revealed-vuelta-a-espana-breakthrough-rider-spearheads-gc-ambitions"
+     ],
+     [
+      "Domestique",
+      "https://www.domestiquecycling.com/en/news/more-australian-stars-confirmed-for-2027-tour-down-under-as-pogacar-return-looks-unlikely/"
+     ],
+     [
+      "IDL ProCycling (INEOS)",
+      "https://www.idlprocycling.com/cycling/netcompany-ineoss-oscar-onley-returns-to-the-2027-tour-down-under"
+     ]
+    ]
+   },
+   "2026": {
+    "gc": [
+     {
+      "rider": "r-jay-vine",
+      "team": "UAE Team Emirates XRG",
+      "gap": "16h 44′ 54″"
+     },
+     {
+      "rider": "r-mauro-schmid",
+      "team": "Jayco–AlUla",
+      "gap": "+1′ 03″"
+     },
+     {
+      "rider": "r-harry-sweeny",
+      "team": "EF Education–EasyPost",
+      "gap": "+1′ 12″"
+     },
+     {
+      "rider": "r-marco-brenner",
+      "team": "Tudor",
+      "gap": "+1′ 14″"
+     },
+     {
+      "rider": "r-andreas-kron",
+      "team": "Uno-X Mobility",
+      "gap": "+1′ 16″"
+     },
+     {
+      "rider": "r-andrea-raccagni-noviero",
+      "team": "Soudal–Quick-Step",
+      "gap": "+1′ 19″"
+     },
+     {
+      "rider": "r-anthon-charmig",
+      "team": "Uno-X Mobility",
+      "gap": "+1′ 23″"
+     },
+     {
+      "rider": "r-filippo-zana",
+      "team": "Soudal–Quick-Step",
+      "gap": "+1′ 23″"
+     },
+     {
+      "rider": "r-matteo-sobrero",
+      "team": "Lidl–Trek",
+      "gap": "+1′ 27″"
+     },
+     {
+      "rider": "r-ben-o-connor",
+      "team": "Jayco–AlUla",
+      "gap": "+1′ 28″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2026_Tour_Down_Under",
+    "checked": "2026-12-29",
+    "jerseys": [
+     {
+      "title": "Sprints",
+      "rider": "r-tobias-lund-andresen"
+     },
+     {
+      "title": "Mountains",
+      "rider": "r-martin-urianstad"
+     },
+     {
+      "title": "Young rider",
+      "rider": "r-andrea-raccagni-noviero"
+     }
+    ]
+   },
+   "2025": {
+    "gc": [
+     {
+      "rider": "r-jhonatan-narvaez",
+      "team": "UAE Team Emirates XRG",
+      "gap": "19h 19′ 16″"
+     },
+     {
+      "rider": "r-javier-romo",
+      "team": "Movistar",
+      "gap": "+9″"
+     },
+     {
+      "rider": "r-finn-fisher-black",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": "+12″"
+     },
+     {
+      "rider": "r-oscar-onley",
+      "team": "Picnic–PostNL",
+      "gap": "+15″"
+     },
+     {
+      "rider": "r-bastien-tronchon",
+      "team": "Decathlon–AG2R La Mondiale",
+      "gap": "+24″"
+     },
+     {
+      "rider": "r-luke-plapp",
+      "team": "Jayco–AlUla",
+      "gap": "+24″"
+     },
+     {
+      "rider": "r-magnus-sheffield",
+      "team": "INEOS Grenadiers",
+      "gap": "+27″"
+     },
+     {
+      "rider": "r-thomas-gloag",
+      "team": "Visma–Lease a Bike",
+      "gap": "+27″"
+     },
+     {
+      "rider": "r-patrick-konrad",
+      "team": "Lidl–Trek",
+      "gap": "+31″"
+     },
+     {
+      "rider": "r-michael-woods",
+      "team": "Israel–Premier Tech",
+      "gap": "+47″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2025_Tour_Down_Under",
+    "checked": "2026-12-29",
+    "jerseys": [
+     {
+      "title": "Sprints",
+      "rider": "r-sam-welsford"
+     },
+     {
+      "title": "Mountains",
+      "rider": "r-fergus-browning"
+     },
+     {
+      "title": "Young rider",
+      "rider": "r-albert-withen-philipsen"
+     }
+    ]
+   }
+  },
+  "source": "Wikipedia",
+  "sourceUrl": "",
+  "status": "confirmed",
+  "checked": "2026-12-27"
+ },
+ "c-cadel-evans-great-ocean-road-race": {
+  "name": "Cadel Evans Great Ocean Road Race",
+  "country": "Australia",
+  "category": "1.UWT",
+  "worldTour": true,
+  "monument": false,
+  "order": 1,
+  "editions": {
+   "2027": {
+    "from": "01-31",
+    "to": "01-31"
+   },
+   "2026": {
+    "gc": [
+     {
+      "rider": "r-tobias-lund-andresen",
+      "team": "Decathlon CMA CGM",
+      "gap": "4h 15′ 25″"
+     },
+     {
+      "rider": "r-matthew-brennan",
+      "team": "Visma–Lease a Bike",
+      "gap": ""
+     },
+     {
+      "rider": "r-brady-gilmore",
+      "team": "NSN Cycling Team",
+      "gap": ""
+     },
+     {
+      "rider": "r-mauro-schmid",
+      "team": "Jayco–AlUla",
+      "gap": ""
+     },
+     {
+      "rider": "r-natnael-tesfatsion",
+      "team": "Movistar",
+      "gap": ""
+     },
+     {
+      "rider": "r-laurence-pithie",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": ""
+     },
+     {
+      "rider": "r-filippo-zana",
+      "team": "Soudal–Quick-Step",
+      "gap": ""
+     },
+     {
+      "rider": "r-gal-glivar",
+      "team": "Alpecin–Premier Tech",
+      "gap": ""
+     },
+     {
+      "rider": "r-francesco-busatto",
+      "team": "Alpecin–Premier Tech",
+      "gap": ""
+     },
+     {
+      "rider": "r-aaron-gate",
+      "team": "XDS Astana",
+      "gap": ""
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2026_Cadel_Evans_Great_Ocean_Road_Race",
+    "checked": "2026-12-30",
+    "date": "1 Feb",
+    "km": 182.3
+   },
+   "2025": {
+    "gc": [
+     {
+      "rider": "r-mauro-schmid",
+      "team": "Jayco–AlUla",
+      "gap": "4h 26′ 07″"
+     },
+     {
+      "rider": "r-aaron-gate",
+      "team": "XDS Astana",
+      "gap": "+3″"
+     },
+     {
+      "rider": "r-laurence-pithie",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": "+3″"
+     },
+     {
+      "rider": "r-javier-romo",
+      "team": "Movistar",
+      "gap": "+3″"
+     },
+     {
+      "rider": "r-andrea-bagioli",
+      "team": "Lidl–Trek",
+      "gap": "+3″"
+     },
+     {
+      "rider": "r-corbin-strong",
+      "team": "Israel–Premier Tech",
+      "gap": "+3″"
+     },
+     {
+      "rider": "r-magnus-sheffield",
+      "team": "Netcompany INEOS",
+      "gap": "+3″"
+     },
+     {
+      "rider": "r-remy-rochas",
+      "team": "Groupama–FDJ United",
+      "gap": "+3″"
+     },
+     {
+      "rider": "r-oscar-onley",
+      "team": "Picnic–PostNL",
+      "gap": "+3″"
+     },
+     {
+      "rider": "r-finn-fisher-black",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": "+8″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2025_Cadel_Evans_Great_Ocean_Road_Race",
+    "checked": "2026-12-30",
+    "date": "2 Feb",
+    "km": 183.8
+   }
+  },
+  "source": "Wikipedia",
+  "sourceUrl": "",
+  "status": "confirmed",
+  "checked": "2026-12-27"
+ },
+ "c-figueira-champions-classic": {
+  "name": "Figueira Champions Classic",
+  "country": "Portugal",
+  "category": "1.Pro",
+  "worldTour": false,
+  "monument": false,
+  "order": 2,
+  "editions": {
+   "2027": {
+    "from": "02-13",
+    "to": "02-13",
+    "confirmed": [
+     {
+      "rider": "r-joao-almeida",
+      "sourceName": "TopCycling",
+      "url": "https://www.topcycling.pt/keep-calm-joao-almeida-esta-de-volta-ao-tour-de-france/"
+     }
+    ],
+    "startlist": [
+     {
+      "team": "UAE Team Emirates XRG",
+      "riders": [
+       "r-joao-almeida"
+      ]
+     }
+    ],
+    "sources": [
+     [
+      "TopCycling",
+      "https://www.topcycling.pt/keep-calm-joao-almeida-esta-de-volta-ao-tour-de-france/"
+     ],
+     [
+      "Organiser roadbook",
+      "https://figueirachampionsclassic.com/percurso"
+     ]
+    ],
+    "km": 198.7
+   },
+   "2026": {
+    "gc": [
+     {
+      "rider": "r-antonio-morgado",
+      "team": "UAE Team Emirates XRG",
+      "gap": "4h 19′ 13″"
+     },
+     {
+      "rider": "r-alex-aranburu",
+      "team": "Cofidis",
+      "gap": "+0″"
+     },
+     {
+      "rider": "r-pau-marti",
+      "team": "NSN Cycling Team",
+      "gap": "+9″"
+     },
+     {
+      "rider": "r-jarno-widar",
+      "team": "Lotto–Intermarché",
+      "gap": "+10″"
+     },
+     {
+      "rider": "r-ion-izagirre",
+      "team": "Cofidis",
+      "gap": "+10″"
+     },
+     {
+      "rider": "r-brandon-mcnulty",
+      "team": "UAE Team Emirates XRG",
+      "gap": "+10″"
+     },
+     {
+      "rider": "r-marc-hirschi",
+      "team": "Tudor",
+      "gap": "+21″"
+     },
+     {
+      "rider": "r-felix-gro-schartner",
+      "team": "UAE Team Emirates XRG",
+      "gap": "+21″"
+     },
+     {
+      "rider": "r-daniel-martinez",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": "+21″"
+     },
+     {
+      "rider": "r-thomas-gloag",
+      "team": "Pinarello–Q36.5",
+      "gap": "+21″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2026_Figueira_Champions_Classic",
+    "checked": "2026-12-30",
+    "date": "14 Feb",
+    "km": 177.8
+   },
+   "2025": {
+    "gc": [
+     {
+      "rider": "r-antonio-morgado",
+      "team": "UAE Team Emirates XRG",
+      "gap": "4h 35′ 47″"
+     },
+     {
+      "rider": "r-paul-magnier",
+      "team": "Soudal–Quick-Step",
+      "gap": "+5″"
+     },
+     {
+      "rider": "r-mathias-vacek",
+      "team": "Lidl–Trek",
+      "gap": "+5″"
+     },
+     {
+      "rider": "r-samuel-watson",
+      "team": "INEOS Grenadiers",
+      "gap": "+5″"
+     },
+     {
+      "rider": "r-rui-costa",
+      "team": "EF Education–EasyPost",
+      "gap": "+5″"
+     },
+     {
+      "rider": "r-biniam-girmay",
+      "team": "Intermarché–Wanty",
+      "gap": "+5″"
+     },
+     {
+      "rider": "r-quinten-hermans",
+      "team": "Alpecin–Deceuninck",
+      "gap": "+5″"
+     },
+     {
+      "rider": "r-julian-alaphilippe",
+      "team": "Tudor",
+      "gap": "+5″"
+     },
+     {
+      "rider": "r-ruben-guerreiro",
+      "team": "Movistar",
+      "gap": "+5″"
+     },
+     {
+      "rider": "r-lorenzo-rota",
+      "team": "Intermarché–Wanty",
+      "gap": "+5″"
+     }
+    ],
+    "source": "Domestique",
+    "sourceUrl": "https://www.domestiquecycling.com/en/cycling-races/figueira-champions-classic/2025/race-results/",
+    "checked": "2026-12-29",
+    "date": "16 Feb",
+    "km": 192.7
+   }
+  },
+  "source": "Wikipedia",
+  "sourceUrl": "",
+  "status": "confirmed",
+  "checked": "2026-12-27"
+ },
+ "c-uae-tour": {
+  "name": "UAE Tour",
+  "country": "UAE",
+  "category": "2.UWT",
+  "worldTour": true,
+  "monument": false,
+  "order": 3,
+  "editions": {
+   "2027": {
+    "from": "02-15",
+    "to": "02-21",
+    "confirmed": [
+     {
+      "rider": "r-tadej-pogacar",
+      "sourceName": "TopCycling",
+      "url": "https://www.topcycling.pt/keep-calm-joao-almeida-esta-de-volta-ao-tour-de-france/"
+     },
+     {
+      "rider": "r-isaac-del-toro",
+      "sourceName": "TopCycling",
+      "url": "https://www.topcycling.pt/keep-calm-joao-almeida-esta-de-volta-ao-tour-de-france/"
+     }
+    ],
+    "startlist": [
+     {
+      "team": "UAE Team Emirates XRG",
+      "riders": [
+       "r-tadej-pogacar",
+       "r-isaac-del-toro"
+      ]
+     }
+    ],
+    "sources": [
+     [
+      "TopCycling",
+      "https://www.topcycling.pt/keep-calm-joao-almeida-esta-de-volta-ao-tour-de-france/"
+     ],
+     [
+      "Cyclingnews",
+      "https://www.cyclingnews.com/pro-cycling/training-camps/tadej-pogacar-aims-for-record-sixth-tour-de-france-title-isaac-del-toro-takes-on-giro-d-italia-as-uae-team-emirates-xrg-unveil-2027-rider-programmes/"
+     ]
+    ]
+   },
+   "2026": {
+    "gc": [
+     {
+      "rider": "r-isaac-del-toro",
+      "team": "UAE Team Emirates XRG",
+      "gap": "21h 10′ 30″"
+     },
+     {
+      "rider": "r-antonio-tiberi",
+      "team": "Bahrain Victorious",
+      "gap": "+20″"
+     },
+     {
+      "rider": "r-luke-plapp",
+      "team": "Jayco–AlUla",
+      "gap": "+1′ 14″"
+     },
+     {
+      "rider": "r-harold-tejada",
+      "team": "XDS Astana",
+      "gap": "+1′ 25″"
+     },
+     {
+      "rider": "r-felix-gall",
+      "team": "Decathlon CMA CGM",
+      "gap": "+1′ 34″"
+     },
+     {
+      "rider": "r-lennert-van-eetvelt",
+      "team": "Lotto–Intermarché",
+      "gap": "+1′ 44″"
+     },
+     {
+      "rider": "r-derek-gee-west",
+      "team": "Lidl–Trek",
+      "gap": "+1′ 47″"
+     },
+     {
+      "rider": "r-j-rgen-nordhagen",
+      "team": "Visma–Lease a Bike",
+      "gap": "+1′ 55″"
+     },
+     {
+      "rider": "r-tobias-halland-johannessen",
+      "team": "Uno-X Mobility",
+      "gap": "+2′ 08″"
+     },
+     {
+      "rider": "r-remco-evenepoel",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": "+2′ 25″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2026_UAE_Tour",
+    "checked": "2026-12-29",
+    "jerseys": [
+     {
+      "title": "Points",
+      "rider": "r-jonathan-milan"
+     },
+     {
+      "title": "Sprints",
+      "rider": "r-silvan-dillier"
+     },
+     {
+      "title": "Young rider",
+      "rider": "r-isaac-del-toro"
+     }
+    ]
+   },
+   "2025": {
+    "gc": [
+     {
+      "rider": "r-tadej-pogacar",
+      "team": "UAE Team Emirates XRG",
+      "gap": "23h 08′ 42″"
+     },
+     {
+      "rider": "r-giulio-ciccone",
+      "team": "Lidl–Trek",
+      "gap": "+1′ 14″"
+     },
+     {
+      "rider": "r-pello-bilbao",
+      "team": "Bahrain Victorious",
+      "gap": "+1′ 19″"
+     },
+     {
+      "rider": "r-ivan-romeo",
+      "team": "Movistar",
+      "gap": "+1′ 26″"
+     },
+     {
+      "rider": "r-oscar-onley",
+      "team": "Picnic–PostNL",
+      "gap": "+2′ 10″"
+     },
+     {
+      "rider": "r-finn-fisher-black",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": "+2′ 43″"
+     },
+     {
+      "rider": "r-pablo-castrillo",
+      "team": "Movistar",
+      "gap": "+2′ 59″"
+     },
+     {
+      "rider": "r-william-junior-lecerf",
+      "team": "Soudal–Quick-Step",
+      "gap": "+3′ 49″"
+     },
+     {
+      "rider": "r-harold-tejada",
+      "team": "XDS Astana",
+      "gap": "+3′ 52″"
+     },
+     {
+      "rider": "r-patrick-konrad",
+      "team": "Lidl–Trek",
+      "gap": "+4′ 00″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2025_UAE_Tour",
+    "checked": "2026-12-29",
+    "jerseys": [
+     {
+      "title": "Points",
+      "rider": "r-jonathan-milan"
+     },
+     {
+      "title": "Sprints",
+      "rider": "r--or-e-uric"
+     },
+     {
+      "title": "Young rider",
+      "rider": "r-ivan-romeo"
+     }
+    ]
+   }
+  },
+  "source": "Wikipedia",
+  "sourceUrl": "",
+  "status": "confirmed",
+  "checked": "2026-12-27"
+ },
+ "algarve": {
+  "name": "Volta ao Algarve",
+  "country": "Portugal",
+  "category": "2.Pro",
+  "worldTour": false,
+  "monument": false,
+  "order": 4,
+  "editions": {
+   "2027": {
+    "from": "02-17",
+    "to": "02-21",
+    "confirmed": [
+     {
+      "rider": "r-joao-almeida",
+      "sourceName": "organiser",
+      "url": "https://voltaaoalgarve.com/en/joao-almeida-confirmed-for-the-53rd-volta-ao-algarve/"
+     },
+     {
+      "rider": "r-paul-seixas",
+      "sourceName": "Record",
+      "url": "https://www.record.pt/modalidades/ciclismo/detalhe/paul-seixas-comeca-epoca-de-novo-na-volta-ao-algarve"
+     }
+    ],
+    "startlist": [
+     {
+      "team": "Decathlon CMA CGM",
+      "riders": [
+       "r-paul-seixas"
+      ]
+     },
+     {
+      "team": "Lidl–Trek",
+      "riders": []
+     },
+     {
+      "team": "UAE Team Emirates XRG",
+      "riders": [
+       "r-joao-almeida"
+      ]
+     }
+    ]
+   },
+   "2025": {
+    "gc": [
+     {
+      "rider": "r-jonas-vingegaard",
+      "team": "Visma–Lease a Bike",
+      "gap": "13h 19′ 30″"
+     },
+     {
+      "rider": "r-joao-almeida",
+      "team": "UAE Team Emirates XRG",
+      "gap": "+15″"
+     },
+     {
+      "rider": "r-laurens-de-plus",
+      "team": "INEOS Grenadiers",
+      "gap": "+24″"
+     },
+     {
+      "rider": "r-romain-gregoire",
+      "team": "Groupama–FDJ",
+      "gap": "+36″"
+     },
+     {
+      "rider": "r-max-schachmann",
+      "team": "Soudal–Quick-Step",
+      "gap": "+40″"
+     },
+     {
+      "rider": "r-neilson-powless",
+      "team": "EF Education–EasyPost",
+      "gap": "+43″"
+     },
+     {
+      "rider": "r-ilan-van-wilder",
+      "team": "Soudal–Quick-Step",
+      "gap": "+48″"
+     },
+     {
+      "rider": "r-primoz-roglic",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": "+53″"
+     },
+     {
+      "rider": "r-tao-geoghegan-hart",
+      "team": "Lidl–Trek",
+      "gap": "+54″"
+     },
+     {
+      "rider": "r-jan-christen",
+      "team": "UAE Team Emirates XRG",
+      "gap": "+57″"
+     }
+    ],
+    "jerseys": [
+     {
+      "title": "Points",
+      "rider": "r-jordi-meeus"
+     },
+     {
+      "title": "Mountains",
+      "rider": "r-nicolas-tivani"
+     },
+     {
+      "title": "Young rider",
+      "rider": "r-romain-gregoire"
+     }
+    ]
+   },
+   "2026": {
+    "gc": [
+     {
+      "rider": "r-juan-ayuso",
+      "team": "Lidl–Trek",
+      "gap": "15h 51′ 12″"
+     },
+     {
+      "rider": "r-paul-seixas",
+      "team": "Decathlon CMA CGM",
+      "gap": "+14″"
+     },
+     {
+      "rider": "r-joao-almeida",
+      "team": "UAE Team Emirates XRG",
+      "gap": "+59″"
+     },
+     {
+      "rider": "r-oscar-onley",
+      "team": "INEOS Grenadiers",
+      "gap": "+1′ 22″"
+     },
+     {
+      "rider": "r-kevin-vauquelin",
+      "team": "INEOS Grenadiers",
+      "gap": "+1′ 40″"
+     },
+     {
+      "rider": "r-matthew-riccitello",
+      "team": "Decathlon CMA CGM",
+      "gap": "+1′ 53″"
+     },
+     {
+      "rider": "r-daniel-martinez",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": "+1′ 53″"
+     },
+     {
+      "rider": "r-florian-lipowitz",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": "+2′ 15″"
+     },
+     {
+      "rider": "r-thymen-arensman",
+      "team": "INEOS Grenadiers",
+      "gap": "+2′ 18″"
+     },
+     {
+      "rider": "r-yannis-voisard",
+      "team": "Tudor",
+      "gap": "+2′ 35″"
+     }
+    ],
+    "jerseys": [
+     {
+      "title": "Points",
+      "rider": "r-paul-magnier"
+     },
+     {
+      "title": "Mountains",
+      "rider": "r-tomas-contte"
+     },
+     {
+      "title": "Young rider",
+      "rider": "r-paul-seixas"
+     }
+    ]
+   }
+  },
+  "source": "Wikipedia",
+  "sourceUrl": "",
+  "status": "confirmed",
+  "checked": "2026-12-27"
+ },
+ "c-omloop-het-nieuwsblad": {
+  "name": "Omloop Het Nieuwsblad",
+  "country": "Belgium",
+  "category": "1.UWT",
+  "worldTour": true,
+  "monument": false,
+  "order": 5,
+  "editions": {
+   "2027": {
+    "from": "02-27",
+    "to": "02-27",
+    "confirmed": [
+     {
+      "rider": "r-remco-evenepoel",
+      "sourceName": "Domestique",
+      "url": "https://www.domestiquecycling.com/en/news/evenepoel-confirms-expanded-classics-campaign-in-2027-before-taking-aim-at-tour/"
+     }
+    ],
+    "startlist": [
+     {
+      "team": "Red Bull–Bora–Hansgrohe",
+      "riders": [
+       "r-remco-evenepoel"
+      ]
+     }
+    ],
+    "sources": [
+     [
+      "Domestique",
+      "https://www.domestiquecycling.com/en/news/evenepoel-confirms-expanded-classics-campaign-in-2027-before-taking-aim-at-tour/"
+     ]
+    ]
+   },
+   "2026": {
+    "gc": [
+     {
+      "rider": "r-mathieu-van-der-poel",
+      "team": "Alpecin–Premier Tech",
+      "gap": "4h 53′ 55″"
+     },
+     {
+      "rider": "r-tim-van-dijke",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": "+22″"
+     },
+     {
+      "rider": "r-florian-vermeersch",
+      "team": "UAE Team Emirates XRG",
+      "gap": "+24″"
+     },
+     {
+      "rider": "r-christophe-laporte",
+      "team": "Visma–Lease a Bike",
+      "gap": "+53″"
+     },
+     {
+      "rider": "r-aime-de-gendt",
+      "team": "Pinarello–Q36.5",
+      "gap": "+54″"
+     },
+     {
+      "rider": "r-tobias-lund-andresen",
+      "team": "Decathlon CMA CGM",
+      "gap": "+57″"
+     },
+     {
+      "rider": "r-jordi-meeus",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": "+57″"
+     },
+     {
+      "rider": "r-anthony-turgis",
+      "team": "TotalEnergies",
+      "gap": "+57″"
+     },
+     {
+      "rider": "r-alexis-renard",
+      "team": "Cofidis",
+      "gap": "+57″"
+     },
+     {
+      "rider": "r-luke-lamperti",
+      "team": "EF Education–EasyPost",
+      "gap": "+57″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2026_Omloop_Het_Nieuwsblad",
+    "checked": "2026-12-29",
+    "date": "28 Feb",
+    "km": 207
+   },
+   "2025": {
+    "gc": [
+     {
+      "rider": "r-s-ren-w-renskjold",
+      "team": "Uno-X Mobility",
+      "gap": "4h 37′ 53″"
+     },
+     {
+      "rider": "r-paul-magnier",
+      "team": "Soudal–Quick-Step",
+      "gap": "+0″"
+     },
+     {
+      "rider": "r-jasper-philipsen",
+      "team": "Alpecin–Deceuninck",
+      "gap": "+0″"
+     },
+     {
+      "rider": "r-brent-van-moer",
+      "team": "Lotto",
+      "gap": "+0″"
+     },
+     {
+      "rider": "r-samuel-watson",
+      "team": "INEOS Grenadiers",
+      "gap": "+0″"
+     },
+     {
+      "rider": "r-lukas-kubis",
+      "team": "Unibet Tietema Rockets",
+      "gap": "+0″"
+     },
+     {
+      "rider": "r-piet-allegaert",
+      "team": "Cofidis",
+      "gap": "+0″"
+     },
+     {
+      "rider": "r-vincenzo-albanese",
+      "team": "EF Education–EasyPost",
+      "gap": "+0″"
+     },
+     {
+      "rider": "r-marijn-van-den-berg",
+      "team": "EF Education–EasyPost",
+      "gap": "+0″"
+     },
+     {
+      "rider": "r-lewis-askey",
+      "team": "Groupama–FDJ",
+      "gap": "+0″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2025_Omloop_Het_Nieuwsblad",
+    "checked": "2026-12-29",
+    "date": "1 Mar",
+    "km": 197
+   }
+  },
+  "source": "Wikipedia",
+  "sourceUrl": "",
+  "status": "confirmed",
+  "checked": "2026-12-27"
+ },
+ "c-strade-bianche": {
+  "name": "Strade Bianche",
+  "country": "Italy",
+  "category": "1.UWT",
+  "worldTour": true,
+  "monument": false,
+  "order": 6,
+  "editions": {
+   "2027": {
+    "from": "03-06",
+    "to": "03-06"
+   },
+   "2026": {
+    "gc": [
+     {
+      "rider": "r-tadej-pogacar",
+      "team": "UAE Team Emirates XRG",
+      "gap": "4h 45′ 15″"
+     },
+     {
+      "rider": "r-paul-seixas",
+      "team": "Decathlon CMA CGM",
+      "gap": "+1′ 00″"
+     },
+     {
+      "rider": "r-isaac-del-toro",
+      "team": "UAE Team Emirates XRG",
+      "gap": "+1′ 09″"
+     },
+     {
+      "rider": "r-romain-gregoire",
+      "team": "Groupama–FDJ United",
+      "gap": "+2′ 04″"
+     },
+     {
+      "rider": "r-gianni-vermeersch",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": "+2′ 04″"
+     },
+     {
+      "rider": "r-jan-christen",
+      "team": "UAE Team Emirates XRG",
+      "gap": "+2′ 07″"
+     },
+     {
+      "rider": "r-tom-pidcock",
+      "team": "Pinarello–Q36.5",
+      "gap": "+2′ 14″"
+     },
+     {
+      "rider": "r-matteo-jorgenson",
+      "team": "Visma–Lease a Bike",
+      "gap": "+2′ 20″"
+     },
+     {
+      "rider": "r-andreas-kron",
+      "team": "Uno-X Mobility",
+      "gap": "+3′ 46″"
+     },
+     {
+      "rider": "r-wout-van-aert",
+      "team": "Visma–Lease a Bike",
+      "gap": "+3′ 46″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2026_Strade_Bianche",
+    "checked": "2026-12-30",
+    "date": "7 Mar",
+    "km": 201
+   },
+   "2025": {
+    "gc": [
+     {
+      "rider": "r-tadej-pogacar",
+      "team": "UAE Team Emirates XRG",
+      "gap": "5h 13′ 58″"
+     },
+     {
+      "rider": "r-tom-pidcock",
+      "team": "Pinarello–Q36.5",
+      "gap": "+1′ 24″"
+     },
+     {
+      "rider": "r-tim-wellens",
+      "team": "UAE Team Emirates XRG",
+      "gap": "+2′ 12″"
+     },
+     {
+      "rider": "r-ben-healy",
+      "team": "EF Education–EasyPost",
+      "gap": "+3′ 23″"
+     },
+     {
+      "rider": "r-pello-bilbao",
+      "team": "Bahrain Victorious",
+      "gap": "+4′ 20″"
+     },
+     {
+      "rider": "r-magnus-cort",
+      "team": "Uno-X Mobility",
+      "gap": "+4′ 26″"
+     },
+     {
+      "rider": "r-gianni-vermeersch",
+      "team": "Alpecin–Deceuninck",
+      "gap": "+4′ 29″"
+     },
+     {
+      "rider": "r-michael-valgren",
+      "team": "EF Education–EasyPost",
+      "gap": "+4′ 37″"
+     },
+     {
+      "rider": "r-lennert-van-eetvelt",
+      "team": "Lotto–Intermarché",
+      "gap": "+4′ 47″"
+     },
+     {
+      "rider": "r-roger-adria",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": "+5′ 06″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2025_Strade_Bianche",
+    "checked": "2026-12-30",
+    "date": "8 Mar",
+    "km": 213
+   }
+  },
+  "source": "Wikipedia",
+  "sourceUrl": "",
+  "status": "confirmed",
+  "checked": "2026-12-27"
+ },
+ "c-paris-nice": {
+  "name": "Paris-Nice",
+  "country": "France",
+  "category": "2.UWT",
+  "worldTour": true,
+  "monument": false,
+  "order": 7,
+  "editions": {
+   "2027": {
+    "from": "03-07",
+    "to": "03-14"
+   },
+   "2026": {
+    "gc": [
+     {
+      "rider": "r-jonas-vingegaard",
+      "team": "Visma–Lease a Bike",
+      "gap": "25h 25′ 11″"
+     },
+     {
+      "rider": "r-daniel-martinez",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": "+4′ 23″"
+     },
+     {
+      "rider": "r-georg-steinhauser",
+      "team": "EF Education–EasyPost",
+      "gap": "+6′ 07″"
+     },
+     {
+      "rider": "r-kevin-vauquelin",
+      "team": "Netcompany INEOS",
+      "gap": "+6′ 24″"
+     },
+     {
+      "rider": "r-lenny-martinez",
+      "team": "Bahrain Victorious",
+      "gap": "+7′ 31″"
+     },
+     {
+      "rider": "r-marc-soler",
+      "team": "UAE Team Emirates XRG",
+      "gap": "+9′ 09″"
+     },
+     {
+      "rider": "r-ion-izagirre",
+      "team": "Cofidis",
+      "gap": "+9′ 19″"
+     },
+     {
+      "rider": "r-mathys-rondel",
+      "team": "Tudor",
+      "gap": "+10′ 23″"
+     },
+     {
+      "rider": "r-alex-baudin",
+      "team": "EF Education–EasyPost",
+      "gap": "+10′ 33″"
+     },
+     {
+      "rider": "r-harold-tejada",
+      "team": "XDS Astana",
+      "gap": "+11′ 40″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2026_Paris%E2%80%93Nice",
+    "checked": "2026-12-30",
+    "jerseys": [
+     {
+      "title": "Points",
+      "rider": "r-jonas-vingegaard"
+     },
+     {
+      "title": "Mountains",
+      "rider": "r-jonas-vingegaard"
+     },
+     {
+      "title": "Young rider",
+      "rider": "r-georg-steinhauser"
+     }
+    ],
+    "date": "8 Mar – 15 Mar",
+    "km": 1153.4
+   },
+   "2025": {
+    "gc": [
+     {
+      "rider": "r-matteo-jorgenson",
+      "team": "Visma–Lease a Bike",
+      "gap": "26h 26′ 42″"
+     },
+     {
+      "rider": "r-florian-lipowitz",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": "+1′ 15″"
+     },
+     {
+      "rider": "r-thymen-arensman",
+      "team": "Netcompany INEOS",
+      "gap": "+1′ 58″"
+     },
+     {
+      "rider": "r-magnus-sheffield",
+      "team": "Netcompany INEOS",
+      "gap": "+2′ 17″"
+     },
+     {
+      "rider": "r-michael-storer",
+      "team": "Tudor",
+      "gap": "+3′ 03″"
+     },
+     {
+      "rider": "r-joao-almeida",
+      "team": "UAE Team Emirates XRG",
+      "gap": "+3′ 57″"
+     },
+     {
+      "rider": "r-clement-champoussin",
+      "team": "XDS Astana",
+      "gap": "+4′ 00″"
+     },
+     {
+      "rider": "r-harold-tejada",
+      "team": "XDS Astana",
+      "gap": "+4′ 53″"
+     },
+     {
+      "rider": "r-tobias-foss",
+      "team": "Netcompany INEOS",
+      "gap": "+4′ 59″"
+     },
+     {
+      "rider": "r-ilan-van-wilder",
+      "team": "Soudal–Quick-Step",
+      "gap": "+5′ 26″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2025_Paris%E2%80%93Nice",
+    "checked": "2026-12-30",
+    "jerseys": [
+     {
+      "title": "Points",
+      "rider": "r-mads-pedersen"
+     },
+     {
+      "title": "Mountains",
+      "rider": "r-thomas-gachignard"
+     },
+     {
+      "title": "Young rider",
+      "rider": "r-florian-lipowitz"
+     }
+    ],
+    "date": "9 Mar – 16 Mar"
+   }
+  },
+  "source": "Wikipedia",
+  "sourceUrl": "",
+  "status": "confirmed",
+  "checked": "2026-12-27"
+ },
+ "c-tirreno-adriatico": {
+  "name": "Tirreno-Adriatico",
+  "country": "Italy",
+  "category": "2.UWT",
+  "worldTour": true,
+  "monument": false,
+  "order": 8,
+  "editions": {
+   "2027": {
+    "from": "03-08",
+    "to": "03-14"
+   },
+   "2026": {
+    "gc": [
+     {
+      "rider": "r-isaac-del-toro",
+      "team": "UAE Team Emirates XRG",
+      "gap": "28h 02′ 14″"
+     },
+     {
+      "rider": "r-matteo-jorgenson",
+      "team": "Visma–Lease a Bike",
+      "gap": "+40″"
+     },
+     {
+      "rider": "r-giulio-pellizzari",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": "+42″"
+     },
+     {
+      "rider": "r-tobias-halland-johannessen",
+      "team": "Uno-X Mobility",
+      "gap": "+1′ 14″"
+     },
+     {
+      "rider": "r-primoz-roglic",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": "+1′ 21″"
+     },
+     {
+      "rider": "r-giulio-ciccone",
+      "team": "Lidl–Trek",
+      "gap": "+1′ 26″"
+     },
+     {
+      "rider": "r-santiago-buitrago",
+      "team": "Bahrain Victorious",
+      "gap": "+1′ 49″"
+     },
+     {
+      "rider": "r-ben-healy",
+      "team": "EF Education–EasyPost",
+      "gap": "+1′ 55″"
+     },
+     {
+      "rider": "r-magnus-sheffield",
+      "team": "Netcompany INEOS",
+      "gap": "+2′ 02″"
+     },
+     {
+      "rider": "r-alessandro-pinarello",
+      "team": "NSN Cycling Team",
+      "gap": "+2′ 06″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2026_Tirreno%E2%80%93Adriatico",
+    "checked": "2026-12-30",
+    "jerseys": [
+     {
+      "title": "Points",
+      "rider": "r-isaac-del-toro"
+     },
+     {
+      "title": "Mountains",
+      "rider": "r-diego-pablo-sevilla"
+     },
+     {
+      "title": "Young rider",
+      "rider": "r-isaac-del-toro"
+     }
+    ],
+    "date": "9 Mar – 15 Mar",
+    "km": 1165.5
+   },
+   "2025": {
+    "gc": [
+     {
+      "rider": "r-juan-ayuso",
+      "team": "UAE Team Emirates XRG",
+      "gap": "28h 41′ 24″"
+     },
+     {
+      "rider": "r-filippo-ganna",
+      "team": "Netcompany INEOS",
+      "gap": "+35″"
+     },
+     {
+      "rider": "r-antonio-tiberi",
+      "team": "Bahrain Victorious",
+      "gap": "+36″"
+     },
+     {
+      "rider": "r-derek-gee-west",
+      "team": "Israel–Premier Tech",
+      "gap": "+42″"
+     },
+     {
+      "rider": "r-jai-hindley",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": "+53″"
+     },
+     {
+      "rider": "r-tom-pidcock",
+      "team": "Pinarello–Q36.5",
+      "gap": "+56″"
+     },
+     {
+      "rider": "r-mikel-landa",
+      "team": "Soudal–Quick-Step",
+      "gap": "+1′ 05″"
+     },
+     {
+      "rider": "r-david-de-la-cruz",
+      "team": "Pinarello–Q36.5",
+      "gap": "+1′ 32″"
+     },
+     {
+      "rider": "r-pello-bilbao",
+      "team": "Bahrain Victorious",
+      "gap": "+1′ 32″"
+     },
+     {
+      "rider": "r-mattia-cattaneo",
+      "team": "Soudal–Quick-Step",
+      "gap": "+1′ 38″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2025_Tirreno%E2%80%93Adriatico",
+    "checked": "2026-12-30",
+    "jerseys": [
+     {
+      "title": "Points",
+      "rider": "r-jonathan-milan"
+     },
+     {
+      "title": "Mountains",
+      "rider": "r-manuele-tarozzi"
+     },
+     {
+      "title": "Young rider",
+      "rider": "r-juan-ayuso"
+     }
+    ],
+    "date": "10 Mar – 16 Mar",
+    "km": 1147.5
+   }
+  },
+  "source": "Wikipedia",
+  "sourceUrl": "",
+  "status": "confirmed",
+  "checked": "2026-12-27"
+ },
+ "c-milan-san-remo": {
+  "name": "Milan-San Remo",
+  "country": "Italy",
+  "category": "1.UWT",
+  "worldTour": true,
+  "monument": true,
+  "order": 9,
+  "editions": {
+   "2027": {
+    "from": "03-20",
+    "to": "03-20"
+   },
+   "2026": {
+    "gc": [
+     {
+      "rider": "r-tadej-pogacar",
+      "team": "UAE Team Emirates XRG",
+      "gap": "6h 35′ 49″"
+     },
+     {
+      "rider": "r-tom-pidcock",
+      "team": "Pinarello–Q36.5",
+      "gap": ""
+     },
+     {
+      "rider": "r-wout-van-aert",
+      "team": "Visma–Lease a Bike",
+      "gap": "+4″"
+     },
+     {
+      "rider": "r-mads-pedersen",
+      "team": "Lidl–Trek",
+      "gap": "+4″"
+     },
+     {
+      "rider": "r-corbin-strong",
+      "team": "NSN Cycling Team",
+      "gap": "+4″"
+     },
+     {
+      "rider": "r-andrea-vendrame",
+      "team": "Jayco–AlUla",
+      "gap": "+4″"
+     },
+     {
+      "rider": "r-jasper-stuyven",
+      "team": "Soudal–Quick-Step",
+      "gap": "+4″"
+     },
+     {
+      "rider": "r-mathieu-van-der-poel",
+      "team": "Alpecin–Premier Tech",
+      "gap": "+4″"
+     },
+     {
+      "rider": "r-matteo-trentin",
+      "team": "Tudor",
+      "gap": "+4″"
+     },
+     {
+      "rider": "r-edoardo-zambanini",
+      "team": "Bahrain Victorious",
+      "gap": "+4″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2026_Milan%E2%80%93San_Remo",
+    "checked": "2026-12-30",
+    "date": "21 Mar",
+    "km": 298
+   },
+   "2025": {
+    "gc": [
+     {
+      "rider": "r-mathieu-van-der-poel",
+      "team": "Alpecin–Deceuninck",
+      "gap": "6h 22′ 53″"
+     },
+     {
+      "rider": "r-filippo-ganna",
+      "team": "Netcompany INEOS",
+      "gap": ""
+     },
+     {
+      "rider": "r-tadej-pogacar",
+      "team": "UAE Team Emirates XRG",
+      "gap": ""
+     },
+     {
+      "rider": "r-michael-matthews",
+      "team": "Jayco–AlUla",
+      "gap": "+43″"
+     },
+     {
+      "rider": "r-kaden-groves",
+      "team": "Alpecin–Deceuninck",
+      "gap": "+43″"
+     },
+     {
+      "rider": "r-magnus-cort",
+      "team": "Uno-X Mobility",
+      "gap": "+43″"
+     },
+     {
+      "rider": "r-mads-pedersen",
+      "team": "Lidl–Trek",
+      "gap": "+43″"
+     },
+     {
+      "rider": "r-olav-kooij",
+      "team": "Visma–Lease a Bike",
+      "gap": "+43″"
+     },
+     {
+      "rider": "r-matteo-trentin",
+      "team": "Tudor",
+      "gap": "+43″"
+     },
+     {
+      "rider": "r-fred-wright",
+      "team": "Bahrain Victorious",
+      "gap": "+43″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2025_Milan%E2%80%93San_Remo",
+    "checked": "2026-12-30",
+    "date": "22 Mar",
+    "km": 289
+   }
+  },
+  "source": "Wikipedia",
+  "sourceUrl": "",
+  "status": "confirmed",
+  "checked": "2026-12-27"
+ },
+ "c-volta-a-catalunya": {
+  "name": "Volta a Catalunya",
+  "country": "Spain",
+  "category": "2.UWT",
+  "worldTour": true,
+  "monument": false,
+  "order": 10,
+  "editions": {
+   "2027": {
+    "from": "03-22",
+    "to": "03-28",
+    "confirmed": [
+     {
+      "rider": "r-florian-lipowitz",
+      "sourceName": "Domestique",
+      "url": "https://www.domestiquecycling.com/en/news/giro-tour-or-vuelta-the-early-grand-tour-plans-for-2027s-gc-contenders/"
+     },
+     {
+      "rider": "r-giulio-pellizzari",
+      "sourceName": "Domestique",
+      "url": "https://www.domestiquecycling.com/en/news/giro-tour-or-vuelta-the-early-grand-tour-plans-for-2027s-gc-contenders/"
+     },
+     {
+      "rider": "r-jai-hindley",
+      "sourceName": "Domestique",
+      "url": "https://www.domestiquecycling.com/en/news/giro-tour-or-vuelta-the-early-grand-tour-plans-for-2027s-gc-contenders/"
+     }
+    ],
+    "startlist": [
+     {
+      "team": "Red Bull–Bora–Hansgrohe",
+      "riders": [
+       "r-florian-lipowitz",
+       "r-giulio-pellizzari",
+       "r-jai-hindley"
+      ]
+     }
+    ],
+    "sources": [
+     [
+      "Domestique",
+      "https://www.domestiquecycling.com/en/news/giro-tour-or-vuelta-the-early-grand-tour-plans-for-2027s-gc-contenders/"
+     ]
+    ]
+   },
+   "2026": {
+    "gc": [
+     {
+      "rider": "r-jonas-vingegaard",
+      "team": "Visma–Lease a Bike",
+      "gap": "25h 56′ 36″"
+     },
+     {
+      "rider": "r-lenny-martinez",
+      "team": "Bahrain Victorious",
+      "gap": "+1′ 22″"
+     },
+     {
+      "rider": "r-florian-lipowitz",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": "+1′ 30″"
+     },
+     {
+      "rider": "r-valentin-paret-peintre",
+      "team": "Soudal–Quick-Step",
+      "gap": "+1′ 43″"
+     },
+     {
+      "rider": "r-remco-evenepoel",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": "+2′ 13″"
+     },
+     {
+      "rider": "r-felix-gall",
+      "team": "Decathlon CMA CGM",
+      "gap": "+3′ 17″"
+     },
+     {
+      "rider": "r-mattias-skjelmose",
+      "team": "Lidl–Trek",
+      "gap": "+4′ 11″"
+     },
+     {
+      "rider": "r-cian-uijtdebroeks",
+      "team": "Movistar",
+      "gap": "+5′ 20″"
+     },
+     {
+      "rider": "r-matthew-riccitello",
+      "team": "Decathlon CMA CGM",
+      "gap": "+5′ 25″"
+     },
+     {
+      "rider": "r-richard-carapaz",
+      "team": "EF Education–EasyPost",
+      "gap": "+5′ 36″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2026_Volta_a_Catalunya",
+    "checked": "2026-12-30",
+    "jerseys": [
+     {
+      "title": "Points",
+      "rider": "r-dorian-godon"
+     },
+     {
+      "title": "Mountains",
+      "rider": "r-giulio-ciccone"
+     },
+     {
+      "title": "Young rider",
+      "rider": "r-lenny-martinez"
+     }
+    ],
+    "date": "23 Mar – 29 Mar",
+    "km": 1056.9
+   },
+   "2025": {
+    "gc": [
+     {
+      "rider": "r-primoz-roglic",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": "24h 46′ 21″"
+     },
+     {
+      "rider": "r-juan-ayuso",
+      "team": "UAE Team Emirates XRG",
+      "gap": "+28″"
+     },
+     {
+      "rider": "r-enric-mas",
+      "team": "Movistar",
+      "gap": "+53″"
+     },
+     {
+      "rider": "r-mikel-landa",
+      "team": "Soudal–Quick-Step",
+      "gap": "+54″"
+     },
+     {
+      "rider": "r-lenny-martinez",
+      "team": "Bahrain Victorious",
+      "gap": "+1′ 00″"
+     },
+     {
+      "rider": "r-laurens-de-plus",
+      "team": "Netcompany INEOS",
+      "gap": "+1′ 20″"
+     },
+     {
+      "rider": "r-egan-bernal",
+      "team": "Netcompany INEOS",
+      "gap": "+1′ 31″"
+     },
+     {
+      "rider": "r-lennert-van-eetvelt",
+      "team": "Lotto–Intermarché",
+      "gap": "+1′ 33″"
+     },
+     {
+      "rider": "r-simon-yates",
+      "team": "Visma–Lease a Bike",
+      "gap": "+1′ 46″"
+     },
+     {
+      "rider": "r-richard-carapaz",
+      "team": "EF Education–EasyPost",
+      "gap": "+1′ 59″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2025_Volta_a_Catalunya",
+    "checked": "2026-12-30",
+    "jerseys": [
+     {
+      "title": "Points",
+      "rider": "r-primoz-roglic"
+     },
+     {
+      "title": "Mountains",
+      "rider": "r-primoz-roglic"
+     },
+     {
+      "title": "Young rider",
+      "rider": "r-juan-ayuso"
+     }
+    ],
+    "date": "24 Mar – 30 Mar",
+    "km": 1095.1
+   }
+  },
+  "source": "Wikipedia",
+  "sourceUrl": "",
+  "status": "confirmed",
+  "checked": "2026-12-27"
+ },
+ "c-classic-brugge-de-panne": {
+  "name": "Classic Brugge-De Panne",
+  "country": "Belgium",
+  "category": "1.UWT",
+  "worldTour": true,
+  "monument": false,
+  "order": 11,
+  "editions": {
+   "2027": {
+    "from": "03-24",
+    "to": "03-24"
+   },
+   "2025": {
+    "gc": [
+     {
+      "rider": "r-juan-sebastian-molano",
+      "team": "UAE Team Emirates XRG",
+      "gap": "4h 07′ 23″"
+     },
+     {
+      "rider": "r-jonathan-milan",
+      "team": "Lidl–Trek",
+      "gap": ""
+     },
+     {
+      "rider": "r-madis-mihkels",
+      "team": "EF Education–EasyPost",
+      "gap": ""
+     },
+     {
+      "rider": "r-phil-bauhaus",
+      "team": "Bahrain Victorious",
+      "gap": ""
+     },
+     {
+      "rider": "r-erlend-blikra",
+      "team": "Uno-X Mobility",
+      "gap": ""
+     },
+     {
+      "rider": "r-max-kanter",
+      "team": "XDS Astana",
+      "gap": ""
+     },
+     {
+      "rider": "r-alexis-renard",
+      "team": "Cofidis",
+      "gap": ""
+     },
+     {
+      "rider": "r-laurenz-rex",
+      "team": "Lotto–Intermarché",
+      "gap": ""
+     },
+     {
+      "rider": "r-dylan-groenewegen",
+      "team": "Jayco–AlUla",
+      "gap": ""
+     },
+     {
+      "rider": "r-sam-welsford",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": ""
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2025_Classic_Brugge%E2%80%93De_Panne",
+    "checked": "2026-12-30",
+    "date": "26 Mar",
+    "km": 195.6
+   },
+   "2026": {
+    "gc": [
+     {
+      "rider": "r-dylan-groenewegen",
+      "team": "Unibet Tietema Rockets",
+      "gap": "4h 15′ 57″"
+     },
+     {
+      "rider": "r-jasper-philipsen",
+      "team": "Alpecin–Premier Tech",
+      "gap": ""
+     },
+     {
+      "rider": "r-max-kanter",
+      "team": "XDS Astana",
+      "gap": ""
+     },
+     {
+      "rider": "r-stanis-aw-anio-kowski",
+      "team": "Cofidis",
+      "gap": ""
+     },
+     {
+      "rider": "r-luca-mozzato",
+      "team": "Tudor",
+      "gap": ""
+     },
+     {
+      "rider": "r-pavel-bittner",
+      "team": "Picnic–PostNL",
+      "gap": ""
+     },
+     {
+      "rider": "r-ivan-garcia-cortina",
+      "team": "Movistar",
+      "gap": ""
+     },
+     {
+      "rider": "r-laurenz-rex",
+      "team": "Soudal–Quick-Step",
+      "gap": ""
+     },
+     {
+      "rider": "r-luke-lamperti",
+      "team": "EF Education–EasyPost",
+      "gap": ""
+     },
+     {
+      "rider": "r-steffen-de-schuyteneer",
+      "team": "Lotto–Intermarché",
+      "gap": ""
+     }
+    ],
+    "source": "Domestique",
+    "sourceUrl": "https://www.domestiquecycling.com/en/cycling-races/classic-brugge-de-panne/2026/race-results/",
+    "checked": "2026-12-30",
+    "date": "25 Mar",
+    "km": 201.5
+   }
+  },
+  "source": "Wikipedia",
+  "sourceUrl": "",
+  "status": "confirmed",
+  "checked": "2026-12-27"
+ },
+ "c-e3-saxo-classic": {
+  "name": "E3 Saxo Classic",
+  "country": "Belgium",
+  "category": "1.UWT",
+  "worldTour": true,
+  "monument": false,
+  "order": 12,
+  "editions": {
+   "2027": {
+    "from": "03-26",
+    "to": "03-26"
+   },
+   "2026": {
+    "gc": [
+     {
+      "rider": "r-mathieu-van-der-poel",
+      "team": "Alpecin–Premier Tech",
+      "gap": "4h 45′ 15″"
+     },
+     {
+      "rider": "r-per-strand-hagenes",
+      "team": "Visma–Lease a Bike",
+      "gap": "+3″"
+     },
+     {
+      "rider": "r-florian-vermeersch",
+      "team": "UAE Team Emirates XRG",
+      "gap": "+3″"
+     },
+     {
+      "rider": "r-stan-dewulf",
+      "team": "Decathlon CMA CGM",
+      "gap": "+3″"
+     },
+     {
+      "rider": "r-jonas-abrahamsen",
+      "team": "Uno-X Mobility",
+      "gap": "+3″"
+     },
+     {
+      "rider": "r-tobias-lund-andresen",
+      "team": "Decathlon CMA CGM",
+      "gap": "+24″"
+     },
+     {
+      "rider": "r-christophe-laporte",
+      "team": "Visma–Lease a Bike",
+      "gap": "+24″"
+     },
+     {
+      "rider": "r-gianni-vermeersch",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": "+24″"
+     },
+     {
+      "rider": "r-mads-pedersen",
+      "team": "Lidl–Trek",
+      "gap": "+24″"
+     },
+     {
+      "rider": "r-matteo-trentin",
+      "team": "Tudor",
+      "gap": "+24″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2026_E3_Saxo_Classic",
+    "checked": "2026-12-30",
+    "date": "27 Mar",
+    "km": 208.8
+   },
+   "2025": {
+    "gc": [
+     {
+      "rider": "r-mathieu-van-der-poel",
+      "team": "Alpecin–Deceuninck",
+      "gap": "4h 38′ 11″"
+     },
+     {
+      "rider": "r-mads-pedersen",
+      "team": "Lidl–Trek",
+      "gap": "+1′ 05″"
+     },
+     {
+      "rider": "r-filippo-ganna",
+      "team": "Netcompany INEOS",
+      "gap": "+2′ 04″"
+     },
+     {
+      "rider": "r-casper-pedersen",
+      "team": "Soudal–Quick-Step",
+      "gap": "+2′ 33″"
+     },
+     {
+      "rider": "r-jasper-stuyven",
+      "team": "Lidl–Trek",
+      "gap": "+2′ 33″"
+     },
+     {
+      "rider": "r-stefan-kung",
+      "team": "Groupama–FDJ United",
+      "gap": "+2′ 33″"
+     },
+     {
+      "rider": "r-aime-de-gendt",
+      "team": "Cofidis",
+      "gap": "+2′ 33″"
+     },
+     {
+      "rider": "r-tim-wellens",
+      "team": "UAE Team Emirates XRG",
+      "gap": "+2′ 35″"
+     },
+     {
+      "rider": "r-matteo-jorgenson",
+      "team": "Visma–Lease a Bike",
+      "gap": "+2′ 38″"
+     },
+     {
+      "rider": "r-mike-teunissen",
+      "team": "XDS Astana",
+      "gap": "+2′ 43″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2025_E3_Saxo_Classic",
+    "checked": "2026-12-30",
+    "date": "28 Mar",
+    "km": 208
+   }
+  },
+  "source": "Wikipedia",
+  "sourceUrl": "",
+  "status": "confirmed",
+  "checked": "2026-12-27"
+ },
+ "c-gent-wevelgem": {
+  "name": "Gent-Wevelgem",
+  "country": "Belgium",
+  "category": "1.UWT",
+  "worldTour": true,
+  "monument": false,
+  "order": 13,
+  "editions": {
+   "2027": {
+    "from": "03-28",
+    "to": "03-28"
+   },
+   "2026": {
+    "gc": [
+     {
+      "rider": "r-jasper-philipsen",
+      "team": "Alpecin–Premier Tech",
+      "gap": "5h 08′ 03″"
+     },
+     {
+      "rider": "r-tobias-lund-andresen",
+      "team": "Decathlon CMA CGM",
+      "gap": ""
+     },
+     {
+      "rider": "r-christophe-laporte",
+      "team": "Visma–Lease a Bike",
+      "gap": ""
+     },
+     {
+      "rider": "r-arnaud-de-lie",
+      "team": "Lotto–Intermarché",
+      "gap": ""
+     },
+     {
+      "rider": "r-robert-donaldson",
+      "team": "Jayco–AlUla",
+      "gap": ""
+     },
+     {
+      "rider": "r-matteo-trentin",
+      "team": "Tudor",
+      "gap": ""
+     },
+     {
+      "rider": "r-luca-mozzato",
+      "team": "Tudor",
+      "gap": ""
+     },
+     {
+      "rider": "r-aime-de-gendt",
+      "team": "Pinarello–Q36.5",
+      "gap": ""
+     },
+     {
+      "rider": "r-jonas-abrahamsen",
+      "team": "Uno-X Mobility",
+      "gap": ""
+     },
+     {
+      "rider": "r-jasper-stuyven",
+      "team": "Soudal–Quick-Step",
+      "gap": ""
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2026_Gent%E2%80%93Wevelgem",
+    "checked": "2026-12-30",
+    "date": "29 Mar",
+    "km": 240.8
+   },
+   "2025": {
+    "gc": [
+     {
+      "rider": "r-mads-pedersen",
+      "team": "Lidl–Trek",
+      "gap": "5h 30′ 21″"
+     },
+     {
+      "rider": "r-tim-merlier",
+      "team": "Soudal–Quick-Step",
+      "gap": "+49″"
+     },
+     {
+      "rider": "r-jonathan-milan",
+      "team": "Lidl–Trek",
+      "gap": "+49″"
+     },
+     {
+      "rider": "r-alexander-kristoff",
+      "team": "Uno-X Mobility",
+      "gap": "+49″"
+     },
+     {
+      "rider": "r-hugo-hofstetter",
+      "team": "Israel–Premier Tech",
+      "gap": "+49″"
+     },
+     {
+      "rider": "r-davide-ballerini",
+      "team": "XDS Astana",
+      "gap": "+49″"
+     },
+     {
+      "rider": "r-biniam-girmay",
+      "team": "Lotto–Intermarché",
+      "gap": "+49″"
+     },
+     {
+      "rider": "r-jenno-berckmoes",
+      "team": "Lotto–Intermarché",
+      "gap": "+49″"
+     },
+     {
+      "rider": "r-jordi-meeus",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": "+49″"
+     },
+     {
+      "rider": "r-laurenz-rex",
+      "team": "Lotto–Intermarché",
+      "gap": "+49″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2025_Gent%E2%80%93Wevelgem",
+    "checked": "2026-12-30",
+    "date": "30 Mar",
+    "km": 250.3
+   }
+  },
+  "source": "Wikipedia",
+  "sourceUrl": "",
+  "status": "confirmed",
+  "checked": "2026-12-27"
+ },
+ "c-dwars-door-vlaanderen": {
+  "name": "Dwars door Vlaanderen",
+  "country": "Belgium",
+  "category": "1.UWT",
+  "worldTour": true,
+  "monument": false,
+  "order": 14,
+  "editions": {
+   "2027": {
+    "from": "03-31",
+    "to": "03-31"
+   },
+   "2026": {
+    "gc": [
+     {
+      "rider": "r-filippo-ganna",
+      "team": "Netcompany INEOS",
+      "gap": "3h 48′ 27″"
+     },
+     {
+      "rider": "r-wout-van-aert",
+      "team": "Visma–Lease a Bike",
+      "gap": ""
+     },
+     {
+      "rider": "r-s-ren-w-renskjold",
+      "team": "Uno-X Mobility",
+      "gap": ""
+     },
+     {
+      "rider": "r-biniam-girmay",
+      "team": "NSN Cycling Team",
+      "gap": ""
+     },
+     {
+      "rider": "r-laurence-pithie",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": ""
+     },
+     {
+      "rider": "r-orluis-aular",
+      "team": "Movistar",
+      "gap": ""
+     },
+     {
+      "rider": "r-christophe-laporte",
+      "team": "Visma–Lease a Bike",
+      "gap": ""
+     },
+     {
+      "rider": "r-jasper-philipsen",
+      "team": "Alpecin–Premier Tech",
+      "gap": ""
+     },
+     {
+      "rider": "r-vito-braet",
+      "team": "Lotto–Intermarché",
+      "gap": ""
+     },
+     {
+      "rider": "r-mads-pedersen",
+      "team": "Lidl–Trek",
+      "gap": ""
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2026_Dwars_door_Vlaanderen",
+    "checked": "2026-12-30",
+    "date": "1 Apr",
+    "km": 184.5
+   },
+   "2025": {
+    "gc": [
+     {
+      "rider": "r-neilson-powless",
+      "team": "EF Education–EasyPost",
+      "gap": "3h 57′ 14″"
+     },
+     {
+      "rider": "r-wout-van-aert",
+      "team": "Visma–Lease a Bike",
+      "gap": ""
+     },
+     {
+      "rider": "r-tiesj-benoot",
+      "team": "Visma–Lease a Bike",
+      "gap": ""
+     },
+     {
+      "rider": "r-matteo-jorgenson",
+      "team": "Visma–Lease a Bike",
+      "gap": "+5″"
+     },
+     {
+      "rider": "r-mads-pedersen",
+      "team": "Lidl–Trek",
+      "gap": "+45″"
+     },
+     {
+      "rider": "r-tibor-del-grosso",
+      "team": "Alpecin–Deceuninck",
+      "gap": "+45″"
+     },
+     {
+      "rider": "r-dries-de-bondt",
+      "team": "Decathlon–AG2R La Mondiale",
+      "gap": "+47″"
+     },
+     {
+      "rider": "r-arjen-livyns",
+      "team": "Lotto–Intermarché",
+      "gap": "+47″"
+     },
+     {
+      "rider": "r-stefan-kung",
+      "team": "Groupama–FDJ United",
+      "gap": "+47″"
+     },
+     {
+      "rider": "r-alec-segaert",
+      "team": "Lotto–Intermarché",
+      "gap": "+47″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2025_Dwars_door_Vlaanderen",
+    "checked": "2026-12-30",
+    "date": "2 Apr",
+    "km": 184.2
+   }
+  },
+  "source": "Wikipedia",
+  "sourceUrl": "",
+  "status": "confirmed",
+  "checked": "2026-12-27"
+ },
+ "c-tour-of-flanders": {
+  "name": "Tour of Flanders",
+  "country": "Belgium",
+  "category": "1.UWT",
+  "worldTour": true,
+  "monument": true,
+  "order": 15,
+  "editions": {
+   "2027": {
+    "from": "04-04",
+    "to": "04-04"
+   },
+   "2026": {
+    "gc": [
+     {
+      "rider": "r-tadej-pogacar",
+      "team": "UAE Team Emirates XRG",
+      "gap": "6h 20′ 07″"
+     },
+     {
+      "rider": "r-mathieu-van-der-poel",
+      "team": "Alpecin–Premier Tech",
+      "gap": "+34″"
+     },
+     {
+      "rider": "r-remco-evenepoel",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": "+1′ 11″"
+     },
+     {
+      "rider": "r-wout-van-aert",
+      "team": "Visma–Lease a Bike",
+      "gap": "+2′ 04″"
+     },
+     {
+      "rider": "r-mads-pedersen",
+      "team": "Lidl–Trek",
+      "gap": "+2′ 48″"
+     },
+     {
+      "rider": "r-jasper-stuyven",
+      "team": "Soudal–Quick-Step",
+      "gap": "+4′ 28″"
+     },
+     {
+      "rider": "r-florian-vermeersch",
+      "team": "UAE Team Emirates XRG",
+      "gap": "+4′ 28″"
+     },
+     {
+      "rider": "r-matej-mohoric",
+      "team": "Bahrain Victorious",
+      "gap": "+4′ 30″"
+     },
+     {
+      "rider": "r-christophe-laporte",
+      "team": "Visma–Lease a Bike",
+      "gap": "+5′ 22″"
+     },
+     {
+      "rider": "r-gianni-vermeersch",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": "+5′ 22″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2026_Tour_of_Flanders_(men%27s_race)",
+    "checked": "2026-12-30",
+    "date": "5 Apr",
+    "km": 278
+   },
+   "2025": {
+    "gc": [
+     {
+      "rider": "r-tadej-pogacar",
+      "team": "UAE Team Emirates XRG",
+      "gap": "5h 58′ 41″"
+     },
+     {
+      "rider": "r-mads-pedersen",
+      "team": "Lidl–Trek",
+      "gap": "+1′ 01″"
+     },
+     {
+      "rider": "r-mathieu-van-der-poel",
+      "team": "Alpecin–Deceuninck",
+      "gap": "+1′ 01″"
+     },
+     {
+      "rider": "r-wout-van-aert",
+      "team": "Visma–Lease a Bike",
+      "gap": "+1′ 01″"
+     },
+     {
+      "rider": "r-jasper-stuyven",
+      "team": "Lidl–Trek",
+      "gap": "+1′ 04″"
+     },
+     {
+      "rider": "r-tiesj-benoot",
+      "team": "Visma–Lease a Bike",
+      "gap": "+1′ 51″"
+     },
+     {
+      "rider": "r-stefan-kung",
+      "team": "Groupama–FDJ United",
+      "gap": "+1′ 53″"
+     },
+     {
+      "rider": "r-filippo-ganna",
+      "team": "Netcompany INEOS",
+      "gap": "+2′ 19″"
+     },
+     {
+      "rider": "r-ivan-garcia-cortina",
+      "team": "Movistar",
+      "gap": "+2′ 19″"
+     },
+     {
+      "rider": "r-davide-ballerini",
+      "team": "XDS Astana",
+      "gap": "+2′ 19″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2025_Tour_of_Flanders_(men%27s_race)",
+    "checked": "2026-12-30",
+    "date": "6 Apr",
+    "km": 269
+   }
+  },
+  "source": "Wikipedia",
+  "sourceUrl": "",
+  "status": "confirmed",
+  "checked": "2026-12-27"
+ },
+ "c-itzulia-basque-country": {
+  "name": "Itzulia Basque Country",
+  "country": "Spain",
+  "category": "2.UWT",
+  "worldTour": true,
+  "monument": false,
+  "order": 16,
+  "editions": {
+   "2027": {
+    "from": "04-05",
+    "to": "04-10"
+   },
+   "2026": {
+    "gc": [
+     {
+      "rider": "r-paul-seixas",
+      "team": "Decathlon CMA CGM",
+      "gap": "20h 07′ 35″"
+     },
+     {
+      "rider": "r-florian-lipowitz",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": "+2′ 30″"
+     },
+     {
+      "rider": "r-tobias-halland-johannessen",
+      "team": "Uno-X Mobility",
+      "gap": "+2′ 33″"
+     },
+     {
+      "rider": "r-ion-izagirre",
+      "team": "Cofidis",
+      "gap": "+3′ 50″"
+     },
+     {
+      "rider": "r-clement-champoussin",
+      "team": "XDS Astana",
+      "gap": "+4′ 43″"
+     },
+     {
+      "rider": "r-pello-bilbao",
+      "team": "Bahrain Victorious",
+      "gap": "+5′ 03″"
+     },
+     {
+      "rider": "r-javier-romo",
+      "team": "Movistar",
+      "gap": "+5′ 05″"
+     },
+     {
+      "rider": "r-igor-arrieta",
+      "team": "UAE Team Emirates XRG",
+      "gap": "+5′ 25″"
+     },
+     {
+      "rider": "r-alex-baudin",
+      "team": "EF Education–EasyPost",
+      "gap": "+5′ 41″"
+     },
+     {
+      "rider": "r-kevin-vauquelin",
+      "team": "Netcompany INEOS",
+      "gap": "+7′ 33″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2026_Tour_of_the_Basque_Country",
+    "checked": "2026-12-30",
+    "jerseys": [
+     {
+      "title": "Points",
+      "rider": "r-paul-seixas"
+     },
+     {
+      "title": "Mountains",
+      "rider": "r-paul-seixas"
+     },
+     {
+      "title": "Young rider",
+      "rider": "r-paul-seixas"
+     }
+    ],
+    "date": "6 Apr – 11 Apr",
+    "km": 809.5
+   },
+   "2025": {
+    "gc": [
+     {
+      "rider": "r-joao-almeida",
+      "team": "UAE Team Emirates XRG",
+      "gap": "20h 04′ 49″"
+     },
+     {
+      "rider": "r-enric-mas",
+      "team": "Movistar",
+      "gap": "+1′ 52″"
+     },
+     {
+      "rider": "r-max-schachmann",
+      "team": "Soudal–Quick-Step",
+      "gap": "+1′ 59″"
+     },
+     {
+      "rider": "r-florian-lipowitz",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": "+2′ 07″"
+     },
+     {
+      "rider": "r-mattias-skjelmose",
+      "team": "Lidl–Trek",
+      "gap": "+2′ 17″"
+     },
+     {
+      "rider": "r-ilan-van-wilder",
+      "team": "Soudal–Quick-Step",
+      "gap": "+2′ 18″"
+     },
+     {
+      "rider": "r-alex-aranburu",
+      "team": "Cofidis",
+      "gap": "+2′ 45″"
+     },
+     {
+      "rider": "r-simone-velasco",
+      "team": "XDS Astana",
+      "gap": "+3′ 43″"
+     },
+     {
+      "rider": "r-oscar-onley",
+      "team": "Picnic–PostNL",
+      "gap": "+3′ 50″"
+     },
+     {
+      "rider": "r-clement-champoussin",
+      "team": "XDS Astana",
+      "gap": "+3′ 55″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2025_Tour_of_the_Basque_Country",
+    "checked": "2026-12-30",
+    "jerseys": [
+     {
+      "title": "Points",
+      "rider": "r-joao-almeida"
+     },
+     {
+      "title": "Mountains",
+      "rider": "r-bruno-armirail"
+     },
+     {
+      "title": "Young rider",
+      "rider": "r-isaac-del-toro"
+     }
+    ],
+    "date": "7 Apr – 12 Apr",
+    "km": 854.0
+   }
+  },
+  "source": "Wikipedia",
+  "sourceUrl": "",
+  "status": "confirmed",
+  "checked": "2026-12-27"
+ },
+ "c-paris-roubaix": {
+  "name": "Paris-Roubaix",
+  "country": "France",
+  "category": "1.UWT",
+  "worldTour": true,
+  "monument": true,
+  "order": 17,
+  "editions": {
+   "2027": {
+    "from": "04-11",
+    "to": "04-11",
+    "confirmed": [
+     {
+      "rider": "r-tadej-pogacar",
+      "sourceName": "Cyclingnews",
+      "url": "https://www.cyclingnews.com/pro-cycling/training-camps/tadej-pogacar-aims-for-record-sixth-tour-de-france-title-isaac-del-toro-takes-on-giro-d-italia-as-uae-team-emirates-xrg-unveil-2027-rider-programmes/"
+     }
+    ],
+    "startlist": [
+     {
+      "team": "UAE Team Emirates XRG",
+      "riders": [
+       "r-tadej-pogacar"
+      ]
+     }
+    ],
+    "sources": [
+     [
+      "Cyclingnews",
+      "https://www.cyclingnews.com/pro-cycling/training-camps/tadej-pogacar-aims-for-record-sixth-tour-de-france-title-isaac-del-toro-takes-on-giro-d-italia-as-uae-team-emirates-xrg-unveil-2027-rider-programmes/"
+     ]
+    ]
+   },
+   "2026": {
+    "gc": [
+     {
+      "rider": "r-wout-van-aert",
+      "team": "Visma–Lease a Bike",
+      "gap": "5h 16′ 52″"
+     },
+     {
+      "rider": "r-tadej-pogacar",
+      "team": "UAE Team Emirates XRG",
+      "gap": ""
+     },
+     {
+      "rider": "r-jasper-stuyven",
+      "team": "Soudal–Quick-Step",
+      "gap": "+13″"
+     },
+     {
+      "rider": "r-mathieu-van-der-poel",
+      "team": "Alpecin–Premier Tech",
+      "gap": "+15″"
+     },
+     {
+      "rider": "r-christophe-laporte",
+      "team": "Visma–Lease a Bike",
+      "gap": "+15″"
+     },
+     {
+      "rider": "r-mick-van-dijke",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": "+15″"
+     },
+     {
+      "rider": "r-mads-pedersen",
+      "team": "Lidl–Trek",
+      "gap": "+15″"
+     },
+     {
+      "rider": "r-stefan-bissegger",
+      "team": "Decathlon CMA CGM",
+      "gap": "+20″"
+     },
+     {
+      "rider": "r-nils-politt",
+      "team": "UAE Team Emirates XRG",
+      "gap": "+2′ 36″"
+     },
+     {
+      "rider": "r-mike-teunissen",
+      "team": "XDS Astana",
+      "gap": "+2′ 36″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2026_Paris%E2%80%93Roubaix",
+    "checked": "2026-12-30",
+    "date": "12 Apr",
+    "km": 258.3
+   },
+   "2025": {
+    "gc": [
+     {
+      "rider": "r-mathieu-van-der-poel",
+      "team": "Alpecin–Deceuninck",
+      "gap": "5h 31′ 27″"
+     },
+     {
+      "rider": "r-tadej-pogacar",
+      "team": "UAE Team Emirates XRG",
+      "gap": "+1′ 18″"
+     },
+     {
+      "rider": "r-mads-pedersen",
+      "team": "Lidl–Trek",
+      "gap": "+2′ 11″"
+     },
+     {
+      "rider": "r-wout-van-aert",
+      "team": "Visma–Lease a Bike",
+      "gap": "+2′ 11″"
+     },
+     {
+      "rider": "r-florian-vermeersch",
+      "team": "UAE Team Emirates XRG",
+      "gap": "+2′ 11″"
+     },
+     {
+      "rider": "r-jonas-rutsch",
+      "team": "Lotto–Intermarché",
+      "gap": "+3′ 46″"
+     },
+     {
+      "rider": "r-stefan-bissegger",
+      "team": "Decathlon–AG2R La Mondiale",
+      "gap": "+3′ 46″"
+     },
+     {
+      "rider": "r-markus-hoelgaard",
+      "team": "Uno-X Mobility",
+      "gap": "+3′ 46″"
+     },
+     {
+      "rider": "r-fred-wright",
+      "team": "Bahrain Victorious",
+      "gap": "+4′ 35″"
+     },
+     {
+      "rider": "r-laurenz-rex",
+      "team": "Lotto–Intermarché",
+      "gap": "+4′ 36″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2025_Paris%E2%80%93Roubaix",
+    "checked": "2026-12-30",
+    "date": "13 Apr",
+    "km": 259.2
+   }
+  },
+  "source": "Wikipedia",
+  "sourceUrl": "",
+  "status": "confirmed",
+  "checked": "2026-12-27"
+ },
+ "c-amstel-gold-race": {
+  "name": "Amstel Gold Race",
+  "country": "Netherlands",
+  "category": "1.UWT",
+  "worldTour": true,
+  "monument": false,
+  "order": 18,
+  "editions": {
+   "2027": {
+    "from": "04-18",
+    "to": "04-18"
+   },
+   "2026": {
+    "gc": [
+     {
+      "rider": "r-remco-evenepoel",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": "5h 59′ 40″"
+     },
+     {
+      "rider": "r-mattias-skjelmose",
+      "team": "Lidl–Trek",
+      "gap": "+1″"
+     },
+     {
+      "rider": "r-benoit-cosnefroy",
+      "team": "UAE Team Emirates XRG",
+      "gap": "+1′ 59″"
+     },
+     {
+      "rider": "r-romain-gregoire",
+      "team": "Groupama–FDJ United",
+      "gap": "+1′ 59″"
+     },
+     {
+      "rider": "r-emiel-verstrynge",
+      "team": "Alpecin–Premier Tech",
+      "gap": "+1′ 59″"
+     },
+     {
+      "rider": "r-mauro-schmid",
+      "team": "Jayco–AlUla",
+      "gap": "+1′ 59″"
+     },
+     {
+      "rider": "r-mauri-vansevenant",
+      "team": "Soudal–Quick-Step",
+      "gap": "+1′ 59″"
+     },
+     {
+      "rider": "r-albert-withen-philipsen",
+      "team": "Lidl–Trek",
+      "gap": "+1′ 59″"
+     },
+     {
+      "rider": "r-ewen-costiou",
+      "team": "Groupama–FDJ United",
+      "gap": "+1′ 59″"
+     },
+     {
+      "rider": "r-marco-frigo",
+      "team": "NSN Cycling Team",
+      "gap": "+1′ 59″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2026_Amstel_Gold_Race",
+    "checked": "2026-12-30",
+    "date": "19 Apr",
+    "km": 257.2
+   },
+   "2025": {
+    "gc": [
+     {
+      "rider": "r-mattias-skjelmose",
+      "team": "Lidl–Trek",
+      "gap": "5h 49′ 58″"
+     },
+     {
+      "rider": "r-tadej-pogacar",
+      "team": "UAE Team Emirates XRG",
+      "gap": ""
+     },
+     {
+      "rider": "r-remco-evenepoel",
+      "team": "Soudal–Quick-Step",
+      "gap": ""
+     },
+     {
+      "rider": "r-wout-van-aert",
+      "team": "Visma–Lease a Bike",
+      "gap": "+34″"
+     },
+     {
+      "rider": "r-michael-matthews",
+      "team": "Jayco–AlUla",
+      "gap": "+34″"
+     },
+     {
+      "rider": "r-louis-barre",
+      "team": "Lotto–Intermarché",
+      "gap": "+34″"
+     },
+     {
+      "rider": "r-romain-gregoire",
+      "team": "Groupama–FDJ United",
+      "gap": "+34″"
+     },
+     {
+      "rider": "r-tiesj-benoot",
+      "team": "Visma–Lease a Bike",
+      "gap": "+34″"
+     },
+     {
+      "rider": "r-tom-pidcock",
+      "team": "Pinarello–Q36.5",
+      "gap": "+34″"
+     },
+     {
+      "rider": "r-ben-healy",
+      "team": "EF Education–EasyPost",
+      "gap": "+34″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2025_Amstel_Gold_Race",
+    "checked": "2026-12-30",
+    "date": "20 Apr",
+    "km": 255.9
+   }
+  },
+  "source": "Wikipedia",
+  "sourceUrl": "",
+  "status": "confirmed",
+  "checked": "2026-12-27"
+ },
+ "c-la-fleche-wallonne": {
+  "name": "La Flèche Wallonne",
+  "country": "Belgium",
+  "category": "1.UWT",
+  "worldTour": true,
+  "monument": false,
+  "order": 19,
+  "editions": {
+   "2027": {
+    "from": "04-21",
+    "to": "04-21"
+   },
+   "2026": {
+    "gc": [
+     {
+      "rider": "r-paul-seixas",
+      "team": "Decathlon CMA CGM",
+      "gap": "4h 35′ 29″"
+     },
+     {
+      "rider": "r-mauro-schmid",
+      "team": "Jayco–AlUla",
+      "gap": "+3″"
+     },
+     {
+      "rider": "r-ben-tulett",
+      "team": "Visma–Lease a Bike",
+      "gap": "+3″"
+     },
+     {
+      "rider": "r-benoit-cosnefroy",
+      "team": "UAE Team Emirates XRG",
+      "gap": "+3″"
+     },
+     {
+      "rider": "r-mattias-skjelmose",
+      "team": "Lidl–Trek",
+      "gap": "+8″"
+     },
+     {
+      "rider": "r-alex-baudin",
+      "team": "EF Education–EasyPost",
+      "gap": "+8″"
+     },
+     {
+      "rider": "r-ion-izagirre",
+      "team": "Cofidis",
+      "gap": "+10″"
+     },
+     {
+      "rider": "r-lenny-martinez",
+      "team": "Bahrain Victorious",
+      "gap": "+10″"
+     },
+     {
+      "rider": "r-romain-gregoire",
+      "team": "Groupama–FDJ United",
+      "gap": "+10″"
+     },
+     {
+      "rider": "r-andreas-kron",
+      "team": "Uno-X Mobility",
+      "gap": "+10″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2026_La_Fl%C3%A8che_Wallonne",
+    "checked": "2026-12-30",
+    "date": "22 Apr",
+    "km": 200
+   },
+   "2025": {
+    "gc": [
+     {
+      "rider": "r-tadej-pogacar",
+      "team": "UAE Team Emirates XRG",
+      "gap": "4h 50′ 15″"
+     },
+     {
+      "rider": "r-kevin-vauquelin",
+      "team": "Arkéa–B&B Hotels",
+      "gap": "+10″"
+     },
+     {
+      "rider": "r-tom-pidcock",
+      "team": "Pinarello–Q36.5",
+      "gap": "+12″"
+     },
+     {
+      "rider": "r-lenny-martinez",
+      "team": "Bahrain Victorious",
+      "gap": "+13″"
+     },
+     {
+      "rider": "r-ben-healy",
+      "team": "EF Education–EasyPost",
+      "gap": "+13″"
+     },
+     {
+      "rider": "r-santiago-buitrago",
+      "team": "Bahrain Victorious",
+      "gap": "+16″"
+     },
+     {
+      "rider": "r-romain-gregoire",
+      "team": "Groupama–FDJ United",
+      "gap": "+16″"
+     },
+     {
+      "rider": "r-thibau-nys",
+      "team": "Lidl–Trek",
+      "gap": "+16″"
+     },
+     {
+      "rider": "r-remco-evenepoel",
+      "team": "Soudal–Quick-Step",
+      "gap": "+16″"
+     },
+     {
+      "rider": "r-mauro-schmid",
+      "team": "Jayco–AlUla",
+      "gap": "+19″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2025_La_Fl%C3%A8che_Wallonne",
+    "checked": "2026-12-30",
+    "date": "23 Apr",
+    "km": 205.2
+   }
+  },
+  "source": "Wikipedia",
+  "sourceUrl": "",
+  "status": "confirmed",
+  "checked": "2026-12-27"
+ },
+ "c-liege-bastogne-liege": {
+  "name": "Liège-Bastogne-Liège",
+  "country": "Belgium",
+  "category": "1.UWT",
+  "worldTour": true,
+  "monument": true,
+  "order": 20,
+  "editions": {
+   "2027": {
+    "from": "04-25",
+    "to": "04-25"
+   },
+   "2026": {
+    "gc": [
+     {
+      "rider": "r-tadej-pogacar",
+      "team": "UAE Team Emirates XRG",
+      "gap": "5h 50′ 28″"
+     },
+     {
+      "rider": "r-paul-seixas",
+      "team": "Decathlon CMA CGM",
+      "gap": "+45″"
+     },
+     {
+      "rider": "r-remco-evenepoel",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": "+1′ 42″"
+     },
+     {
+      "rider": "r-emiel-verstrynge",
+      "team": "Alpecin–Premier Tech",
+      "gap": "+1′ 42″"
+     },
+     {
+      "rider": "r-egan-bernal",
+      "team": "Netcompany INEOS",
+      "gap": "+1′ 42″"
+     },
+     {
+      "rider": "r-pello-bilbao",
+      "team": "Bahrain Victorious",
+      "gap": "+1′ 42″"
+     },
+     {
+      "rider": "r-romain-gregoire",
+      "team": "Groupama–FDJ United",
+      "gap": "+1′ 42″"
+     },
+     {
+      "rider": "r-christian-scaroni",
+      "team": "XDS Astana",
+      "gap": "+1′ 42″"
+     },
+     {
+      "rider": "r-tobias-halland-johannessen",
+      "team": "Uno-X Mobility",
+      "gap": "+1′ 42″"
+     },
+     {
+      "rider": "r-filippo-zana",
+      "team": "Soudal–Quick-Step",
+      "gap": "+1′ 42″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2026_Li%C3%A8ge%E2%80%93Bastogne%E2%80%93Li%C3%A8ge",
+    "checked": "2026-12-30",
+    "date": "26 Apr",
+    "km": 259.5
+   },
+   "2025": {
+    "gc": [
+     {
+      "rider": "r-tadej-pogacar",
+      "team": "UAE Team Emirates XRG",
+      "gap": "6h 00′ 09″"
+     },
+     {
+      "rider": "r-giulio-ciccone",
+      "team": "Lidl–Trek",
+      "gap": "+1′ 03″"
+     },
+     {
+      "rider": "r-ben-healy",
+      "team": "EF Education–EasyPost",
+      "gap": "+1′ 03″"
+     },
+     {
+      "rider": "r-simone-velasco",
+      "team": "XDS Astana",
+      "gap": "+1′ 10″"
+     },
+     {
+      "rider": "r-thibau-nys",
+      "team": "Lidl–Trek",
+      "gap": "+1′ 10″"
+     },
+     {
+      "rider": "r-andrea-bagioli",
+      "team": "Lidl–Trek",
+      "gap": "+1′ 10″"
+     },
+     {
+      "rider": "r-daniel-martinez",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": "+1′ 10″"
+     },
+     {
+      "rider": "r-axel-laurance",
+      "team": "Netcompany INEOS",
+      "gap": "+1′ 10″"
+     },
+     {
+      "rider": "r-tom-pidcock",
+      "team": "Pinarello–Q36.5",
+      "gap": "+1′ 10″"
+     },
+     {
+      "rider": "r-neilson-powless",
+      "team": "EF Education–EasyPost",
+      "gap": "+1′ 10″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2025_Li%C3%A8ge%E2%80%93Bastogne%E2%80%93Li%C3%A8ge",
+    "checked": "2026-12-30",
+    "date": "27 Apr",
+    "km": 252
+   }
+  },
+  "source": "Wikipedia",
+  "sourceUrl": "",
+  "status": "confirmed",
+  "checked": "2026-12-27"
+ },
+ "c-tour-de-romandie": {
+  "name": "Tour de Romandie",
+  "country": "Switzerland",
+  "category": "2.UWT",
+  "worldTour": true,
+  "monument": false,
+  "order": 21,
+  "editions": {
+   "2027": {
+    "from": "04-27",
+    "to": "05-02"
+   },
+   "2026": {
+    "gc": [
+     {
+      "rider": "r-tadej-pogacar",
+      "team": "UAE Team Emirates XRG",
+      "gap": "20h 05′ 42″"
+     },
+     {
+      "rider": "r-florian-lipowitz",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": "+42″"
+     },
+     {
+      "rider": "r-lenny-martinez",
+      "team": "Bahrain Victorious",
+      "gap": "+2′ 44″"
+     },
+     {
+      "rider": "r-j-rgen-nordhagen",
+      "team": "Visma–Lease a Bike",
+      "gap": "+2′ 51″"
+     },
+     {
+      "rider": "r-luke-plapp",
+      "team": "Jayco–AlUla",
+      "gap": "+3′ 15″"
+     },
+     {
+      "rider": "r-luke-tuckwell",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": "+3′ 16″"
+     },
+     {
+      "rider": "r-jefferson-cepeda",
+      "team": "Movistar",
+      "gap": "+3′ 18″"
+     },
+     {
+      "rider": "r-albert-withen-philipsen",
+      "team": "Lidl–Trek",
+      "gap": "+3′ 20″"
+     },
+     {
+      "rider": "r-lorenzo-fortunato",
+      "team": "XDS Astana",
+      "gap": "+3′ 24″"
+     },
+     {
+      "rider": "r-william-junior-lecerf",
+      "team": "Soudal–Quick-Step",
+      "gap": "+3′ 32″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2026_Tour_de_Romandie",
+    "checked": "2026-12-30",
+    "jerseys": [
+     {
+      "title": "Points",
+      "rider": "r-tadej-pogacar"
+     },
+     {
+      "title": "Mountains",
+      "rider": "r-roland-thalmann"
+     },
+     {
+      "title": "Young rider",
+      "rider": "r-lenny-martinez"
+     }
+    ],
+    "date": "28 Apr – 3 May",
+    "km": 851.9
+   },
+   "2025": {
+    "gc": [
+     {
+      "rider": "r-joao-almeida",
+      "team": "UAE Team Emirates XRG",
+      "gap": "16h 50′ 44″"
+     },
+     {
+      "rider": "r-lenny-martinez",
+      "team": "Bahrain Victorious",
+      "gap": "+26″"
+     },
+     {
+      "rider": "r-jay-vine",
+      "team": "UAE Team Emirates XRG",
+      "gap": "+41″"
+     },
+     {
+      "rider": "r-lorenzo-fortunato",
+      "team": "XDS Astana",
+      "gap": "+1′ 22″"
+     },
+     {
+      "rider": "r-remco-evenepoel",
+      "team": "Soudal–Quick-Step",
+      "gap": "+1′ 26″"
+     },
+     {
+      "rider": "r-carlos-rodriguez",
+      "team": "Netcompany INEOS",
+      "gap": "+1′ 31″"
+     },
+     {
+      "rider": "r-juan-pedro-lopez",
+      "team": "Lidl–Trek",
+      "gap": "+2′ 05″"
+     },
+     {
+      "rider": "r-william-junior-lecerf",
+      "team": "Soudal–Quick-Step",
+      "gap": "+2′ 16″"
+     },
+     {
+      "rider": "r-mathys-rondel",
+      "team": "Tudor",
+      "gap": "+2′ 43″"
+     },
+     {
+      "rider": "r-javier-romo",
+      "team": "Movistar",
+      "gap": "+2′ 58″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2025_Tour_de_Romandie",
+    "checked": "2026-12-30",
+    "jerseys": [
+     {
+      "title": "Points",
+      "rider": "r-jay-vine"
+     },
+     {
+      "title": "Mountains",
+      "rider": "r-ben-zwiehoff"
+     },
+     {
+      "title": "Young rider",
+      "rider": "r-lenny-martinez"
+     }
+    ],
+    "date": "29 Apr – 4 May",
+    "km": 683.3
+   }
+  },
+  "source": "Wikipedia",
+  "sourceUrl": "",
+  "status": "confirmed",
+  "checked": "2026-12-27"
+ },
+ "c-eschborn-frankfurt": {
+  "name": "Eschborn-Frankfurt",
+  "country": "Germany",
+  "category": "1.UWT",
+  "worldTour": true,
+  "monument": false,
+  "order": 22,
+  "editions": {
+   "2027": {
+    "from": "05-01",
+    "to": "05-01"
+   },
+   "2026": {
+    "gc": [
+     {
+      "rider": "r-georg-zimmermann",
+      "team": "Lotto–Intermarché",
+      "gap": "4h 59′ 34″"
+     },
+     {
+      "rider": "r-tom-pidcock",
+      "team": "Pinarello–Q36.5",
+      "gap": ""
+     },
+     {
+      "rider": "r-ben-tulett",
+      "team": "Visma–Lease a Bike",
+      "gap": ""
+     },
+     {
+      "rider": "r-pello-bilbao",
+      "team": "Bahrain Victorious",
+      "gap": ""
+     },
+     {
+      "rider": "r-simone-gualdi",
+      "team": "Lotto–Intermarché",
+      "gap": ""
+     },
+     {
+      "rider": "r-ion-izagirre",
+      "team": "Cofidis",
+      "gap": ""
+     },
+     {
+      "rider": "r-natnael-tesfatsion",
+      "team": "Movistar",
+      "gap": ""
+     },
+     {
+      "rider": "r-alex-baudin",
+      "team": "EF Education–EasyPost",
+      "gap": ""
+     },
+     {
+      "rider": "r-florian-stork",
+      "team": "Tudor",
+      "gap": ""
+     },
+     {
+      "rider": "r-adria-pericas",
+      "team": "UAE Team Emirates XRG",
+      "gap": ""
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2026_Eschborn%E2%80%93Frankfurt",
+    "checked": "2026-12-30",
+    "date": "1 May",
+    "km": 211.4
+   },
+   "2025": {
+    "gc": [
+     {
+      "rider": "r-michael-matthews",
+      "team": "Jayco–AlUla",
+      "gap": "4h 38′ 33″"
+     },
+     {
+      "rider": "r-magnus-cort",
+      "team": "Uno-X Mobility",
+      "gap": ""
+     },
+     {
+      "rider": "r-jon-barrenetxea",
+      "team": "Movistar",
+      "gap": ""
+     },
+     {
+      "rider": "r-neilson-powless",
+      "team": "EF Education–EasyPost",
+      "gap": ""
+     },
+     {
+      "rider": "r-frederik-wandahl",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": ""
+     },
+     {
+      "rider": "r-albert-withen-philipsen",
+      "team": "Lidl–Trek",
+      "gap": ""
+     },
+     {
+      "rider": "r-stefano-oldani",
+      "team": "Cofidis",
+      "gap": ""
+     },
+     {
+      "rider": "r-marc-hirschi",
+      "team": "Tudor",
+      "gap": ""
+     },
+     {
+      "rider": "r-nico-denz",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": ""
+     },
+     {
+      "rider": "r-warren-barguil",
+      "team": "Picnic–PostNL",
+      "gap": ""
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2025_Eschborn%E2%80%93Frankfurt",
+    "checked": "2026-12-30",
+    "date": "1 May",
+    "km": 198.7
+   }
+  },
+  "source": "Wikipedia",
+  "sourceUrl": "",
+  "status": "confirmed",
+  "checked": "2026-12-27"
+ },
+ "c-giro-d-italia": {
+  "name": "Giro d'Italia",
+  "country": "Italy",
+  "category": "2.UWT",
+  "worldTour": true,
+  "monument": false,
+  "order": 23,
+  "editions": {
+   "2027": {
+    "from": "05-08",
+    "to": "05-30",
+    "confirmed": [
+     {
+      "rider": "r-isaac-del-toro",
+      "sourceName": "Domestique",
+      "url": "https://www.domestiquecycling.com/en/news/giro-tour-or-vuelta-the-early-grand-tour-plans-for-2027s-gc-contenders/"
+     },
+     {
+      "rider": "r-florian-lipowitz",
+      "sourceName": "Domestique",
+      "url": "https://www.domestiquecycling.com/en/news/giro-tour-or-vuelta-the-early-grand-tour-plans-for-2027s-gc-contenders/"
+     },
+     {
+      "rider": "r-giulio-pellizzari",
+      "sourceName": "Domestique",
+      "url": "https://www.domestiquecycling.com/en/news/giro-tour-or-vuelta-the-early-grand-tour-plans-for-2027s-gc-contenders/"
+     },
+     {
+      "rider": "r-jai-hindley",
+      "sourceName": "Domestique",
+      "url": "https://www.domestiquecycling.com/en/news/giro-tour-or-vuelta-the-early-grand-tour-plans-for-2027s-gc-contenders/"
+     },
+     {
+      "rider": "r-matteo-jorgenson",
+      "sourceName": "Domestique",
+      "url": "https://www.domestiquecycling.com/en/news/giro-tour-or-vuelta-the-early-grand-tour-plans-for-2027s-gc-contenders/"
+     },
+     {
+      "rider": "r-mattias-skjelmose",
+      "sourceName": "Domestique",
+      "url": "https://www.domestiquecycling.com/en/news/giro-tour-or-vuelta-the-early-grand-tour-plans-for-2027s-gc-contenders/"
+     },
+     {
+      "rider": "r-felix-gall",
+      "sourceName": "Domestique",
+      "url": "https://www.domestiquecycling.com/en/news/giro-tour-or-vuelta-the-early-grand-tour-plans-for-2027s-gc-contenders/"
+     },
+     {
+      "rider": "r-richard-carapaz",
+      "sourceName": "Domestique",
+      "url": "https://www.domestiquecycling.com/en/news/giro-tour-or-vuelta-the-early-grand-tour-plans-for-2027s-gc-contenders/"
+     },
+     {
+      "rider": "r-santiago-buitrago",
+      "sourceName": "Domestique",
+      "url": "https://www.domestiquecycling.com/en/news/giro-tour-or-vuelta-the-early-grand-tour-plans-for-2027s-gc-contenders/"
+     }
+    ],
+    "startlist": [
+     {
+      "team": "UAE Team Emirates XRG",
+      "riders": [
+       "r-isaac-del-toro"
+      ]
+     },
+     {
+      "team": "Red Bull–Bora–Hansgrohe",
+      "riders": [
+       "r-florian-lipowitz",
+       "r-giulio-pellizzari",
+       "r-jai-hindley"
+      ]
+     },
+     {
+      "team": "Visma–Lease a Bike",
+      "riders": [
+       "r-matteo-jorgenson"
+      ]
+     },
+     {
+      "team": "Lidl–Trek",
+      "riders": [
+       "r-mattias-skjelmose",
+       "r-felix-gall"
+      ]
+     },
+     {
+      "team": "NSN Cycling Team",
+      "riders": [
+       "r-richard-carapaz",
+       "r-santiago-buitrago"
+      ]
+     }
+    ],
+    "sources": [
+     [
+      "Domestique",
+      "https://www.domestiquecycling.com/en/news/giro-tour-or-vuelta-the-early-grand-tour-plans-for-2027s-gc-contenders/"
+     ]
+    ]
+   },
+   "2026": {
+    "gc": [
+     {
+      "rider": "r-jonas-vingegaard",
+      "team": "Visma–Lease a Bike",
+      "gap": "83h 22′ 51″"
+     },
+     {
+      "rider": "r-felix-gall",
+      "team": "Decathlon CMA CGM",
+      "gap": "+5′ 22″"
+     },
+     {
+      "rider": "r-jai-hindley",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": "+6′ 25″"
+     },
+     {
+      "rider": "r-thymen-arensman",
+      "team": "Netcompany INEOS",
+      "gap": "+7′ 02″"
+     },
+     {
+      "rider": "r-derek-gee-west",
+      "team": "Lidl–Trek",
+      "gap": "+7′ 56″"
+     },
+     {
+      "rider": "r-afonso-eulalio",
+      "team": "Bahrain Victorious",
+      "gap": "+9′ 39″"
+     },
+     {
+      "rider": "r-michael-storer",
+      "team": "Tudor",
+      "gap": "+10′ 13″"
+     },
+     {
+      "rider": "r-davide-piganzoli",
+      "team": "Visma–Lease a Bike",
+      "gap": "+10′ 52″"
+     },
+     {
+      "rider": "r-damiano-caruso",
+      "team": "Bahrain Victorious",
+      "gap": "+11′ 24″"
+     },
+     {
+      "rider": "r-egan-bernal",
+      "team": "Netcompany INEOS",
+      "gap": "+12′ 54″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2026_Giro_d%27Italia",
+    "checked": "2026-12-30",
+    "jerseys": [
+     {
+      "title": "Points",
+      "rider": "r-paul-magnier"
+     },
+     {
+      "title": "Mountains",
+      "rider": "r-giulio-ciccone"
+     },
+     {
+      "title": "Young rider",
+      "rider": "r-afonso-eulalio"
+     }
+    ],
+    "date": "8 May – 31 May",
+    "km": 3469.0
+   },
+   "2025": {
+    "gc": [
+     {
+      "rider": "r-simon-yates",
+      "team": "Visma–Lease a Bike",
+      "gap": "82h 31′ 01″"
+     },
+     {
+      "rider": "r-isaac-del-toro",
+      "team": "UAE Team Emirates XRG",
+      "gap": "+3′ 56″"
+     },
+     {
+      "rider": "r-richard-carapaz",
+      "team": "EF Education–EasyPost",
+      "gap": "+4′ 43″"
+     },
+     {
+      "rider": "r-derek-gee-west",
+      "team": "Israel–Premier Tech",
+      "gap": "+6′ 23″"
+     },
+     {
+      "rider": "r-damiano-caruso",
+      "team": "Bahrain Victorious",
+      "gap": "+7′ 32″"
+     },
+     {
+      "rider": "r-giulio-pellizzari",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": "+9′ 28″"
+     },
+     {
+      "rider": "r-egan-bernal",
+      "team": "Netcompany INEOS",
+      "gap": "+12′ 42″"
+     },
+     {
+      "rider": "r-einer-rubio",
+      "team": "Movistar",
+      "gap": "+13′ 05″"
+     },
+     {
+      "rider": "r-brandon-mcnulty",
+      "team": "UAE Team Emirates XRG",
+      "gap": "+13′ 36″"
+     },
+     {
+      "rider": "r-michael-storer",
+      "team": "Tudor",
+      "gap": "+14′ 27″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2025_Giro_d%27Italia",
+    "checked": "2026-12-30",
+    "jerseys": [
+     {
+      "title": "Points",
+      "rider": "r-mads-pedersen"
+     },
+     {
+      "title": "Mountains",
+      "rider": "r-lorenzo-fortunato"
+     },
+     {
+      "title": "Young rider",
+      "rider": "r-isaac-del-toro"
+     }
+    ],
+    "date": "9 May – 1 Jun",
+    "km": 3443.3
+   }
+  },
+  "source": "Wikipedia",
+  "sourceUrl": "",
+  "status": "confirmed",
+  "checked": "2026-12-27"
+ },
+ "c-tour-auvergne-rhone-alpes": {
+  "name": "Tour Auvergne-Rhône-Alpes",
+  "country": "France",
+  "category": "2.UWT",
+  "worldTour": true,
+  "monument": false,
+  "order": 24,
+  "editions": {
+   "2027": {
+    "from": "06-06",
+    "to": "06-13"
+   },
+   "2026": {
+    "gc": [
+     {
+      "rider": "r-isaac-del-toro",
+      "team": "UAE Team Emirates XRG",
+      "gap": "29h 35′ 05″"
+     },
+     {
+      "rider": "r-luke-tuckwell",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": "+54″"
+     },
+     {
+      "rider": "r-juan-ayuso",
+      "team": "Lidl–Trek",
+      "gap": "+1′ 17″"
+     },
+     {
+      "rider": "r-matteo-jorgenson",
+      "team": "Visma–Lease a Bike",
+      "gap": "+1′ 36″"
+     },
+     {
+      "rider": "r-tobias-halland-johannessen",
+      "team": "Uno-X Mobility",
+      "gap": "+1′ 46″"
+     },
+     {
+      "rider": "r-mattias-skjelmose",
+      "team": "Lidl–Trek",
+      "gap": "+2′ 41″"
+     },
+     {
+      "rider": "r-cian-uijtdebroeks",
+      "team": "Movistar",
+      "gap": "+3′ 11″"
+     },
+     {
+      "rider": "r-cristian-rodriguez",
+      "team": "XDS Astana",
+      "gap": "+3′ 15″"
+     },
+     {
+      "rider": "r-jose-felix-parra",
+      "team": "Caja Rural–Seguros RGA",
+      "gap": "+6′ 25″"
+     },
+     {
+      "rider": "r-guillaume-martin",
+      "team": "Groupama–FDJ United",
+      "gap": "+7′ 21″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2026_Tour_Auvergne-Rh%C3%B4ne-Alpes",
+    "checked": "2026-12-30",
+    "jerseys": [
+     {
+      "title": "Points",
+      "rider": "r-nadav-raisberg"
+     },
+     {
+      "title": "Mountains",
+      "rider": "r-clement-braz-afonso"
+     },
+     {
+      "title": "Young rider",
+      "rider": "r-isaac-del-toro"
+     }
+    ],
+    "date": "7 Jun – 14 Jun",
+    "km": 1208.1
+   },
+   "2025": {
+    "gc": [
+     {
+      "rider": "r-tadej-pogacar",
+      "team": "UAE Team Emirates XRG",
+      "gap": "29h 19′ 46″"
+     },
+     {
+      "rider": "r-jonas-vingegaard",
+      "team": "Visma–Lease a Bike",
+      "gap": "+59″"
+     },
+     {
+      "rider": "r-florian-lipowitz",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": "+2′ 38″"
+     },
+     {
+      "rider": "r-remco-evenepoel",
+      "team": "Soudal–Quick-Step",
+      "gap": "+4′ 21″"
+     },
+     {
+      "rider": "r-tobias-halland-johannessen",
+      "team": "Uno-X Mobility",
+      "gap": "+6′ 12″"
+     },
+     {
+      "rider": "r-matteo-jorgenson",
+      "team": "Visma–Lease a Bike",
+      "gap": "+7′ 28″"
+     },
+     {
+      "rider": "r-enric-mas",
+      "team": "Movistar",
+      "gap": "+7′ 57″"
+     },
+     {
+      "rider": "r-paul-seixas",
+      "team": "Decathlon–AG2R La Mondiale",
+      "gap": "+8′ 25″"
+     },
+     {
+      "rider": "r-carlos-rodriguez",
+      "team": "Netcompany INEOS",
+      "gap": "+8′ 57″"
+     },
+     {
+      "rider": "r-guillaume-martin",
+      "team": "Groupama–FDJ United",
+      "gap": "+10′ 01″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2025_Crit%C3%A9rium_du_Dauphin%C3%A9",
+    "checked": "2026-12-30",
+    "jerseys": [
+     {
+      "title": "Points",
+      "rider": "r-tadej-pogacar"
+     },
+     {
+      "title": "Mountains",
+      "rider": "r-bruno-armirail"
+     },
+     {
+      "title": "Young rider",
+      "rider": "r-florian-lipowitz"
+     }
+    ],
+    "date": "8 Jun – 15 Jun",
+    "km": 1199.6
+   }
+  },
+  "source": "Wikipedia",
+  "sourceUrl": "",
+  "status": "confirmed",
+  "checked": "2026-12-27"
+ },
+ "c-copenhagen-sprint": {
+  "name": "Copenhagen Sprint",
+  "country": "Denmark",
+  "category": "1.UWT",
+  "worldTour": true,
+  "monument": false,
+  "order": 25,
+  "editions": {
+   "2027": {
+    "from": "06-13",
+    "to": "06-13"
+   },
+   "2026": {
+    "gc": [
+     {
+      "rider": "r-jasper-philipsen",
+      "team": "Alpecin–Premier Tech",
+      "gap": "4h 48′ 21″"
+     },
+     {
+      "rider": "r-tobias-lund-andresen",
+      "team": "Decathlon CMA CGM",
+      "gap": ""
+     },
+     {
+      "rider": "r-sam-welsford",
+      "team": "Netcompany INEOS",
+      "gap": ""
+     },
+     {
+      "rider": "r-tord-gudmestad",
+      "team": "Decathlon CMA CGM",
+      "gap": ""
+     },
+     {
+      "rider": "r-danny-van-poppel",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": ""
+     },
+     {
+      "rider": "r-max-walscheid",
+      "team": "Lidl–Trek",
+      "gap": ""
+     },
+     {
+      "rider": "r-frits-biesterbos",
+      "team": "Picnic–PostNL",
+      "gap": ""
+     },
+     {
+      "rider": "r-jason-tesson",
+      "team": "TotalEnergies",
+      "gap": ""
+     },
+     {
+      "rider": "r-rune-herregodts",
+      "team": "UAE Team Emirates XRG",
+      "gap": ""
+     },
+     {
+      "rider": "r-s-ren-kragh-andersen",
+      "team": "Lidl–Trek",
+      "gap": ""
+     }
+    ],
+    "source": "Domestique",
+    "sourceUrl": "https://www.domestiquecycling.com/en/cycling-races/copenhagen-sprint/2026/race-results/",
+    "checked": "2026-12-30",
+    "date": "14 Jun",
+    "km": 228.2
+   },
+   "2025": {
+    "gc": [
+     {
+      "rider": "r-jordi-meeus",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": "5h 01′ 15″"
+     },
+     {
+      "rider": "r-alexis-renard",
+      "team": "Cofidis",
+      "gap": ""
+     },
+     {
+      "rider": "r-emilien-jeanniere",
+      "team": "TotalEnergies",
+      "gap": ""
+     },
+     {
+      "rider": "r-arnaud-demare",
+      "team": "Arkéa–B&B Hotels",
+      "gap": ""
+     },
+     {
+      "rider": "r-tobias-lund-andresen",
+      "team": "Picnic–PostNL",
+      "gap": ""
+     },
+     {
+      "rider": "r-hugo-page",
+      "team": "Lotto–Intermarché",
+      "gap": ""
+     },
+     {
+      "rider": "r-dylan-groenewegen",
+      "team": "Jayco–AlUla",
+      "gap": ""
+     },
+     {
+      "rider": "r-phil-bauhaus",
+      "team": "Bahrain Victorious",
+      "gap": ""
+     },
+     {
+      "rider": "r-stanis-aw-anio-kowski",
+      "team": "Cofidis",
+      "gap": ""
+     },
+     {
+      "rider": "r-s-ren-w-renskjold",
+      "team": "Uno-X Mobility",
+      "gap": ""
+     }
+    ],
+    "source": "Domestique",
+    "sourceUrl": "https://www.domestiquecycling.com/en/cycling-races/copenhagen-sprint/2025/race-results/",
+    "checked": "2026-12-30",
+    "date": "22 Jun",
+    "km": 235.7
+   }
+  },
+  "source": "Wikipedia",
+  "sourceUrl": "",
+  "status": "confirmed",
+  "checked": "2026-12-27"
+ },
+ "c-tour-de-suisse": {
+  "name": "Tour de Suisse",
+  "country": "Switzerland",
+  "category": "2.UWT",
+  "worldTour": true,
+  "monument": false,
+  "order": 26,
+  "editions": {
+   "2027": {
+    "from": "06-16",
+    "to": "06-20"
+   },
+   "2026": {
+    "gc": [
+     {
+      "rider": "r-tadej-pogacar",
+      "team": "UAE Team Emirates XRG",
+      "gap": "15h 08′ 43″"
+     },
+     {
+      "rider": "r-richard-carapaz",
+      "team": "EF Education–EasyPost",
+      "gap": "+6′ 32″"
+     },
+     {
+      "rider": "r-mathias-vacek",
+      "team": "Lidl–Trek",
+      "gap": "+6′ 53″"
+     },
+     {
+      "rider": "r-tobias-foss",
+      "team": "Netcompany INEOS",
+      "gap": "+7′ 34″"
+     },
+     {
+      "rider": "r-ilan-van-wilder",
+      "team": "Soudal–Quick-Step",
+      "gap": "+7′ 51″"
+     },
+     {
+      "rider": "r-brandon-mcnulty",
+      "team": "UAE Team Emirates XRG",
+      "gap": "+7′ 53″"
+     },
+     {
+      "rider": "r-matthew-riccitello",
+      "team": "Decathlon CMA CGM",
+      "gap": "+8′ 48″"
+     },
+     {
+      "rider": "r-primoz-roglic",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": "+9′ 23″"
+     },
+     {
+      "rider": "r-sergio-higuita",
+      "team": "XDS Astana",
+      "gap": "+9′ 26″"
+     },
+     {
+      "rider": "r-bart-lemmen",
+      "team": "Visma–Lease a Bike",
+      "gap": "+9′ 44″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2026_Tour_de_Suisse",
+    "checked": "2026-12-30",
+    "jerseys": [
+     {
+      "title": "Points",
+      "rider": "r-tadej-pogacar"
+     },
+     {
+      "title": "Mountains",
+      "rider": "r-louis-vervaeke"
+     },
+     {
+      "title": "Young rider",
+      "rider": "r-mathias-vacek"
+     }
+    ],
+    "date": "17 Jun – 21 Jun",
+    "km": 633.5
+   },
+   "2025": {
+    "gc": [
+     {
+      "rider": "r-joao-almeida",
+      "team": "UAE Team Emirates XRG",
+      "gap": "29h 29′ 01″"
+     },
+     {
+      "rider": "r-kevin-vauquelin",
+      "team": "Arkéa–B&B Hotels",
+      "gap": "+1′ 07″"
+     },
+     {
+      "rider": "r-oscar-onley",
+      "team": "Picnic–PostNL",
+      "gap": "+1′ 58″"
+     },
+     {
+      "rider": "r-felix-gall",
+      "team": "Decathlon–AG2R La Mondiale",
+      "gap": "+2′ 20″"
+     },
+     {
+      "rider": "r-julian-alaphilippe",
+      "team": "Tudor",
+      "gap": "+3′ 57″"
+     },
+     {
+      "rider": "r-lennard-kamna",
+      "team": "Lidl–Trek",
+      "gap": "+4′ 52″"
+     },
+     {
+      "rider": "r-ben-o-connor",
+      "team": "Jayco–AlUla",
+      "gap": "+5′ 08″"
+     },
+     {
+      "rider": "r-ilan-van-wilder",
+      "team": "Soudal–Quick-Step",
+      "gap": "+6′ 16″"
+     },
+     {
+      "rider": "r-pablo-castrillo",
+      "team": "Movistar",
+      "gap": "+6′ 41″"
+     },
+     {
+      "rider": "r-clement-champoussin",
+      "team": "XDS Astana",
+      "gap": "+8′ 30″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2025_Tour_de_Suisse",
+    "checked": "2026-12-30",
+    "jerseys": [
+     {
+      "title": "Points",
+      "rider": "r-joao-almeida"
+     },
+     {
+      "title": "Mountains",
+      "rider": "r-aleksandr-vlasov"
+     },
+     {
+      "title": "Young rider",
+      "rider": "r-kevin-vauquelin"
+     }
+    ],
+    "date": "15 Jun – 22 Jun",
+    "km": 1283.0
+   }
+  },
+  "source": "Wikipedia",
+  "sourceUrl": "",
+  "status": "confirmed",
+  "checked": "2026-12-27"
+ },
+ "c-tour-de-france": {
+  "name": "Tour de France",
+  "country": "France",
+  "category": "2.UWT",
+  "worldTour": true,
+  "monument": false,
+  "order": 27,
+  "editions": {
+   "2027": {
+    "from": "07-02",
+    "to": "07-25",
+    "confirmed": [
+     {
+      "rider": "r-tadej-pogacar",
+      "sourceName": "Domestique",
+      "url": "https://www.domestiquecycling.com/en/news/giro-tour-or-vuelta-the-early-grand-tour-plans-for-2027s-gc-contenders/"
+     },
+     {
+      "rider": "r-jonas-vingegaard",
+      "sourceName": "Domestique",
+      "url": "https://www.domestiquecycling.com/en/news/giro-tour-or-vuelta-the-early-grand-tour-plans-for-2027s-gc-contenders/"
+     },
+     {
+      "rider": "r-remco-evenepoel",
+      "sourceName": "Domestique",
+      "url": "https://www.domestiquecycling.com/en/news/giro-tour-or-vuelta-the-early-grand-tour-plans-for-2027s-gc-contenders/"
+     },
+     {
+      "rider": "r-paul-seixas",
+      "sourceName": "Domestique",
+      "url": "https://www.domestiquecycling.com/en/news/giro-tour-or-vuelta-the-early-grand-tour-plans-for-2027s-gc-contenders/"
+     },
+     {
+      "rider": "r-wout-van-aert",
+      "sourceName": "Domestique",
+      "url": "https://www.domestiquecycling.com/en/news/giro-tour-or-vuelta-the-early-grand-tour-plans-for-2027s-gc-contenders/"
+     },
+     {
+      "rider": "r-davide-piganzoli",
+      "sourceName": "Domestique",
+      "url": "https://www.domestiquecycling.com/en/news/giro-tour-or-vuelta-the-early-grand-tour-plans-for-2027s-gc-contenders/"
+     },
+     {
+      "rider": "r-giulio-pellizzari",
+      "sourceName": "Domestique",
+      "url": "https://www.domestiquecycling.com/en/news/giro-tour-or-vuelta-the-early-grand-tour-plans-for-2027s-gc-contenders/"
+     },
+     {
+      "rider": "r-juan-ayuso",
+      "sourceName": "Domestique",
+      "url": "https://www.domestiquecycling.com/en/news/giro-tour-or-vuelta-the-early-grand-tour-plans-for-2027s-gc-contenders/"
+     },
+     {
+      "rider": "r-derek-gee-west",
+      "sourceName": "Domestique",
+      "url": "https://www.domestiquecycling.com/en/news/giro-tour-or-vuelta-the-early-grand-tour-plans-for-2027s-gc-contenders/"
+     }
+    ],
+    "startlist": [
+     {
+      "team": "UAE Team Emirates XRG",
+      "riders": [
+       "r-tadej-pogacar",
+       "r-joao-almeida"
+      ]
+     },
+     {
+      "team": "Visma–Lease a Bike",
+      "riders": [
+       "r-jonas-vingegaard",
+       "r-wout-van-aert",
+       "r-davide-piganzoli"
+      ]
+     },
+     {
+      "team": "Red Bull–Bora–Hansgrohe",
+      "riders": [
+       "r-remco-evenepoel",
+       "r-giulio-pellizzari"
+      ]
+     },
+     {
+      "team": "Decathlon CMA CGM",
+      "riders": [
+       "r-paul-seixas"
+      ]
+     },
+     {
+      "team": "Lidl–Trek",
+      "riders": [
+       "r-juan-ayuso",
+       "r-derek-gee-west"
+      ]
+     }
+    ],
+    "sources": [
+     [
+      "Domestique",
+      "https://www.domestiquecycling.com/en/news/giro-tour-or-vuelta-the-early-grand-tour-plans-for-2027s-gc-contenders/"
+     ]
+    ]
+   },
+   "2026": {
+    "gc": [
+     {
+      "rider": "r-tadej-pogacar",
+      "team": "UAE Team Emirates XRG",
+      "gap": "73h 56′ 26″"
+     },
+     {
+      "rider": "r-remco-evenepoel",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": "+6′ 26″"
+     },
+     {
+      "rider": "r-isaac-del-toro",
+      "team": "UAE Team Emirates XRG",
+      "gap": "+9′ 42″"
+     },
+     {
+      "rider": "r-paul-seixas",
+      "team": "Decathlon CMA CGM",
+      "gap": "+11′ 56″"
+     },
+     {
+      "rider": "r-lenny-martinez",
+      "team": "Bahrain Victorious",
+      "gap": "+13′ 02″"
+     },
+     {
+      "rider": "r-mattias-skjelmose",
+      "team": "Lidl–Trek",
+      "gap": "+14′ 59″"
+     },
+     {
+      "rider": "r-juan-ayuso",
+      "team": "Lidl–Trek",
+      "gap": "+17′ 48″"
+     },
+     {
+      "rider": "r-richard-carapaz",
+      "team": "EF Education–EasyPost",
+      "gap": "+20′ 00″"
+     },
+     {
+      "rider": "r-tom-pidcock",
+      "team": "Pinarello–Q36.5",
+      "gap": "+29′ 28″"
+     },
+     {
+      "rider": "r-jordan-jegat",
+      "team": "TotalEnergies",
+      "gap": "+33′ 21″"
+     }
+    ],
+    "jerseys": [
+     {
+      "title": "Points",
+      "rider": "r-mads-pedersen"
+     },
+     {
+      "title": "Mountains",
+      "rider": "r-richard-carapaz"
+     },
+     {
+      "title": "Young rider",
+      "rider": "r-isaac-del-toro"
+     }
+    ]
+   },
+   "2025": {
+    "gc": [
+     {
+      "rider": "r-tadej-pogacar",
+      "team": "UAE Team Emirates XRG",
+      "gap": "76h 00′ 32″"
+     },
+     {
+      "rider": "r-jonas-vingegaard",
+      "team": "Visma–Lease a Bike",
+      "gap": "+4′ 24″"
+     },
+     {
+      "rider": "r-florian-lipowitz",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": "+11′ 00″"
+     },
+     {
+      "rider": "r-oscar-onley",
+      "team": "Picnic–PostNL",
+      "gap": "+12′ 12″"
+     },
+     {
+      "rider": "r-felix-gall",
+      "team": "Decathlon–AG2R La Mondiale",
+      "gap": "+17′ 12″"
+     },
+     {
+      "rider": "r-tobias-halland-johannessen",
+      "team": "Uno-X Mobility",
+      "gap": "+20′ 14″"
+     },
+     {
+      "rider": "r-kevin-vauquelin",
+      "team": "Arkéa–B&B Hotels",
+      "gap": "+22′ 35″"
+     },
+     {
+      "rider": "r-primoz-roglic",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": "+25′ 30″"
+     },
+     {
+      "rider": "r-ben-healy",
+      "team": "EF Education–EasyPost",
+      "gap": "+28′ 02″"
+     },
+     {
+      "rider": "r-jordan-jegat",
+      "team": "TotalEnergies",
+      "gap": "+32′ 42″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2025_Tour_de_France",
+    "checked": "2026-12-30",
+    "jerseys": [
+     {
+      "title": "Points",
+      "rider": "r-jonathan-milan"
+     },
+     {
+      "title": "Mountains",
+      "rider": "r-tadej-pogacar"
+     },
+     {
+      "title": "Young rider",
+      "rider": "r-florian-lipowitz"
+     }
+    ],
+    "date": "5 Jul – 27 Jul",
+    "km": 3302.0
+   }
+  },
+  "source": "Wikipedia",
+  "sourceUrl": "",
+  "status": "confirmed",
+  "checked": "2026-12-27"
+ },
+ "c-clasica-de-san-sebastian": {
+  "name": "Clásica de San Sebastián",
+  "country": "Spain",
+  "category": "1.UWT",
+  "worldTour": true,
+  "monument": false,
+  "order": 28,
+  "editions": {
+   "2027": {
+    "from": "07-31",
+    "to": "07-31"
+   },
+   "2026": {
+    "gc": [
+     {
+      "rider": "r-remco-evenepoel",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": "5h 23′ 10″"
+     },
+     {
+      "rider": "r-richard-carapaz",
+      "team": "EF Education–EasyPost",
+      "gap": ""
+     },
+     {
+      "rider": "r-ben-tulett",
+      "team": "Visma–Lease a Bike",
+      "gap": "+29″"
+     },
+     {
+      "rider": "r-christian-scaroni",
+      "team": "XDS Astana",
+      "gap": "+29″"
+     },
+     {
+      "rider": "r-pello-bilbao",
+      "team": "Bahrain Victorious",
+      "gap": "+29″"
+     },
+     {
+      "rider": "r-giulio-ciccone",
+      "team": "Lidl–Trek",
+      "gap": "+29″"
+     },
+     {
+      "rider": "r-jan-christen",
+      "team": "UAE Team Emirates XRG",
+      "gap": "+29″"
+     },
+     {
+      "rider": "r-marc-hirschi",
+      "team": "Tudor",
+      "gap": "+29″"
+     },
+     {
+      "rider": "r-marcel-camprubi",
+      "team": "Pinarello–Q36.5",
+      "gap": "+29″"
+     },
+     {
+      "rider": "r-leo-bisiaux",
+      "team": "Decathlon CMA CGM",
+      "gap": "+29″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2026_Cl%C3%A1sica_de_San_Sebasti%C3%A1n",
+    "checked": "2026-12-30",
+    "date": "1 Aug",
+    "km": 221.2
+   },
+   "2025": {
+    "gc": [
+     {
+      "rider": "r-giulio-ciccone",
+      "team": "Lidl–Trek",
+      "gap": "5h 05′ 33″"
+     },
+     {
+      "rider": "r-jan-christen",
+      "team": "UAE Team Emirates XRG",
+      "gap": "+9″"
+     },
+     {
+      "rider": "r-maxim-van-gils",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": "+19″"
+     },
+     {
+      "rider": "r-tiesj-benoot",
+      "team": "Visma–Lease a Bike",
+      "gap": "+19″"
+     },
+     {
+      "rider": "r-isaac-del-toro",
+      "team": "UAE Team Emirates XRG",
+      "gap": "+19″"
+     },
+     {
+      "rider": "r-neilson-powless",
+      "team": "EF Education–EasyPost",
+      "gap": "+19″"
+     },
+     {
+      "rider": "r-luke-plapp",
+      "team": "Jayco–AlUla",
+      "gap": "+21″"
+     },
+     {
+      "rider": "r-christian-scaroni",
+      "team": "XDS Astana",
+      "gap": "+1′ 09″"
+     },
+     {
+      "rider": "r-cian-uijtdebroeks",
+      "team": "Visma–Lease a Bike",
+      "gap": "+1′ 10″"
+     },
+     {
+      "rider": "r-xandro-meurisse",
+      "team": "Alpecin–Deceuninck",
+      "gap": "+2′ 01″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2025_Cl%C3%A1sica_de_San_Sebasti%C3%A1n",
+    "checked": "2026-12-30",
+    "date": "2 Aug",
+    "km": 211.4
+   }
+  },
+  "source": "Wikipedia",
+  "sourceUrl": "",
+  "status": "confirmed",
+  "checked": "2026-12-27"
+ },
+ "c-tour-de-pologne": {
+  "name": "Tour de Pologne",
+  "country": "Poland",
+  "category": "2.UWT",
+  "worldTour": true,
+  "monument": false,
+  "order": 29,
+  "editions": {
+   "2027": {
+    "from": "08-02",
+    "to": "08-08"
+   },
+   "2026": {
+    "gc": [
+     {
+      "rider": "r-marco-brenner",
+      "team": "Tudor",
+      "gap": "24h 33′ 49″"
+     },
+     {
+      "rider": "r-finn-fisher-black",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": "+10″"
+     },
+     {
+      "rider": "r-ivan-romeo",
+      "team": "Movistar",
+      "gap": "+16″"
+     },
+     {
+      "rider": "r-louis-barre",
+      "team": "Visma–Lease a Bike",
+      "gap": "+19″"
+     },
+     {
+      "rider": "r-bart-lemmen",
+      "team": "Visma–Lease a Bike",
+      "gap": "+20″"
+     },
+     {
+      "rider": "r-jan-christen",
+      "team": "UAE Team Emirates XRG",
+      "gap": "+22″"
+     },
+     {
+      "rider": "r-christian-scaroni",
+      "team": "XDS Astana",
+      "gap": "+25″"
+     },
+     {
+      "rider": "r-matteo-sobrero",
+      "team": "Lidl–Trek",
+      "gap": "+28″"
+     },
+     {
+      "rider": "r-alberto-bettiol",
+      "team": "XDS Astana",
+      "gap": "+30″"
+     },
+     {
+      "rider": "r-aleksandr-vlasov",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": "+34″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2026_Tour_de_Pologne",
+    "checked": "2026-12-30",
+    "jerseys": [
+     {
+      "title": "Points",
+      "rider": "r-marco-brenner"
+     },
+     {
+      "title": "Mountains",
+      "rider": "r-walter-calzoni"
+     }
+    ],
+    "date": "3 Aug – 9 Aug",
+    "km": 1110.7
+   },
+   "2025": {
+    "gc": [
+     {
+      "rider": "r-brandon-mcnulty",
+      "team": "UAE Team Emirates XRG",
+      "gap": "25h 10′ 57″"
+     },
+     {
+      "rider": "r-antonio-tiberi",
+      "team": "Bahrain Victorious",
+      "gap": "+29″"
+     },
+     {
+      "rider": "r-matteo-sobrero",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": "+37″"
+     },
+     {
+      "rider": "r-jan-christen",
+      "team": "UAE Team Emirates XRG",
+      "gap": "+39″"
+     },
+     {
+      "rider": "r-victor-langellotti",
+      "team": "Netcompany INEOS",
+      "gap": "+39″"
+     },
+     {
+      "rider": "r-alberto-bettiol",
+      "team": "XDS Astana",
+      "gap": "+47″"
+     },
+     {
+      "rider": "r-marco-frigo",
+      "team": "Israel–Premier Tech",
+      "gap": "+48″"
+     },
+     {
+      "rider": "r-rafa-majka",
+      "team": "UAE Team Emirates XRG",
+      "gap": "+59″"
+     },
+     {
+      "rider": "r-pello-bilbao",
+      "team": "Bahrain Victorious",
+      "gap": "+1′ 02″"
+     },
+     {
+      "rider": "r-filippo-zana",
+      "team": "Jayco–AlUla",
+      "gap": "+1′ 09″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2025_Tour_de_Pologne",
+    "checked": "2026-12-30",
+    "jerseys": [
+     {
+      "title": "Points",
+      "rider": "r-ben-turner"
+     },
+     {
+      "title": "Mountains",
+      "rider": "r-timo-kielich"
+     }
+    ],
+    "date": "4 Aug – 10 Aug",
+    "km": 1075.9
+   }
+  },
+  "source": "Wikipedia",
+  "sourceUrl": "",
+  "status": "confirmed",
+  "checked": "2026-12-27"
+ },
+ "c-hamburg-cyclassics": {
+  "name": "Hamburg Cyclassics",
+  "country": "Germany",
+  "category": "1.UWT",
+  "worldTour": true,
+  "monument": false,
+  "order": 30,
+  "editions": {
+   "2027": {
+    "from": "08-15",
+    "to": "08-15"
+   },
+   "2026": {
+    "gc": [
+     {
+      "rider": "r-paul-magnier",
+      "team": "Soudal–Quick-Step",
+      "gap": "4h 17′ 55″"
+     },
+     {
+      "rider": "r-mike-teunissen",
+      "team": "XDS Astana",
+      "gap": ""
+     },
+     {
+      "rider": "r-laurence-pithie",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": ""
+     },
+     {
+      "rider": "r-paul-penhoet",
+      "team": "Groupama–FDJ United",
+      "gap": ""
+     },
+     {
+      "rider": "r-henri-uhlig",
+      "team": "Alpecin–Premier Tech",
+      "gap": ""
+     },
+     {
+      "rider": "r-milan-fretin",
+      "team": "Cofidis",
+      "gap": ""
+     },
+     {
+      "rider": "r-noah-hobbs",
+      "team": "EF Education–EasyPost",
+      "gap": ""
+     },
+     {
+      "rider": "r-s-ren-w-renskjold",
+      "team": "Uno-X Mobility",
+      "gap": ""
+     },
+     {
+      "rider": "r-huub-artz",
+      "team": "Lotto–Intermarché",
+      "gap": ""
+     },
+     {
+      "rider": "r-arnaud-de-lie",
+      "team": "Lotto–Intermarché",
+      "gap": ""
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2026_Hamburg_Cyclassics",
+    "checked": "2026-12-30",
+    "date": "16 Aug",
+    "km": 205.3
+   },
+   "2025": {
+    "gc": [
+     {
+      "rider": "r-rory-townsend",
+      "team": "Pinarello–Q36.5",
+      "gap": "4h 24′ 06″"
+     },
+     {
+      "rider": "r-arnaud-de-lie",
+      "team": "Lotto–Intermarché",
+      "gap": ""
+     },
+     {
+      "rider": "r-paul-magnier",
+      "team": "Soudal–Quick-Step",
+      "gap": ""
+     },
+     {
+      "rider": "r-jasper-philipsen",
+      "team": "Alpecin–Deceuninck",
+      "gap": ""
+     },
+     {
+      "rider": "r-danny-van-poppel",
+      "team": "Lotto–Intermarché",
+      "gap": ""
+     },
+     {
+      "rider": "r-fred-wright",
+      "team": "Bahrain Victorious",
+      "gap": ""
+     },
+     {
+      "rider": "r-antonio-morgado",
+      "team": "UAE Team Emirates XRG",
+      "gap": ""
+     },
+     {
+      "rider": "r-biniam-girmay",
+      "team": "Lotto–Intermarché",
+      "gap": ""
+     },
+     {
+      "rider": "r-matis-louvel",
+      "team": "Israel–Premier Tech",
+      "gap": ""
+     },
+     {
+      "rider": "r-wout-van-aert",
+      "team": "Visma–Lease a Bike",
+      "gap": ""
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2025_Hamburg_Cyclassics",
+    "checked": "2026-12-30",
+    "date": "17 Aug",
+    "km": 207.4
+   }
+  },
+  "source": "Wikipedia",
+  "sourceUrl": "",
+  "status": "confirmed",
+  "checked": "2026-12-27"
+ },
+ "c-renewi-tour": {
+  "name": "Renewi Tour",
+  "country": "Belgium and Netherlands",
+  "category": "2.UWT",
+  "worldTour": true,
+  "monument": false,
+  "order": 31,
+  "editions": {
+   "2027": {
+    "from": "08-18",
+    "to": "08-22"
+   },
+   "2026": {
+    "gc": [
+     {
+      "rider": "r-jasper-philipsen",
+      "team": "Alpecin–Premier Tech",
+      "gap": "19h 28′ 57″"
+     },
+     {
+      "rider": "r-jenno-berckmoes",
+      "team": "Lotto–Intermarché",
+      "gap": "+14″"
+     },
+     {
+      "rider": "r-olav-kooij",
+      "team": "Decathlon CMA CGM",
+      "gap": "+20″"
+     },
+     {
+      "rider": "r-mike-teunissen",
+      "team": "XDS Astana",
+      "gap": "+32″"
+     },
+     {
+      "rider": "r-quinten-hermans",
+      "team": "Pinarello–Q36.5",
+      "gap": "+33″"
+     },
+     {
+      "rider": "r-alec-segaert",
+      "team": "Bahrain Victorious",
+      "gap": "+37″"
+     },
+     {
+      "rider": "r-s-ren-w-renskjold",
+      "team": "Uno-X Mobility",
+      "gap": "+37″"
+     },
+     {
+      "rider": "r-matteo-trentin",
+      "team": "Tudor",
+      "gap": "+38″"
+     },
+     {
+      "rider": "r-robert-donaldson",
+      "team": "Jayco–AlUla",
+      "gap": "+39″"
+     },
+     {
+      "rider": "r-filippo-fiorelli",
+      "team": "Visma–Lease a Bike",
+      "gap": "+40″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2026_Renewi_Tour",
+    "checked": "2026-12-30",
+    "jerseys": [
+     {
+      "title": "Points",
+      "rider": "r-jasper-philipsen"
+     },
+     {
+      "title": "Young rider",
+      "rider": "r-pietro-mattio"
+     }
+    ],
+    "date": "19 Aug – 23 Aug",
+    "km": 917.7
+   },
+   "2025": {
+    "gc": [
+     {
+      "rider": "r-arnaud-de-lie",
+      "team": "Lotto–Intermarché",
+      "gap": "19h 24′ 42″"
+     },
+     {
+      "rider": "r-mathieu-van-der-poel",
+      "team": "Alpecin–Deceuninck",
+      "gap": "+3″"
+     },
+     {
+      "rider": "r-tim-wellens",
+      "team": "UAE Team Emirates XRG",
+      "gap": "+31″"
+     },
+     {
+      "rider": "r-fred-wright",
+      "team": "Bahrain Victorious",
+      "gap": "+55″"
+     },
+     {
+      "rider": "r-olav-kooij",
+      "team": "Visma–Lease a Bike",
+      "gap": "+57″"
+     },
+     {
+      "rider": "r-pavel-bittner",
+      "team": "Picnic–PostNL",
+      "gap": "+59″"
+     },
+     {
+      "rider": "r-dries-de-bondt",
+      "team": "Decathlon–AG2R La Mondiale",
+      "gap": "+59″"
+     },
+     {
+      "rider": "r-alberto-bettiol",
+      "team": "XDS Astana",
+      "gap": "+1′ 00″"
+     },
+     {
+      "rider": "r-tibor-del-grosso",
+      "team": "Alpecin–Deceuninck",
+      "gap": "+1′ 03″"
+     },
+     {
+      "rider": "r-toms-skujins",
+      "team": "Lidl–Trek",
+      "gap": "+1′ 07″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2025_Renewi_Tour",
+    "checked": "2026-12-30",
+    "jerseys": [
+     {
+      "title": "Points",
+      "rider": "r-pavel-bittner"
+     },
+     {
+      "title": "Young rider",
+      "rider": "r-tibor-del-grosso"
+     }
+    ],
+    "date": "20 Aug – 24 Aug",
+    "km": 920.3
+   }
+  },
+  "source": "Wikipedia",
+  "sourceUrl": "",
+  "status": "confirmed",
+  "checked": "2026-12-27"
+ },
+ "c-bretagne-classic": {
+  "name": "Bretagne Classic",
+  "country": "France",
+  "category": "1.UWT",
+  "worldTour": true,
+  "monument": false,
+  "order": 32,
+  "editions": {
+   "2027": {
+    "from": "08-22",
+    "to": "08-22"
+   },
+   "2026": {
+    "gc": [
+     {
+      "rider": "r-alex-aranburu",
+      "team": "Cofidis",
+      "gap": "5h 21′ 13″"
+     },
+     {
+      "rider": "r-alexander-kamp",
+      "team": "Uno-X Mobility",
+      "gap": "+4″"
+     },
+     {
+      "rider": "r-alessandro-borgo",
+      "team": "Bahrain Victorious",
+      "gap": "+10″"
+     },
+     {
+      "rider": "r-emil-herzog",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": "+10″"
+     },
+     {
+      "rider": "r-jenno-berckmoes",
+      "team": "Lotto–Intermarché",
+      "gap": "+10″"
+     },
+     {
+      "rider": "r-paul-lapeira",
+      "team": "Decathlon CMA CGM",
+      "gap": "+10″"
+     },
+     {
+      "rider": "r-romain-gregoire",
+      "team": "Groupama–FDJ United",
+      "gap": "+10″"
+     },
+     {
+      "rider": "r-rick-pluimers",
+      "team": "Tudor",
+      "gap": "+10″"
+     },
+     {
+      "rider": "r-alexandre-delettre",
+      "team": "TotalEnergies",
+      "gap": "+10″"
+     },
+     {
+      "rider": "r-andrea-vendrame",
+      "team": "Jayco–AlUla",
+      "gap": "+10″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2026_Bretagne_Classic",
+    "checked": "2026-12-30",
+    "date": "30 Aug",
+    "km": 228
+   },
+   "2025": {
+    "gc": [
+     {
+      "rider": "r-arnaud-de-lie",
+      "team": "Lotto–Intermarché",
+      "gap": "6h 21′ 23″"
+     },
+     {
+      "rider": "r-emilien-jeanniere",
+      "team": "TotalEnergies",
+      "gap": ""
+     },
+     {
+      "rider": "r-olav-kooij",
+      "team": "Visma–Lease a Bike",
+      "gap": ""
+     },
+     {
+      "rider": "r-paul-magnier",
+      "team": "Soudal–Quick-Step",
+      "gap": ""
+     },
+     {
+      "rider": "r-biniam-girmay",
+      "team": "Lotto–Intermarché",
+      "gap": ""
+     },
+     {
+      "rider": "r-rick-pluimers",
+      "team": "Tudor",
+      "gap": ""
+     },
+     {
+      "rider": "r-dorian-godon",
+      "team": "Decathlon–AG2R La Mondiale",
+      "gap": ""
+     },
+     {
+      "rider": "r-michael-matthews",
+      "team": "Jayco–AlUla",
+      "gap": ""
+     },
+     {
+      "rider": "r-tobias-lund-andresen",
+      "team": "Picnic–PostNL",
+      "gap": ""
+     },
+     {
+      "rider": "r-jasper-stuyven",
+      "team": "Lidl–Trek",
+      "gap": ""
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2025_Bretagne_Classic_Ouest-France",
+    "checked": "2026-12-30",
+    "date": "31 Aug",
+    "km": 262
+   }
+  },
+  "source": "Wikipedia",
+  "sourceUrl": "",
+  "status": "confirmed",
+  "checked": "2026-12-27"
+ },
+ "c-vuelta-a-espana": {
+  "name": "Vuelta a España",
+  "country": "Spain",
+  "category": "2.UWT",
+  "worldTour": true,
+  "monument": false,
+  "order": 33,
+  "editions": {
+   "2027": {
+    "from": "09-04",
+    "to": "09-24",
+    "confirmed": [
+     {
+      "rider": "r-matteo-jorgenson",
+      "sourceName": "Domestique",
+      "url": "https://www.domestiquecycling.com/en/news/giro-tour-or-vuelta-the-early-grand-tour-plans-for-2027s-gc-contenders/"
+     },
+     {
+      "rider": "r-davide-piganzoli",
+      "sourceName": "Domestique",
+      "url": "https://www.domestiquecycling.com/en/news/giro-tour-or-vuelta-the-early-grand-tour-plans-for-2027s-gc-contenders/"
+     },
+     {
+      "rider": "r-juan-ayuso",
+      "sourceName": "Domestique",
+      "url": "https://www.domestiquecycling.com/en/news/giro-tour-or-vuelta-the-early-grand-tour-plans-for-2027s-gc-contenders/"
+     },
+     {
+      "rider": "r-felix-gall",
+      "sourceName": "Domestique",
+      "url": "https://www.domestiquecycling.com/en/news/giro-tour-or-vuelta-the-early-grand-tour-plans-for-2027s-gc-contenders/"
+     }
+    ],
+    "startlist": [
+     {
+      "team": "Visma–Lease a Bike",
+      "riders": [
+       "r-matteo-jorgenson",
+       "r-davide-piganzoli"
+      ]
+     },
+     {
+      "team": "Lidl–Trek",
+      "riders": [
+       "r-juan-ayuso",
+       "r-felix-gall"
+      ]
+     }
+    ],
+    "sources": [
+     [
+      "Domestique",
+      "https://www.domestiquecycling.com/en/news/giro-tour-or-vuelta-the-early-grand-tour-plans-for-2027s-gc-contenders/"
+     ]
+    ]
+   },
+   "2025": {
+    "gc": [
+     {
+      "rider": "r-jonas-vingegaard",
+      "team": "Visma–Lease a Bike",
+      "gap": "74h 20′ 28″"
+     },
+     {
+      "rider": "r-joao-almeida",
+      "team": "UAE Team Emirates XRG",
+      "gap": "+1′ 16″"
+     },
+     {
+      "rider": "r-tom-pidcock",
+      "team": "Pinarello–Q36.5",
+      "gap": "+3′ 11″"
+     },
+     {
+      "rider": "r-jai-hindley",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": "+3′ 41″"
+     },
+     {
+      "rider": "r-matthew-riccitello",
+      "team": "Israel–Premier Tech",
+      "gap": "+5′ 55″"
+     },
+     {
+      "rider": "r-giulio-pellizzari",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": "+7′ 23″"
+     },
+     {
+      "rider": "r-sepp-kuss",
+      "team": "Visma–Lease a Bike",
+      "gap": "+7′ 45″"
+     },
+     {
+      "rider": "r-felix-gall",
+      "team": "Decathlon–AG2R La Mondiale",
+      "gap": "+7′ 50″"
+     },
+     {
+      "rider": "r-torstein-tr-en",
+      "team": "Bahrain Victorious",
+      "gap": "+9′ 48″"
+     },
+     {
+      "rider": "r-matteo-jorgenson",
+      "team": "Visma–Lease a Bike",
+      "gap": "+12′ 16″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2025_Vuelta_a_Espa%C3%B1a",
+    "checked": "2026-12-30",
+    "jerseys": [
+     {
+      "title": "Points",
+      "rider": "r-mads-pedersen"
+     },
+     {
+      "title": "Mountains",
+      "rider": "r-jay-vine"
+     },
+     {
+      "title": "Young rider",
+      "rider": "r-matthew-riccitello"
+     }
+    ],
+    "date": "23 Aug – 14 Sep",
+    "km": 3166.8
+   },
+   "2026": {
+    "gc": [
+     {
+      "rider": "r-enric-mas",
+      "team": "Movistar",
+      "gap": "73h 52′ 55″"
+     },
+     {
+      "rider": "r-primoz-roglic",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": "+2′ 15″"
+     },
+     {
+      "rider": "r-felix-gall",
+      "team": "Decathlon CMA CGM",
+      "gap": "+2′ 44″"
+     },
+     {
+      "rider": "r-richard-carapaz",
+      "team": "EF Education–EasyPost",
+      "gap": "+6′ 54″"
+     },
+     {
+      "rider": "r-sepp-kuss",
+      "team": "Visma–Lease a Bike",
+      "gap": "+8′ 45″"
+     },
+     {
+      "rider": "r-oscar-onley",
+      "team": "Netcompany INEOS",
+      "gap": "+9′ 28″"
+     },
+     {
+      "rider": "r-jakob-omrzel",
+      "team": "Bahrain Victorious",
+      "gap": "+10′ 38″"
+     },
+     {
+      "rider": "r-clement-berthet",
+      "team": "Groupama–FDJ United",
+      "gap": "+11′ 41″"
+     },
+     {
+      "rider": "r-cristian-rodriguez",
+      "team": "XDS Astana",
+      "gap": "+11′ 59″"
+     },
+     {
+      "rider": "r-harold-tejada",
+      "team": "XDS Astana",
+      "gap": "+12′ 51″"
+     }
+    ],
+    "source": "ProCyclingUK, Domestique and CyclingFlash",
+    "sourceUrl": "https://procyclinguk.com/vuelta-a-espana-2026-final-classification-recap-enric-mas-wins-red-as-van-aert-buitrago-and-onley-take-jerseys/",
+    "checked": "2026-12-30",
+    "jerseys": [
+     {
+      "title": "Points",
+      "rider": "r-wout-van-aert"
+     },
+     {
+      "title": "Mountains",
+      "rider": "r-santiago-buitrago"
+     },
+     {
+      "title": "Young rider",
+      "rider": "r-oscar-onley"
+     }
+    ],
+    "date": "22 Aug – 13 Sep",
+    "km": 3216.2
+   }
+  },
+  "source": "Wikipedia",
+  "sourceUrl": "",
+  "status": "confirmed",
+  "checked": "2026-12-27"
+ },
+ "c-gp-de-quebec": {
+  "name": "GP de Québec",
+  "country": "Canada",
+  "category": "1.UWT",
+  "worldTour": true,
+  "monument": false,
+  "order": 34,
+  "editions": {
+   "2027": {
+    "from": "09-10",
+    "to": "09-10"
+   },
+   "2026": {
+    "gc": [
+     {
+      "rider": "r-remco-evenepoel",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": "4h 40′ 21″"
+     },
+     {
+      "rider": "r-giulio-ciccone",
+      "team": "Lidl–Trek",
+      "gap": ""
+     },
+     {
+      "rider": "r-anthon-charmig",
+      "team": "Uno-X Mobility",
+      "gap": "+15″"
+     },
+     {
+      "rider": "r-tom-pidcock",
+      "team": "Pinarello–Q36.5",
+      "gap": "+28″"
+     },
+     {
+      "rider": "r-quinn-simmons",
+      "team": "Lidl–Trek",
+      "gap": "+30″"
+     },
+     {
+      "rider": "r-michael-matthews",
+      "team": "Jayco–AlUla",
+      "gap": "+35″"
+     },
+     {
+      "rider": "r-paul-lapeira",
+      "team": "Decathlon CMA CGM",
+      "gap": "+43″"
+     },
+     {
+      "rider": "r-matteo-jorgenson",
+      "team": "Visma–Lease a Bike",
+      "gap": "+43″"
+     },
+     {
+      "rider": "r-alessandro-pinarello",
+      "team": "NSN Cycling Team",
+      "gap": "+45″"
+     },
+     {
+      "rider": "r-max-schachmann",
+      "team": "Soudal–Quick-Step",
+      "gap": "+47″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2026_Grand_Prix_Cycliste_de_Qu%C3%A9bec",
+    "checked": "2026-12-30",
+    "date": "11 Sep",
+    "km": 206
+   },
+   "2025": {
+    "gc": [
+     {
+      "rider": "r-julian-alaphilippe",
+      "team": "Tudor",
+      "gap": "5h 04′ 32″"
+     },
+     {
+      "rider": "r-pavel-sivakov",
+      "team": "UAE Team Emirates XRG",
+      "gap": "+2″"
+     },
+     {
+      "rider": "r-alberto-bettiol",
+      "team": "XDS Astana",
+      "gap": "+4″"
+     },
+     {
+      "rider": "r-mattias-skjelmose",
+      "team": "Lidl–Trek",
+      "gap": "+14″"
+     },
+     {
+      "rider": "r-matej-mohoric",
+      "team": "Bahrain Victorious",
+      "gap": "+14″"
+     },
+     {
+      "rider": "r-quinten-hermans",
+      "team": "Alpecin–Deceuninck",
+      "gap": "+14″"
+     },
+     {
+      "rider": "r-anthon-charmig",
+      "team": "XDS Astana",
+      "gap": "+16″"
+     },
+     {
+      "rider": "r-arnaud-de-lie",
+      "team": "Lotto–Intermarché",
+      "gap": "+17″"
+     },
+     {
+      "rider": "r-michael-matthews",
+      "team": "Jayco–AlUla",
+      "gap": "+17″"
+     },
+     {
+      "rider": "r-corbin-strong",
+      "team": "Israel–Premier Tech",
+      "gap": "+17″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2025_Grand_Prix_Cycliste_de_Qu%C3%A9bec",
+    "checked": "2026-12-30",
+    "date": "12 Sep",
+    "km": 216
+   }
+  },
+  "source": "Wikipedia",
+  "sourceUrl": "",
+  "status": "confirmed",
+  "checked": "2026-12-27"
+ },
+ "c-gp-de-montreal": {
+  "name": "GP de Montréal",
+  "country": "Canada",
+  "category": "1.UWT",
+  "worldTour": true,
+  "monument": false,
+  "order": 35,
+  "editions": {
+   "2027": {
+    "from": "09-12",
+    "to": "09-12"
+   },
+   "2026": {
+    "gc": [
+     {
+      "rider": "r-isaac-del-toro",
+      "team": "UAE Team Emirates XRG",
+      "gap": "5h 13′ 16″"
+     },
+     {
+      "rider": "r-paul-seixas",
+      "team": "Decathlon CMA CGM",
+      "gap": ""
+     },
+     {
+      "rider": "r-brandon-mcnulty",
+      "team": "UAE Team Emirates XRG",
+      "gap": "+27″"
+     },
+     {
+      "rider": "r-quinn-simmons",
+      "team": "Lidl–Trek",
+      "gap": "+30″"
+     },
+     {
+      "rider": "r-remco-evenepoel",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": "+35″"
+     },
+     {
+      "rider": "r-tom-pidcock",
+      "team": "Pinarello–Q36.5",
+      "gap": "+36″"
+     },
+     {
+      "rider": "r-giulio-ciccone",
+      "team": "Lidl–Trek",
+      "gap": "+36″"
+     },
+     {
+      "rider": "r-ben-healy",
+      "team": "EF Education–EasyPost",
+      "gap": "+36″"
+     },
+     {
+      "rider": "r-afonso-eulalio",
+      "team": "Bahrain Victorious",
+      "gap": "+39″"
+     },
+     {
+      "rider": "r-lennert-van-eetvelt",
+      "team": "Lotto–Intermarché",
+      "gap": "+39″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2026_Grand_Prix_Cycliste_de_Montr%C3%A9al",
+    "checked": "2026-12-30",
+    "date": "13 Sep",
+    "km": 214.4
+   },
+   "2025": {
+    "gc": [
+     {
+      "rider": "r-brandon-mcnulty",
+      "team": "UAE Team Emirates XRG",
+      "gap": "5h 14′ 04″"
+     },
+     {
+      "rider": "r-tadej-pogacar",
+      "team": "UAE Team Emirates XRG",
+      "gap": ""
+     },
+     {
+      "rider": "r-quinn-simmons",
+      "team": "Lidl–Trek",
+      "gap": "+1′ 03″"
+     },
+     {
+      "rider": "r-neilson-powless",
+      "team": "EF Education–EasyPost",
+      "gap": "+1′ 45″"
+     },
+     {
+      "rider": "r-adam-yates",
+      "team": "UAE Team Emirates XRG",
+      "gap": "+1′ 49″"
+     },
+     {
+      "rider": "r-louis-barre",
+      "team": "Lotto–Intermarché",
+      "gap": "+2′ 00″"
+     },
+     {
+      "rider": "r-tiesj-benoot",
+      "team": "Visma–Lease a Bike",
+      "gap": "+2′ 25″"
+     },
+     {
+      "rider": "r-alex-aranburu",
+      "team": "Movistar",
+      "gap": "+2′ 57″"
+     },
+     {
+      "rider": "r-corbin-strong",
+      "team": "Israel–Premier Tech",
+      "gap": "+2′ 59″"
+     },
+     {
+      "rider": "r-alberto-bettiol",
+      "team": "XDS Astana",
+      "gap": "+2′ 59″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2025_Grand_Prix_Cycliste_de_Montr%C3%A9al",
+    "checked": "2026-12-30",
+    "date": "14 Sep",
+    "km": 209.1
+   }
+  },
+  "source": "Wikipedia",
+  "sourceUrl": "",
+  "status": "confirmed",
+  "checked": "2026-12-27"
+ },
+ "c-il-lombardia": {
+  "name": "Il Lombardia",
+  "country": "Italy",
+  "category": "1.UWT",
+  "worldTour": true,
+  "monument": true,
+  "order": 36,
+  "editions": {
+   "2027": {
+    "from": "10-09",
+    "to": "10-09"
+   },
+   "2026": {
+    "gc": [
+     {
+      "rider": "r-paul-seixas",
+      "team": "Decathlon CMA CGM",
+      "gap": "5h 49′ 28″"
+     },
+     {
+      "rider": "r-enric-mas",
+      "team": "Movistar",
+      "gap": "+48″"
+     },
+     {
+      "rider": "r-giulio-ciccone",
+      "team": "Lidl–Trek",
+      "gap": "+1′ 05″"
+     },
+     {
+      "rider": "r-remco-evenepoel",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": "+1′ 20″"
+     },
+     {
+      "rider": "r-brandon-mcnulty",
+      "team": "UAE Team Emirates XRG",
+      "gap": "+1′ 20″"
+     },
+     {
+      "rider": "r-tom-pidcock",
+      "team": "Pinarello–Q36.5",
+      "gap": "+1′ 20″"
+     },
+     {
+      "rider": "r-pello-bilbao",
+      "team": "Bahrain Victorious",
+      "gap": "+1′ 20″"
+     },
+     {
+      "rider": "r-christian-scaroni",
+      "team": "XDS Astana",
+      "gap": "+1′ 20″"
+     },
+     {
+      "rider": "r-filippo-zana",
+      "team": "Soudal–Quick-Step",
+      "gap": "+1′ 20″"
+     },
+     {
+      "rider": "r-mathys-rondel",
+      "team": "Tudor",
+      "gap": "+1′ 20″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2026_Il_Lombardia",
+    "checked": "2026-12-30",
+    "date": "10 Oct",
+    "km": 239
+   },
+   "2025": {
+    "gc": [
+     {
+      "rider": "r-tadej-pogacar",
+      "team": "UAE Team Emirates XRG",
+      "gap": "5h 45′ 53″"
+     },
+     {
+      "rider": "r-remco-evenepoel",
+      "team": "Soudal–Quick-Step",
+      "gap": "+1′ 48″"
+     },
+     {
+      "rider": "r-michael-storer",
+      "team": "Tudor",
+      "gap": "+3′ 14″"
+     },
+     {
+      "rider": "r-quinn-simmons",
+      "team": "Lidl–Trek",
+      "gap": "+3′ 39″"
+     },
+     {
+      "rider": "r-isaac-del-toro",
+      "team": "UAE Team Emirates XRG",
+      "gap": "+4′ 16″"
+     },
+     {
+      "rider": "r-tom-pidcock",
+      "team": "Pinarello–Q36.5",
+      "gap": "+4′ 16″"
+     },
+     {
+      "rider": "r-paul-seixas",
+      "team": "Decathlon–AG2R La Mondiale",
+      "gap": "+4′ 16″"
+     },
+     {
+      "rider": "r-egan-bernal",
+      "team": "Netcompany INEOS",
+      "gap": "+4′ 16″"
+     },
+     {
+      "rider": "r-jay-vine",
+      "team": "UAE Team Emirates XRG",
+      "gap": "+4′ 18″"
+     },
+     {
+      "rider": "r-cian-uijtdebroeks",
+      "team": "Visma–Lease a Bike",
+      "gap": "+4′ 30″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2025_Il_Lombardia",
+    "checked": "2026-12-30",
+    "date": "11 Oct",
+    "km": 238
+   }
+  },
+  "source": "Wikipedia",
+  "sourceUrl": "",
+  "status": "confirmed",
+  "checked": "2026-12-27"
+ },
+ "c-tour-of-guangxi": {
+  "name": "Tour of Guangxi",
+  "country": "China",
+  "category": "2.UWT",
+  "worldTour": true,
+  "monument": false,
+  "order": 37,
+  "editions": {
+   "2027": {
+    "from": "10-12",
+    "to": "10-17"
+   },
+   "2026": {
+    "gc": [
+     {
+      "rider": "r-jarno-widar",
+      "team": "Lotto–Intermarché",
+      "gap": "22h 22′ 45″"
+     },
+     {
+      "rider": "r-tom-pidcock",
+      "team": "Pinarello–Q36.5",
+      "gap": "+9″"
+     },
+     {
+      "rider": "r-louis-barre",
+      "team": "Visma–Lease a Bike",
+      "gap": "+16″"
+     },
+     {
+      "rider": "r-marco-brenner",
+      "team": "Tudor",
+      "gap": "+21″"
+     },
+     {
+      "rider": "r-martin-tj-tta",
+      "team": "Uno-X Mobility",
+      "gap": "+22″"
+     },
+     {
+      "rider": "r-juan-ayuso",
+      "team": "Lidl–Trek",
+      "gap": "+26″"
+     },
+     {
+      "rider": "r-jhonatan-narvaez",
+      "team": "UAE Team Emirates XRG",
+      "gap": "+29″"
+     },
+     {
+      "rider": "r-afonso-eulalio",
+      "team": "Bahrain Victorious",
+      "gap": "+31″"
+     },
+     {
+      "rider": "r-clement-braz-afonso",
+      "team": "Groupama–FDJ United",
+      "gap": "+31″"
+     },
+     {
+      "rider": "r-maxim-van-gils",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": "+33″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2026_Tour_of_Guangxi",
+    "checked": "2026-12-30",
+    "jerseys": [
+     {
+      "title": "Points",
+      "rider": "r-paul-magnier"
+     },
+     {
+      "title": "Mountains",
+      "rider": "r-baptiste-veistroffer"
+     },
+     {
+      "title": "Young rider",
+      "rider": "r-jarno-widar"
+     }
+    ],
+    "date": "13 Oct – 18 Oct",
+    "km": 1043.0
+   },
+   "2025": {
+    "gc": [
+     {
+      "rider": "r-paul-double",
+      "team": "Jayco–AlUla",
+      "gap": "22h 37′ 12″"
+     },
+     {
+      "rider": "r-victor-lafay",
+      "team": "Decathlon–AG2R La Mondiale",
+      "gap": "+15″"
+     },
+     {
+      "rider": "r-jhonatan-narvaez",
+      "team": "UAE Team Emirates XRG",
+      "gap": "+16″"
+     },
+     {
+      "rider": "r-mikkel-fr-lich-honore",
+      "team": "EF Education–EasyPost",
+      "gap": "+19″"
+     },
+     {
+      "rider": "r-j-rgen-nordhagen",
+      "team": "Visma–Lease a Bike",
+      "gap": "+23″"
+     },
+     {
+      "rider": "r-cian-uijtdebroeks",
+      "team": "Visma–Lease a Bike",
+      "gap": "+23″"
+     },
+     {
+      "rider": "r-kamiel-bonneu",
+      "team": "Lotto–Intermarché",
+      "gap": "+30″"
+     },
+     {
+      "rider": "r-pello-bilbao",
+      "team": "Bahrain Victorious",
+      "gap": "+31″"
+     },
+     {
+      "rider": "r-ben-zwiehoff",
+      "team": "Red Bull–Bora–Hansgrohe",
+      "gap": "+31″"
+     },
+     {
+      "rider": "r-lukas-nerurkar",
+      "team": "EF Education–EasyPost",
+      "gap": "+31″"
+     }
+    ],
+    "source": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2025_Tour_of_Guangxi",
+    "checked": "2026-12-30",
+    "jerseys": [
+     {
+      "title": "Points",
+      "rider": "r-paul-magnier"
+     },
+     {
+      "title": "Mountains",
+      "rider": "r-simon-guglielmi"
+     },
+     {
+      "title": "Young rider",
+      "rider": "r-j-rgen-nordhagen"
+     }
+    ],
+    "date": "14 Oct – 19 Oct",
+    "km": 1017.7
+   }
+  },
+  "source": "Wikipedia",
+  "sourceUrl": "",
+  "status": "confirmed",
+  "checked": "2026-12-27"
+ }
+}

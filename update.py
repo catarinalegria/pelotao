@@ -1,16 +1,19 @@
-"""Daily data update: fills in results of the current season from Wikipedia.
+"""Daily data update: results and announced routes from Wikipedia, headlines from Cyclingnews.
 
-Only empty results are filled; nothing already stored is changed. A table is
-saved only if it passes the checks in `check`, otherwise it is reported.
+Typed-in data is completed, never replaced. A results table is saved only if it
+passes the checks in `check`, otherwise it is reported.
 
     python update.py                  # what the daily job runs
     python update.py --backtest 2026  # compare Wikipedia with stored results, writes nothing
 """
-import datetime, json, pathlib, re, sys, time, unicodedata, urllib.parse, urllib.request
+import datetime, hashlib, json, pathlib, re, sys, time, unicodedata, urllib.parse, urllib.request
+from email.utils import parsedate_to_datetime
 from html.parser import HTMLParser
+from xml.etree import ElementTree
 
 DATA = pathlib.Path(__file__).parent / "data"
 AGENT = "PelotaoBot/0.1 (https://github.com/catarinalegria/pelotao)"
+NEWS_SHOWN = 4
 GRAND_TOURS = ("c-giro-d-italia", "c-tour-de-france", "c-vuelta-a-espana")
 JERSEYS = (("points classification", "Points"), ("mountains classification", "Mountains"),
            ("young rider classification", "Young rider"))
@@ -25,7 +28,7 @@ class Tables(HTMLParser):
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
-        hidden = tag in ("sup", "style") or "display:none" in (a.get("style") or "").replace(" ", "")
+        hidden = tag in ("sup", "style", "s", "del") or "display:none" in (a.get("style") or "").replace(" ", "")
         if self.skip or hidden:
             if tag not in ("br", "img", "hr", "meta", "link", "input"):
                 self.skip += 1
@@ -44,7 +47,7 @@ class Tables(HTMLParser):
         if tag == "table" and self.stack:
             self.tables.append(self.stack.pop())
         elif tag in ("td", "th", "caption", "h2", "h3", "h4") and self.buf is not None:
-            text = " ".join("".join(self.buf).split())
+            text = " ".join("".join(self.buf).split()).replace("<", "").replace(">", "")
             if tag in ("td", "th"):
                 if self.stack and self.stack[-1]["rows"]:
                     self.stack[-1]["rows"][-1].append(text)
@@ -160,14 +163,14 @@ def fetch(title):
 class Store:
     def __init__(self, folder=DATA):
         self.folder, self.raw = folder, {}
-        for name in ("races", "riders", "stages", "wikipedia"):
+        for name in ("races", "riders", "stages", "wikipedia", "news"):
             self.raw[name] = (folder / f"{name}.json").read_text(encoding="utf-8")
             setattr(self, name, json.loads(self.raw[name]))
         self.known = {fold(n): key for key, r in self.riders.items() for n in [r["name"], *r.get("aka", [])]}
         self.notes = []
 
     def save(self):
-        for name in ("races", "riders", "stages"):
+        for name in ("races", "riders", "stages", "news"):
             data, old = getattr(self, name), self.raw[name]
             if data == json.loads(old):
                 continue
@@ -228,6 +231,156 @@ def read_race(store, key, year, one_day, fetch=fetch):
             merged["gc"], merged["urls"]["gc"] = page["gc"], url
         merged["jerseys"].update(page["jerseys"])
     return merged
+
+
+MONTHS = "January February March April May June July August September October November December".split()
+
+
+def stage_type(text):
+    text = text.lower()
+    if "time trial" in text:
+        return "Team time trial" if "team" in text else "Time trial"
+    # "medium mountain" counts as hilly, so it is tested first
+    for word, kind in (("medium", "Hilly"), ("mountain", "Mountain"), ("hill", "Hilly"), ("flat", "Flat"), ("plain", "Flat")):
+        if word in text:
+            return kind
+    return ""
+
+
+def route_rows(html):
+    """Stages listed in a page's route table: {number: {date, name, km, type}}."""
+    for table in tables(html):
+        rows = [r for r in table["rows"] if r]
+        head = [c.lower() for c in rows[0]] if rows else []
+        if not {"stage", "date", "distance"} <= set(head) or not {"course", "route"} & set(head):
+            continue
+        course = head.index("course" if "course" in head else "route")
+        out = {}
+        for r in rows[1:]:
+            number = 0 if r[0] in ("P", "Prologue") else int(r[0]) if r[0].isdigit() else None
+            if number is None or len(r) < len(head):
+                continue
+            day = re.match(r"(\d{1,2}) ([A-Z][a-z]+)", r[head.index("date")])
+            km = re.match(r"([\d,]+(?:\.\d+)?)\s*km", r[head.index("distance")])
+            places = re.sub(r"\s*\([^)]*\)", "", r[course]).split(" to ")
+            kind = ""
+            if "type" in head:  # the column is an icon followed by the words
+                at = head.index("type")
+                kind = stage_type(" ".join(r[at:at + 2]))
+            out[number] = {"date": f"{day[1]} {day[2][:3]}" if day and day[2] in MONTHS else "",
+                           "month_day": f"{MONTHS.index(day[2]) + 1:02d}-{int(day[1]):02d}" if day and day[2] in MONTHS else "",
+                           "name": " – ".join(places) if all(places) and "TBA" not in places else "",
+                           "km": float(km[1].replace(",", "")) if km else None, "type": kind}
+        return out
+    return {}
+
+
+def infobox_km(html):
+    for table in tables(html):
+        for row in table["rows"]:
+            if len(row) == 2 and row[0] == "Distance":
+                km = re.match(r"([\d,]+(?:\.\d+)?)\s*km", row[1])
+                return float(km[1].replace(",", "")) if km else None
+    return None
+
+
+def routes(store, today, fetch=fetch):
+    """Adds announced routes of races still to come. Typed-in data is only completed, never replaced."""
+    saved, skipped, year, stamp = [], [], today.year, today.isoformat()
+    for key, race in store.races.items():
+        dates = span(race, year)
+        if not dates or not today < dates[0] <= today + datetime.timedelta(days=200):
+            continue
+        edition, (start, end) = race["editions"][str(year)], dates
+        for title in pages(store, key, year)[:1 if key not in GRAND_TOURS else None]:
+            try:
+                html = fetch(title)
+            except Exception as error:
+                skipped.append(f"{race['name']} {year} route: could not fetch ({error})")
+                break
+            if html is None:
+                continue
+            url = "https://en.wikipedia.org/wiki/" + urllib.parse.quote(title, safe=",_()'")
+            if start == end:
+                km = infobox_km(html)
+                if km and 100 <= km <= 320 and not edition.get("km"):
+                    edition["km"] = km
+                    saved.append(f"{race['name']} {year} distance")
+                break
+            found = route_rows(html)
+            if not found:
+                continue
+            numbers = sorted(found)
+            inside = [f"{start:%m-%d}" <= s["month_day"] <= f"{end:%m-%d}" for s in found.values() if s["month_day"]]
+            if len(numbers) < 2 or numbers != list(range(numbers[0], numbers[0] + len(numbers))) \
+                    or numbers[0] > 1 or not all(inside):
+                skipped.append(f"{race['name']} {year} route: the table does not fit the race, not saved")
+                break
+            changed = 0
+            for n, stage in sorted(found.items()):
+                doc = next((s for s in store.stages.values()
+                            if s["race"] == key and int(s["year"]) == year and int(s["n"]) == n), None)
+                ours = doc is None or (doc.get("source") == "Wikipedia" and not doc.get("result"))
+                if doc is None:
+                    doc = {"race": key, "year": year, "n": n, "name": "", "type": "", "source": "Wikipedia",
+                           "sourceUrl": url, "status": "to verify", "checked": stamp}
+                fields = ["km", "type"] + ([] if "day" in doc else ["date", "name"])
+                new = {f: stage[f] for f in fields
+                       if stage[f] and (ours or not doc.get(f)) and doc.get(f) != stage[f]}
+                if new:
+                    doc.update(new, checked=stamp)
+                    store.stages.setdefault(f"{key.removeprefix('c-')}-{year}-{n}", doc)
+                    changed += 1
+            if changed:
+                saved.append(f"{race['name']} {year} route ({changed} stages)")
+            break
+    return saved, skipped
+
+
+FEED = "https://www.cyclingnews.com/rss/"
+NOT_ROAD_MEN = re.compile(r"women|femmes|femenin|ladies|cyclo-?cross|gravel|mountain[- ]bike|\bmtb\b|track", re.I)
+
+
+def download(url):
+    request = urllib.request.Request(url, headers={"User-Agent": AGENT})
+    with urllib.request.urlopen(request, timeout=60) as response:
+        return response.read()
+
+
+def news(store, today, get=download):
+    """Newest headlines from the feed that name a rider or race on the site. Headline and link only."""
+    try:
+        items = ElementTree.fromstring(get(FEED)).findall(".//item")
+    except Exception as error:
+        return [], [f"News: could not read the feed ({error})"]
+    names = [fold(r["name"]) for r in store.riders.values()] + [fold(r["name"]) for r in store.races.values()]
+    names = [n for n in names if len(n) >= 8]
+    seen = {n.get("sourceUrl") for n in store.news.values()}
+    added = []
+    for item in items:
+        title, link = (item.findtext("title") or "").strip(), (item.findtext("link") or "").strip()
+        try:
+            when = parsedate_to_datetime(item.findtext("pubDate")).astimezone(datetime.timezone.utc)
+        except (TypeError, ValueError):
+            continue
+        if not title or not link.startswith("https://") or link in seen or NOT_ROAD_MEN.search(title + " " + link):
+            continue
+        if not 0 <= (today - when.date()).days <= 3 or not any(n in fold(title) for n in names):
+            continue
+        seen.add(link)
+        added.append({"date": f"{when.day} {MONTHS[when.month - 1][:3]}", "year": when.year, "title": title, "text": "",
+                      "source": "Cyclingnews", "sourceUrl": link, "published": when.isoformat(),
+                      "status": "feed", "checked": today.isoformat()})
+    if not added:
+        return [], []
+    new = sorted(added, key=lambda n: n["published"], reverse=True)[:NEWS_SHOWN]
+    # newest first, then what was there before; only the latest few are kept
+    everything = new + sorted(store.news.values(), key=lambda n: n.get("order", 0))
+    store.news = {}
+    for order, entry in enumerate(everything[:NEWS_SHOWN]):
+        entry["order"] = order
+        store.news["n-" + hashlib.sha1(entry["sourceUrl"].encode()).hexdigest()[:10]] = entry
+    return [f"News: {n['title']}" for n in new], []
 
 
 def span(race, year):
@@ -343,10 +496,17 @@ def main():
     if "--backtest" in sys.argv:
         backtest(store, int(sys.argv[sys.argv.index("--backtest") + 1]))
         return
-    saved, skipped = update(store, datetime.date.today())
+    today, saved, skipped = datetime.date.today(), [], []
+    for job in (update, routes, news):
+        try:
+            done, problems = job(store, today)
+        except Exception as error:  # one part failing must not stop the others or the site build
+            done, problems = [], [f"{job.__name__} failed: {error!r}"]
+        saved += done
+        skipped += problems
     validate(store)
     store.save()
-    print(f"Saved {len(saved)} results")
+    print(f"Saved {len(saved)} updates")
     for line in saved:
         print("  saved:", line)
     for line in skipped:

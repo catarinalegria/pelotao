@@ -683,7 +683,7 @@ function squad(name,old){
  return[...now.map(n=>[n,'2027 report']),...rec.map(n=>[n,'2026 team'])];
 }
 function teams(){
- return `<div class="wrap"><section><h2>2027 WorldTeams</h2><p class="note">17 teams registered by the UCI. Squads are partial. "2027 report" means a December 2026 or transfer report places the rider there. "2026 team" means last season's team, not yet checked for 2027. ${ghKey()?'Photos you add are saved to GitHub and show for everyone.':'Photos you add stay in this browser only.'}</p>${keyBox()}
+ return `<div class="wrap"><section><h2>2027 WorldTeams</h2>${keyBox()}
  <div class="filters"><select id="fJump" aria-label="Go to team"><option value="">Go to team…</option>${SQUADS.map(([n],i)=>`<option value="${i}">${n}</option>`).join('')}</select></div>
  ${SQUADS.map(([n,old],i)=>{const l=squad(n,old);return`<div class="team" id="team${i}"><h2>${n}</h2>${l.length?`<div class="squad">${l.map(([rn,st])=>`<div>${face(rn)}<div>${link(rn)}</div><span class="sub">${st}</span><label class="add">Add photo<input type="file" accept="image/*" data-photo="${slug(rn)}" aria-label="Add photo of ${rn}"></label></div>`).join('')}</div>`:'<p class="note">No riders loaded yet.</p>'}</div>`}).join('')}</section></div>`;
 }
@@ -691,7 +691,7 @@ function teams(){
 const GH='https://api.github.com/repos/catarinalegria/pelotao';
 const onSite=location.hostname.endsWith('.github.io');
 const ghKey=()=>{if(!onSite)return'';try{return localStorage.getItem('gh-key')||''}catch(e){return''}};
-const keyBox=()=>!onSite?'':ghKey()?'<p class="note"><button type="button" class="add" data-gh="off">Disconnect GitHub on this browser</button></p>'
+const keyBox=()=>!onSite?'':ghKey()?''
  :'<details class="note"><summary>Save photos for everyone (site owner)</summary><p><input type="password" id="ghKey" placeholder="GitHub access key" autocomplete="off" aria-label="GitHub access key"> <button type="button" data-gh="on">Connect</button></p></details>';
 let queue=Promise.resolve(),toastTimer;
 function toast(text){
@@ -718,7 +718,6 @@ async function savePhoto(name,data,retry=true){
 }
 document.addEventListener('click',async e=>{
  const b=e.target.closest('[data-gh]');if(!b)return;
- if(b.dataset.gh==='off'){try{localStorage.removeItem('gh-key')}catch(x){}render();return}
  const key=document.getElementById('ghKey').value.trim();if(!key)return;
  try{
   const repo=await gh(key,'');if(!repo.permissions?.push)throw new Error('The key is not allowed to change this repository.');

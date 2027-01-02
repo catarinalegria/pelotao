@@ -387,6 +387,8 @@ const fresh=new Set();
   e.stages.forEach(x=>add(x.res,{st:x.n,stage:1,label:x.label,type:x.type||''}));
   add(e.gc,{st:0,one:!e.stages.length});
  });
+ // every rider in a 2027 squad has a page, with or without results
+ SQUADS.forEach(([t,l])=>l.forEach(([n,c])=>{const k=slug(n),r=R[k]||(R[k]={name:n,team:t,nat:c,teams:{},res:[]});r.team=r.teams[2027]=t;if(!r.nat)r.nat=c}));
 }
 const slug=n=>'r-'+n.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-');
 hydrate(JSON.parse(document.getElementById('db').textContent));buildRiders();
@@ -611,7 +613,7 @@ function riderRows(){
 function riders(){
  const opt=(vals,sel,all)=>`<option value="">${all}</option>`+[...new Set(vals)].filter(Boolean).sort().map(v=>`<option${v===sel?' selected':''}>${v}</option>`).join('');
  return `<div class="wrap"><section><h2>Riders</h2><div class="filters"><select id="fTeam" aria-label="Team">${opt(Object.values(R).map(r=>r.team),fTeam,'All teams')}</select><select id="fNat" aria-label="Country">${opt(Object.values(R).map(r=>r.nat),fNat,'All countries')}</select></div>
- <table><thead><tr><th>Rider</th><th>Latest team on record</th><th class="r">Country</th></tr></thead><tbody id="rows">${riderRows()}</tbody></table><p class="note">This prototype only holds riders from the Algarve top 10s of 2025 and 2026 and the Tour de France top 10s of 2026.</p></section></div>`;
+ <table><thead><tr><th>Rider</th><th>Team</th><th class="r">Country</th></tr></thead><tbody id="rows">${riderRows()}</tbody></table><p class="note">2027 WorldTeam squads, plus riders with a top 10 in the races covered here.</p></section></div>`;
 }
 let season=0;
 // every loaded result of a rider in one shape: race key, year, stage (0 = overall or one-day), position
@@ -646,7 +648,7 @@ function profile(k){
  let body,facts=[];
  if(y===2027&&!past.includes(2027)){
   body=`<h2>Confirmed for 2027</h2><div class="rlist">${next.map(c=>`<div class="rr"><div class="rrow"><span class="rname"><a href="#${c.key}">${c.name}</a> ${raceTag(c)}<small>${when(c)} · ${c.country}</small></span><span class="tag">Announced</span></div></div>`).join('')}</div><p class="note">Announced plans, not official startlists. They can change.</p>`;
- }else if(!y){body='<h2>Results</h2><p>No results loaded for this rider yet.</p>'}
+ }else if(!y){body='<h2>Results</h2><p>No top 10 in the races covered here in 2025 or 2026.</p>'}
  else{
   // whole races (final overall or one-day) and single stages are counted apart
   facts=[['Races','Final overall and one-day',count(list.filter(x=>!x.st))],['Stages','Single stages of stage races',count(list.filter(x=>x.st))]];
@@ -829,7 +831,7 @@ function find(text){
  const noPage=Object.entries(SOURCED).flatMap(([t,l])=>l.filter(n=>!R[slug(n)]&&plain(n).includes(v)).map(n=>`<a href="#teams">${n}<span class="sub">${t}, no profile yet</span></a>`));
  const riders=[...withPage,...noPage].slice(0,6);
  const group=(title,list)=>list.length?`<p class="note"><b>${title}</b></p>${list.join('')}`:'';
- return group('Races',races)+group('Riders',riders)||'<p>No race or rider found in this prototype.</p>';
+ return group('Races',races)+group('Riders',riders)||'<p>No race or rider found.</p>';
 }
 q.addEventListener('input',()=>{const h=find(q.value);hits.hidden=!h;hits.innerHTML=h});
 q.addEventListener('keydown',e=>{if(e.key==='Enter'){const a=hits.querySelector('a');if(a)go(a.getAttribute('href').slice(1))}if(e.key==='Escape')hits.hidden=true});

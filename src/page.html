@@ -681,7 +681,13 @@ function profile(k){
 const PH={},PHOTOS=JSON.parse(document.getElementById('db').textContent).photos||{};
 const credit=n=>{const c=PHOTOS[slug(n)]?.credit;return c?`<p class="note">${c.replace(/[&<>"]/g,ch=>'&#'+ch.charCodeAt(0)+';')}</p>`:''};
 // a photo from the photos folder wins over one added in this browser only
-const face=n=>{const k=slug(n),own=PHOTOS[k]?.src;let src=own||PH[k];if(!src){try{src=localStorage.getItem('ph-'+k)}catch(e){}}return`<div class="face" data-face="${k}">${src&&(own||src.startsWith('data:image/'))?`<img src="${src}" alt="${n}">`:n.split(' ').map(w=>w[0]).slice(0,2).join('')}</div>`};
+// a photo saved from this browser shows at once, until the rebuilt site carries the same picture
+const newPhoto=k=>{try{const p=JSON.parse(localStorage.getItem('ph-new-'+k));if(p&&Date.now()-p.t<864e5&&!PHOTOS[k]?.src.endsWith(p.v))return p.d;localStorage.removeItem('ph-new-'+k)}catch(e){}};
+const keepNew=async(k,d)=>{try{const h=await crypto.subtle.digest('SHA-1',Uint8Array.from(atob(d.split(',')[1]),c=>c.charCodeAt(0)));
+ localStorage.setItem('ph-new-'+k,JSON.stringify({d,t:Date.now(),v:[...new Uint8Array(h)].map(b=>b.toString(16).padStart(2,'0')).join('').slice(0,10)}))}catch(e){}};
+let saving=0;
+addEventListener('beforeunload',e=>{if(saving){e.preventDefault();e.returnValue=''}});
+const face=n=>{const k=slug(n),saved=newPhoto(k),own=saved||PHOTOS[k]?.src;let src=own||PH[k];if(!src){try{src=localStorage.getItem('ph-'+k)}catch(e){}}return`<div class="face" data-face="${k}">${src&&(own||src.startsWith('data:image/'))?`<img src="${src}" alt="${n}">`:n.split(' ').map(w=>w[0]).slice(0,2).join('')}</div>`};
 function teams(){
  return `<div class="wrap"><section><h2>2027 WorldTeams</h2>${keyBox()}
  <div class="filters"><select id="fJump" aria-label="Go to team"><option value="">Go to team…</option>${SQUADS.map(([n],i)=>`<option value="${i}">${n}</option>`).join('')}</select></div>
@@ -733,8 +739,9 @@ function addPhoto(input){
   PH[k]=c.toDataURL('image/jpeg',.82);try{localStorage.setItem('ph-'+k,PH[k])}catch(e){}
   const upload=!!ghKey();if(upload)delete PHOTOS[k]; // show the new picture while GitHub rebuilds the site
   if(!PHOTOS[k])document.querySelectorAll('[data-face="'+k+'"]').forEach(d=>d.innerHTML=`<img src="${PH[k]}" alt="">`);
-  if(upload){const name=input.getAttribute('aria-label').replace('Add photo of ',''),data=PH[k];toast(`Saving the photo of ${name}…`);
-   queue=queue.then(()=>savePhoto(name,data)).then(()=>toast(`Saved. ${name}'s photo shows for everyone in a few minutes.`),e=>toast(`${name}: not saved to GitHub. ${e.message}`))}
+  if(upload){const name=input.getAttribute('aria-label').replace('Add photo of ',''),data=PH[k];toast(`Saving the photo of ${name}…`);saving++;
+   queue=queue.then(()=>savePhoto(name,data)).then(()=>keepNew(k,data)).then(()=>toast(`Saved. ${name}'s photo shows for everyone in a few minutes.`),e=>toast(`${name}: not saved to GitHub. ${e.message}`)).finally(()=>saving--)}
+  else if(onSite)toast('Saved in this browser only. Connect the GitHub key to change it for everyone.')
   input.value=''};
  img.src=url;
 }

@@ -1,5 +1,5 @@
 """Builds dist/index.html from src/page.html and data/*.json."""
-import json, pathlib, re, shutil, unicodedata
+import hashlib, json, pathlib, re, shutil, unicodedata
 
 ROOT = pathlib.Path(__file__).parent
 TABLES = ['teams', 'races', 'news', 'profiles', 'stages', 'transfers', 'riders']
@@ -38,7 +38,8 @@ def photos():
         out.mkdir(parents=True, exist_ok=True)
         target = key[2:].strip("-") + f.suffix.lower()
         shutil.copyfile(f, out / target)
-        found[key] = {"src": "photos/" + target, "credit": credits.get(fold(f.stem), "")}
+        version = hashlib.sha1(f.read_bytes()).hexdigest()[:10]  # a new picture gets a new address
+        found[key] = {"src": f"photos/{target}?v={version}", "credit": credits.get(fold(f.stem), "")}
     return found
 
 

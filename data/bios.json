@@ -1,0 +1,14748 @@
+{
+ "r-tadej-pogacar": {
+  "r": [
+   1,
+   9331.8
+  ],
+  "q": "Q26904312",
+  "d": "1998-09-21",
+  "h": 176,
+  "w": 66,
+  "b": "Klanec",
+  "p": 2019,
+  "t": [
+   [
+    2019,
+    null,
+    "UAE Team Emirates XRG"
+   ]
+  ]
+ },
+ "r-isaac-del-toro": {
+  "r": [
+   3,
+   5606.5
+  ],
+  "q": "Q113013063",
+  "d": "2003-11-27",
+  "h": 180,
+  "b": "Ensenada",
+  "p": 2024,
+  "t": [
+   [
+    2024,
+    null,
+    "UAE Team Emirates XRG"
+   ]
+  ]
+ },
+ "r-joao-almeida": {
+  "q": "Q28529559",
+  "d": "1998-08-05",
+  "h": 178,
+  "w": 63,
+  "b": "A dos Francos",
+  "p": 2018,
+  "t": [
+   [
+    2018,
+    2019,
+    "Hagens Berman Jayco"
+   ],
+   [
+    2020,
+    2021,
+    "Soudal–Safety Jogger"
+   ],
+   [
+    2022,
+    null,
+    "UAE Team Emirates XRG"
+   ]
+  ]
+ },
+ "r-brandon-mcnulty": {
+  "r": [
+   18,
+   2710.9
+  ],
+  "q": "Q27305678",
+  "d": "1998-04-02",
+  "h": 183,
+  "w": 69,
+  "b": "Phoenix",
+  "p": 2017,
+  "t": [
+   [
+    2017,
+    2019,
+    "Human Powered Health"
+   ],
+   [
+    2020,
+    null,
+    "UAE Team Emirates XRG"
+   ]
+  ]
+ },
+ "r-marco-frigo": {
+  "q": "Q65965611",
+  "d": "2000-03-02",
+  "h": 188,
+  "b": "Bassano del Grappa",
+  "p": 2023,
+  "t": [
+   [
+    2023,
+    2026,
+    "NSN Cycling Team"
+   ],
+   [
+    2026,
+    null,
+    "UAE Team Emirates XRG"
+   ]
+  ]
+ },
+ "r-juan-ayuso": {
+  "r": [
+   36,
+   1735.5
+  ],
+  "q": "Q99544516",
+  "d": "2002-09-16",
+  "h": 183,
+  "b": "Barcelona",
+  "p": 2021,
+  "t": [
+   [
+    2021,
+    2021,
+    "MBH Bank CSB Telecom Fort"
+   ],
+   [
+    2021,
+    2025,
+    "UAE Team Emirates XRG"
+   ],
+   [
+    2026,
+    null,
+    "Lidl–Trek"
+   ]
+  ]
+ },
+ "r-filippo-ganna": {
+  "r": [
+   46,
+   1433.8
+  ],
+  "q": "Q20971580",
+  "d": "1996-07-25",
+  "h": 193,
+  "w": 82,
+  "b": "Verbania",
+  "p": 2016,
+  "t": [
+   [
+    2016,
+    2016,
+    "MBH Bank CSB Telecom Fort"
+   ],
+   [
+    2017,
+    2018,
+    "UAE Team Emirates XRG"
+   ],
+   [
+    2019,
+    2026,
+    "Netcompany INEOS"
+   ],
+   [
+    2027,
+    null,
+    "Lidl–Trek"
+   ]
+  ]
+ },
+ "r-felix-gall": {
+  "r": [
+   9,
+   3425.0
+  ],
+  "q": "Q23781412",
+  "d": "1998-02-27",
+  "h": 180,
+  "b": "Nußdorf-Debant",
+  "p": 2020,
+  "t": [
+   [
+    2020,
+    2021,
+    "Team Picnic PostNL"
+   ],
+   [
+    2022,
+    2026,
+    "Decathlon CMA CGM"
+   ],
+   [
+    2027,
+    null,
+    "Lidl–Trek"
+   ]
+  ]
+ },
+ "r-mattias-skjelmose": {
+  "r": [
+   22,
+   2403.8
+  ],
+  "q": "Q43019098",
+  "d": "2000-09-26",
+  "h": 180,
+  "b": "Copenhagen",
+  "p": 2021,
+  "t": [
+   [
+    2021,
+    null,
+    "Lidl–Trek"
+   ]
+  ]
+ },
+ "r-derek-gee-west": {
+  "r": [
+   67,
+   1258.3
+  ]
+ },
+ "r-remco-evenepoel": {
+  "r": [
+   2,
+   7191.6
+  ],
+  "q": "Q50821956",
+  "d": "2000-01-25",
+  "h": 171,
+  "w": 62,
+  "b": "Aalst",
+  "p": 2019,
+  "t": [
+   [
+    2019,
+    2025,
+    "Soudal–Safety Jogger"
+   ],
+   [
+    2026,
+    null,
+    "Red Bull–Bora–Hansgrohe"
+   ]
+  ]
+ },
+ "r-florian-lipowitz": {
+  "r": [
+   31,
+   1904.6
+  ],
+  "q": "Q106756104",
+  "d": "2000-09-21",
+  "h": 181,
+  "b": "Laichingen",
+  "p": 2023,
+  "t": [
+   [
+    2023,
+    null,
+    "Red Bull–Bora–Hansgrohe"
+   ]
+  ]
+ },
+ "r-giulio-pellizzari": {
+  "r": [
+   29,
+   1950.0
+  ],
+  "q": "Q110670603",
+  "d": "2003-11-21",
+  "h": 183,
+  "b": "San Severino Marche",
+  "p": 2022,
+  "t": [
+   [
+    2022,
+    2024,
+    "Bardiani CSF 7 Saber"
+   ],
+   [
+    2025,
+    null,
+    "Red Bull–Bora–Hansgrohe"
+   ]
+  ]
+ },
+ "r-jai-hindley": {
+  "r": [
+   42,
+   1545.8
+  ],
+  "q": "Q26763838",
+  "d": "1996-05-05",
+  "h": 175,
+  "b": "Perth",
+  "p": 2018,
+  "t": [
+   [
+    2018,
+    2021,
+    "Team Picnic PostNL"
+   ],
+   [
+    2022,
+    null,
+    "Red Bull–Bora–Hansgrohe"
+   ]
+  ]
+ },
+ "r-jonas-vingegaard": {
+  "r": [
+   6,
+   4160.8
+  ],
+  "q": "Q26868933",
+  "d": "1996-12-10",
+  "h": 175,
+  "b": "Hillerslev",
+  "p": 2019,
+  "t": [
+   [
+    2019,
+    null,
+    "Visma–Lease a Bike"
+   ]
+  ]
+ },
+ "r-matteo-jorgenson": {
+  "r": [
+   26,
+   2084.8
+  ],
+  "q": "Q56195338",
+  "d": "1999-07-01",
+  "h": 190,
+  "w": 67,
+  "b": "Walnut Creek",
+  "p": 2020,
+  "t": [
+   [
+    2020,
+    2023,
+    "Movistar"
+   ],
+   [
+    2024,
+    null,
+    "Visma–Lease a Bike"
+   ]
+  ]
+ },
+ "r-davide-piganzoli": {
+  "r": [
+   40,
+   1619.8
+  ],
+  "q": "Q107190990",
+  "d": "2002-07-08",
+  "h": 174,
+  "b": "Morbegno",
+  "p": 2023,
+  "t": [
+   [
+    2023,
+    2025,
+    "Team Polti VisitMalta"
+   ],
+   [
+    2026,
+    null,
+    "Visma–Lease a Bike"
+   ]
+  ]
+ },
+ "r-fabio-jakobsen": {
+  "q": "Q20743779",
+  "d": "1996-08-31",
+  "h": 181,
+  "b": "Gorinchem",
+  "p": 2018,
+  "t": [
+   [
+    2018,
+    2023,
+    "Soudal–Safety Jogger"
+   ],
+   [
+    2024,
+    2026,
+    "Team Picnic PostNL"
+   ],
+   [
+    2026,
+    null,
+    "Visma–Lease a Bike"
+   ]
+  ]
+ },
+ "r-mark-donovan": {
+  "q": "Q54957506",
+  "d": "1999-04-03",
+  "b": "Penrith",
+  "p": 2020,
+  "t": [
+   [
+    2020,
+    2022,
+    "Team Picnic PostNL"
+   ],
+   [
+    2023,
+    2026,
+    "Pinarello-Q36.5 Pro Cycling Team"
+   ],
+   [
+    2027,
+    null,
+    "Visma–Lease a Bike"
+   ]
+  ]
+ },
+ "r-paul-seixas": {
+  "r": [
+   4,
+   5580.4
+  ],
+  "q": "Q125848633",
+  "d": "2006-09-24",
+  "h": 186,
+  "w": 64,
+  "b": "Lyon",
+  "p": 2025,
+  "t": [
+   [
+    2025,
+    null,
+    "Decathlon CMA CGM"
+   ]
+  ]
+ },
+ "r-laurens-de-plus": {
+  "q": "Q20105738",
+  "d": "1995-09-04",
+  "h": 188,
+  "w": 67,
+  "b": "Aalst",
+  "p": 2016,
+  "t": [
+   [
+    2016,
+    2018,
+    "Soudal–Safety Jogger"
+   ],
+   [
+    2019,
+    2020,
+    "Visma–Lease a Bike"
+   ],
+   [
+    2021,
+    2026,
+    "Netcompany INEOS"
+   ],
+   [
+    2027,
+    null,
+    "Decathlon CMA CGM"
+   ]
+  ]
+ },
+ "r-pavel-sivakov": {
+  "q": "Q26206919",
+  "d": "1997-07-11",
+  "h": 188,
+  "b": "San Donà di Piave",
+  "p": 2018,
+  "t": [
+   [
+    2018,
+    2023,
+    "Netcompany INEOS"
+   ],
+   [
+    2024,
+    2026,
+    "UAE Team Emirates XRG"
+   ],
+   [
+    2027,
+    null,
+    "Decathlon CMA CGM"
+   ]
+  ]
+ },
+ "r-richard-carapaz": {
+  "r": [
+   12,
+   3031.1
+  ],
+  "q": "Q16298132",
+  "d": "1993-05-29",
+  "h": 170,
+  "w": 62,
+  "b": "El Carmelo",
+  "p": 2017,
+  "t": [
+   [
+    2017,
+    2019,
+    "Movistar"
+   ],
+   [
+    2020,
+    2022,
+    "Netcompany INEOS"
+   ],
+   [
+    2023,
+    2026,
+    "EF Education–EasyPost"
+   ],
+   [
+    2027,
+    null,
+    "NSN Cycling Team"
+   ]
+  ]
+ },
+ "r-santiago-buitrago": {
+  "r": [
+   61,
+   1293.3
+  ],
+  "q": "Q56192417",
+  "d": "1999-09-26",
+  "h": 174,
+  "b": "Bogotá",
+  "p": 2020,
+  "t": [
+   [
+    2020,
+    2026,
+    "Bahrain Victorious"
+   ],
+   [
+    2027,
+    null,
+    "NSN Cycling Team"
+   ]
+  ]
+ },
+ "r-michael-valgren": {
+  "q": "Q1926802",
+  "d": "1992-02-07",
+  "h": 179,
+  "w": 71,
+  "b": "Østerild",
+  "p": 2011,
+  "t": [
+   [
+    2011,
+    2013,
+    "Cult Energy"
+   ],
+   [
+    2014,
+    2016,
+    "Tinkoff"
+   ],
+   [
+    2017,
+    2018,
+    "XDS Astana"
+   ],
+   [
+    2019,
+    2020,
+    "Qhubeka NextHash"
+   ],
+   [
+    2021,
+    2022,
+    "EF Education–EasyPost"
+   ],
+   [
+    2023,
+    2023,
+    "EF Education-NIPPO Development Team"
+   ],
+   [
+    2024,
+    2026,
+    "EF Education–EasyPost"
+   ],
+   [
+    2027,
+    null,
+    "Netcompany INEOS"
+   ]
+  ]
+ },
+ "r-javier-romo": {
+  "q": "Q98768408",
+  "d": "1999-01-06",
+  "h": 184,
+  "b": "Villafranca de los Caballeros",
+  "p": 2021,
+  "t": [
+   [
+    2021,
+    2023,
+    "XDS Astana"
+   ],
+   [
+    2024,
+    2026,
+    "Movistar"
+   ],
+   [
+    2027,
+    null,
+    "Netcompany INEOS"
+   ]
+  ]
+ },
+ "r-enric-mas": {
+  "r": [
+   14,
+   2798.1
+  ],
+  "q": "Q22043430",
+  "d": "1995-01-07",
+  "h": 177,
+  "w": 61,
+  "b": "Artà",
+  "p": 2017,
+  "t": [
+   [
+    2017,
+    2019,
+    "Soudal–Safety Jogger"
+   ],
+   [
+    2020,
+    null,
+    "Movistar"
+   ]
+  ]
+ },
+ "r-paul-magnier": {
+  "r": [
+   20,
+   2452.0
+  ],
+  "q": "Q116619214",
+  "d": "2004-04-14",
+  "h": 188,
+  "b": "Laredo",
+  "p": 2024,
+  "t": [
+   [
+    2024,
+    null,
+    "Soudal–Safety Jogger"
+   ]
+  ]
+ },
+ "r-kevin-vauquelin": {
+  "r": [
+   80,
+   1050.0
+  ],
+  "q": "Q80418222",
+  "d": "2001-04-26",
+  "h": 176,
+  "b": "Bayeux",
+  "p": 2022,
+  "t": [
+   [
+    2022,
+    2025,
+    "Arkéa-B&B Hotels"
+   ],
+   [
+    2026,
+    null,
+    "Netcompany INEOS"
+   ]
+  ]
+ },
+ "r-hugo-hofstetter": {
+  "q": "Q18711275",
+  "d": "1994-02-13",
+  "h": 170,
+  "w": 65,
+  "b": "Altkirch",
+  "p": 2016,
+  "t": [
+   [
+    2016,
+    2019,
+    "Cofidis"
+   ],
+   [
+    2020,
+    2021,
+    "NSN Cycling Team"
+   ],
+   [
+    2022,
+    2023,
+    "Arkéa-B&B Hotels"
+   ],
+   [
+    2024,
+    null,
+    "NSN Cycling Team"
+   ]
+  ]
+ },
+ "r-romain-bardet": {
+  "q": "Q787400",
+  "d": "1990-11-09",
+  "h": 184,
+  "w": 65,
+  "b": "Brioude",
+  "p": 2012,
+  "t": [
+   [
+    2012,
+    2020,
+    "Decathlon CMA CGM"
+   ],
+   [
+    2021,
+    2025,
+    "Team Picnic PostNL"
+   ],
+   [
+    2026,
+    2026,
+    "Factor Racing"
+   ]
+  ]
+ },
+ "r-romain-gregoire": {
+  "r": [
+   21,
+   2432.0
+  ],
+  "q": "Q108493753",
+  "d": "2003-01-21",
+  "h": 177,
+  "b": "Besançon",
+  "p": 2023,
+  "t": [
+   [
+    2023,
+    null,
+    "Groupama–FDJ United"
+   ]
+  ]
+ },
+ "r-jordi-meeus": {
+  "r": [
+   30,
+   1948.0
+  ],
+  "q": "Q28045604",
+  "d": "1998-07-01",
+  "h": 190,
+  "b": "Lommel",
+  "p": 2021,
+  "t": [
+   [
+    2021,
+    2026,
+    "Red Bull–Bora–Hansgrohe"
+   ],
+   [
+    2027,
+    null,
+    "Lidl–Trek"
+   ]
+  ]
+ },
+ "r-jasper-philipsen": {
+  "r": [
+   8,
+   3665.6
+  ],
+  "q": "Q29061920",
+  "d": "1998-03-02",
+  "h": 176,
+  "w": 69,
+  "b": "Mol",
+  "p": 2018,
+  "t": [
+   [
+    2018,
+    2018,
+    "Hagens Berman Jayco"
+   ],
+   [
+    2019,
+    2020,
+    "UAE Team Emirates XRG"
+   ],
+   [
+    2021,
+    null,
+    "Alpecin–Premier Tech"
+   ]
+  ]
+ },
+ "r-arnaud-de-lie": {
+  "q": "Q105503507",
+  "d": "2002-03-16",
+  "h": 182,
+  "b": "Lescheret",
+  "p": 2022,
+  "t": [
+   [
+    2022,
+    2026,
+    "Lotto–Intermarché"
+   ],
+   [
+    2027,
+    null,
+    "Tudor Pro Cycling Team"
+   ]
+  ]
+ },
+ "r-jarno-widar": {
+  "r": [
+   57,
+   1302.0
+  ],
+  "q": "Q116918822",
+  "d": "2005-11-13",
+  "h": 166,
+  "b": "Hasselt",
+  "p": 2026,
+  "t": [
+   [
+    2026,
+    null,
+    "Lotto–Intermarché"
+   ]
+  ]
+ },
+ "r-milan-fretin": {
+  "r": [
+   58,
+   1298.3
+  ],
+  "q": "Q110226202",
+  "d": "2001-03-19",
+  "h": 182,
+  "b": "Genk",
+  "p": 2022,
+  "t": [
+   [
+    2022,
+    2023,
+    "Team Flanders-Baloise"
+   ],
+   [
+    2024,
+    null,
+    "Cofidis"
+   ]
+  ]
+ },
+ "r-wout-van-aert": {
+  "r": [
+   7,
+   3758.6
+  ],
+  "q": "Q15713449",
+  "d": "1994-09-15",
+  "h": 187,
+  "w": 70,
+  "b": "Herentals",
+  "p": 2017,
+  "t": [
+   [
+    2017,
+    2018,
+    "Verandas Willems-Crelan"
+   ],
+   [
+    2018,
+    2019,
+    "Cibel-Cebon"
+   ],
+   [
+    2019,
+    null,
+    "Visma–Lease a Bike"
+   ]
+  ]
+ },
+ "r-ilan-van-wilder": {
+  "q": "Q56451064",
+  "d": "2000-05-14",
+  "h": 171,
+  "w": 63,
+  "b": "Jette",
+  "p": 2020,
+  "t": [
+   [
+    2020,
+    2021,
+    "Team Picnic PostNL"
+   ],
+   [
+    2021,
+    null,
+    "Soudal–Safety Jogger"
+   ]
+  ]
+ },
+ "r-jasper-stuyven": {
+  "r": [
+   32,
+   1903.9
+  ],
+  "q": "Q2500129",
+  "d": "1992-04-17",
+  "h": 186,
+  "b": "Leuven",
+  "p": 2012,
+  "t": [
+   [
+    2012,
+    2013,
+    "Hagens Berman Jayco"
+   ],
+   [
+    2014,
+    2025,
+    "Lidl–Trek"
+   ],
+   [
+    2026,
+    null,
+    "Soudal–Safety Jogger"
+   ]
+  ]
+ },
+ "r-pavel-bittner": {
+  "q": "Q105503506",
+  "d": "2002-10-29",
+  "h": 186,
+  "b": "Olomouc",
+  "p": 2022,
+  "t": [
+   [
+    2022,
+    null,
+    "Team Picnic PostNL"
+   ]
+  ]
+ },
+ "r-pascal-ackermann": {
+  "q": "Q15839596",
+  "d": "1994-01-17",
+  "h": 180,
+  "w": 78,
+  "b": "Kandel",
+  "p": 2017,
+  "t": [
+   [
+    2017,
+    2021,
+    "Red Bull–Bora–Hansgrohe"
+   ],
+   [
+    2022,
+    2023,
+    "UAE Team Emirates XRG"
+   ],
+   [
+    2024,
+    2025,
+    "NSN Cycling Team"
+   ],
+   [
+    2026,
+    null,
+    "Jayco GreenEdge"
+   ]
+  ]
+ },
+ "r-john-degenkolb": {
+  "q": "Q77352",
+  "d": "1989-01-07",
+  "h": 179,
+  "w": 77,
+  "b": "Gera",
+  "p": 2011,
+  "t": [
+   [
+    2011,
+    2011,
+    "HTC-Highroad"
+   ],
+   [
+    2012,
+    2016,
+    "Team Picnic PostNL"
+   ],
+   [
+    2017,
+    2019,
+    "Lidl–Trek"
+   ],
+   [
+    2020,
+    2021,
+    "Lotto–Intermarché"
+   ],
+   [
+    2022,
+    null,
+    "Team Picnic PostNL"
+   ]
+  ]
+ },
+ "r-tim-torn-teutenberg": {
+  "q": "Q98668653",
+  "d": "2002-06-19",
+  "h": 183,
+  "b": "Mettmann",
+  "p": 2025,
+  "t": [
+   [
+    2025,
+    2026,
+    "Lidl–Trek"
+   ],
+   [
+    2027,
+    null,
+    "Soudal–Safety Jogger"
+   ]
+  ]
+ },
+ "r-kaden-groves": {
+  "q": "Q30156666",
+  "d": "1998-12-23",
+  "h": 176,
+  "w": 76,
+  "b": "Gympie",
+  "p": 2020,
+  "t": [
+   [
+    2020,
+    2022,
+    "Jayco GreenEdge"
+   ],
+   [
+    2023,
+    2026,
+    "Alpecin–Premier Tech"
+   ],
+   [
+    2027,
+    null,
+    "Tudor Pro Cycling Team"
+   ]
+  ]
+ },
+ "r-oded-kogut": {
+  "q": "Q112597221",
+  "d": "2001-02-14",
+  "h": 171,
+  "b": "Haifa",
+  "p": 2024,
+  "t": [
+   [
+    2024,
+    null,
+    "NSN Cycling Team"
+   ]
+  ]
+ },
+ "r-rui-oliveira": {
+  "q": "Q23005289",
+  "d": "1996-09-05",
+  "h": 183,
+  "w": 67,
+  "b": "Vila Nova de Gaia",
+  "p": 2017,
+  "t": [
+   [
+    2017,
+    2018,
+    "Hagens Berman Jayco"
+   ],
+   [
+    2019,
+    null,
+    "UAE Team Emirates XRG"
+   ]
+  ]
+ },
+ "r-antonio-morgado": {
+  "r": [
+   87,
+   1002.6
+  ],
+  "q": "Q108675203",
+  "d": "2004-01-28",
+  "b": "Caldas da Rainha",
+  "p": 2023,
+  "t": [
+   [
+    2023,
+    2023,
+    "Hagens Berman Jayco"
+   ],
+   [
+    2024,
+    null,
+    "UAE Team Emirates XRG"
+   ]
+  ]
+ },
+ "r-oscar-onley": {
+  "r": [
+   52,
+   1364.3
+  ],
+  "q": "Q106498350",
+  "d": "2002-10-13",
+  "h": 173,
+  "b": "Kelso",
+  "p": 2023,
+  "t": [
+   [
+    2023,
+    2025,
+    "Team Picnic PostNL"
+   ],
+   [
+    2026,
+    null,
+    "Netcompany INEOS"
+   ]
+  ]
+ },
+ "r-thomas-gloag": {
+  "q": "Q98926042",
+  "d": "2001-09-13",
+  "h": 175,
+  "b": "East Dulwich",
+  "p": 2023,
+  "t": [
+   [
+    2023,
+    2025,
+    "Visma–Lease a Bike"
+   ],
+   [
+    2026,
+    null,
+    "Pinarello-Q36.5 Pro Cycling Team"
+   ]
+  ]
+ },
+ "r-noah-hobbs": {
+  "q": "Q115788283",
+  "d": "2004-07-23",
+  "b": "Barnstaple",
+  "p": 2026,
+  "t": [
+   [
+    2026,
+    null,
+    "EF Education–EasyPost"
+   ]
+  ]
+ },
+ "r-tao-geoghegan-hart": {
+  "q": "Q16679064",
+  "d": "1995-03-30",
+  "h": 183,
+  "b": "Holloway",
+  "p": 2014,
+  "t": [
+   [
+    2014,
+    2016,
+    "Hagens Berman Jayco"
+   ],
+   [
+    2017,
+    2023,
+    "Netcompany INEOS"
+   ],
+   [
+    2024,
+    2026,
+    "Lidl–Trek"
+   ],
+   [
+    2027,
+    null,
+    "EF Education–EasyPost"
+   ]
+  ]
+ },
+ "r-samuel-watson": {
+  "q": "Q110234089",
+  "d": "2001-09-24",
+  "h": 188,
+  "b": "Leeds",
+  "p": 2023,
+  "t": [
+   [
+    2023,
+    2024,
+    "Groupama–FDJ United"
+   ],
+   [
+    2025,
+    null,
+    "Netcompany INEOS"
+   ]
+  ]
+ },
+ "r-matthew-riccitello": {
+  "q": "Q106782995",
+  "d": "2002-03-05",
+  "h": 172,
+  "b": "Tucson",
+  "p": 2021,
+  "t": [
+   [
+    2021,
+    2022,
+    "Hagens Berman Jayco"
+   ],
+   [
+    2023,
+    2025,
+    "NSN Cycling Team"
+   ],
+   [
+    2026,
+    null,
+    "Decathlon CMA CGM"
+   ]
+  ]
+ },
+ "r-neilson-powless": {
+  "q": "Q21887367",
+  "d": "1996-09-03",
+  "h": 183,
+  "w": 67,
+  "b": "Roseville",
+  "p": 2016,
+  "t": [
+   [
+    2016,
+    2017,
+    "Hagens Berman Jayco"
+   ],
+   [
+    2018,
+    2019,
+    "Visma–Lease a Bike"
+   ],
+   [
+    2020,
+    null,
+    "EF Education–EasyPost"
+   ]
+  ]
+ },
+ "r-daniel-martinez": {
+  "q": "Q19787500",
+  "d": "1996-04-25",
+  "h": 174,
+  "w": 63,
+  "b": "Soacha",
+  "p": 2015,
+  "t": [
+   [
+    2015,
+    2015,
+    "Colombia"
+   ],
+   [
+    2016,
+    2017,
+    "Vini Zabù"
+   ],
+   [
+    2018,
+    2020,
+    "EF Education–EasyPost"
+   ],
+   [
+    2021,
+    2023,
+    "Netcompany INEOS"
+   ],
+   [
+    2024,
+    null,
+    "Red Bull–Bora–Hansgrohe"
+   ]
+  ]
+ },
+ "r-santiago-mesa": {
+  "q": "Q56245775",
+  "d": "1997-11-11",
+  "b": "Medellín",
+  "t": [
+   [
+    2022,
+    2022,
+    "Manuela Fundación"
+   ],
+   [
+    2023,
+    2023,
+    "Feirense-Beeceler"
+   ],
+   [
+    2024,
+    2025,
+    "Efapel Cycling"
+   ],
+   [
+    2026,
+    null,
+    "Anicolor/Campicarn"
+   ]
+  ]
+ },
+ "r-alessandro-pinarello": {
+  "q": "Q110186313",
+  "d": "2003-07-12",
+  "b": "Conegliano",
+  "p": 2022,
+  "t": [
+   [
+    2022,
+    2025,
+    "Bardiani CSF 7 Saber"
+   ],
+   [
+    2026,
+    null,
+    "NSN Cycling Team"
+   ]
+  ]
+ },
+ "r-luca-mozzato": {
+  "q": "Q56121140",
+  "d": "1998-02-15",
+  "h": 178,
+  "b": "Arzignano",
+  "p": 2020,
+  "t": [
+   [
+    2020,
+    2022,
+    "B&B Hotels p/b KTM"
+   ],
+   [
+    2023,
+    2025,
+    "Arkéa-B&B Hotels"
+   ],
+   [
+    2026,
+    null,
+    "Tudor Pro Cycling Team"
+   ]
+  ]
+ },
+ "r-matteo-moschetti": {
+  "q": "Q36102352",
+  "d": "1996-08-14",
+  "h": 179,
+  "w": 73,
+  "b": "Milan",
+  "p": 2018,
+  "t": [
+   [
+    2018,
+    2018,
+    "Team Polti VisitMalta"
+   ],
+   [
+    2019,
+    2022,
+    "Lidl–Trek"
+   ],
+   [
+    2023,
+    null,
+    "Pinarello-Q36.5 Pro Cycling Team"
+   ]
+  ]
+ },
+ "r-luca-vergallito": {
+  "q": "Q115748405",
+  "d": "1997-09-14",
+  "h": 190,
+  "b": "Milan",
+  "p": 2024,
+  "t": [
+   [
+    2024,
+    2026,
+    "Alpecin–Premier Tech"
+   ]
+  ]
+ },
+ "r-nicolo-buratti": {
+  "q": "Q107155271",
+  "d": "2001-07-07",
+  "h": 176,
+  "b": "Udine",
+  "p": 2023,
+  "t": [
+   [
+    2023,
+    2025,
+    "Bahrain Victorious"
+   ],
+   [
+    2026,
+    null,
+    "MBH Bank CSB Telecom Fort"
+   ]
+  ]
+ },
+ "r-antonio-tiberi": {
+  "r": [
+   56,
+   1310.4
+  ],
+  "q": "Q56760322",
+  "d": "2001-06-24",
+  "h": 182,
+  "w": 62,
+  "b": "Frosinone",
+  "p": 2020,
+  "t": [
+   [
+    2020,
+    2020,
+    "MBH Bank CSB Telecom Fort"
+   ],
+   [
+    2021,
+    2023,
+    "Lidl–Trek"
+   ],
+   [
+    2023,
+    null,
+    "Bahrain Victorious"
+   ]
+  ]
+ },
+ "r-yannis-voisard": {
+  "q": "Q55427594",
+  "d": "1998-07-26",
+  "b": "Fontenais",
+  "p": 2018,
+  "t": [
+   [
+    2018,
+    2019,
+    "Akros-Excelsior-Thömus"
+   ],
+   [
+    2020,
+    null,
+    "Tudor Pro Cycling Team"
+   ]
+  ]
+ },
+ "r-stefan-kung": {
+  "q": "Q5158929",
+  "d": "1993-11-16",
+  "h": 193,
+  "w": 83,
+  "b": "Wilen",
+  "p": 2015,
+  "t": [
+   [
+    2015,
+    2018,
+    "CCC Team"
+   ],
+   [
+    2019,
+    2025,
+    "Groupama–FDJ United"
+   ],
+   [
+    2026,
+    null,
+    "Tudor Pro Cycling Team"
+   ]
+  ]
+ },
+ "r-jan-christen": {
+  "r": [
+   60,
+   1294.0
+  ],
+  "q": "Q108636965",
+  "d": "2004-06-26",
+  "h": 183,
+  "b": "Gippingen",
+  "p": 2023,
+  "t": [
+   [
+    2023,
+    2023,
+    "Hagens Berman Jayco"
+   ],
+   [
+    2023,
+    null,
+    "UAE Team Emirates XRG"
+   ]
+  ]
+ },
+ "r-johan-jacobs": {
+  "q": "Q19841158",
+  "d": "1997-03-01",
+  "h": 192,
+  "w": 72,
+  "b": "Zurich",
+  "p": 2020,
+  "t": [
+   [
+    2020,
+    2024,
+    "Movistar"
+   ],
+   [
+    2025,
+    null,
+    "Groupama–FDJ United"
+   ]
+  ]
+ },
+ "r-jakob-soderqvist": {
+  "q": "Q117748895",
+  "d": "2003-05-31",
+  "h": 191,
+  "b": "Sundsvall",
+  "p": 2026,
+  "t": [
+   [
+    2026,
+    null,
+    "Lidl–Trek"
+   ]
+  ]
+ },
+ "r-thymen-arensman": {
+  "r": [
+   44,
+   1499.8
+  ],
+  "q": "Q56192455",
+  "d": "1999-12-04",
+  "h": 190,
+  "w": 68,
+  "b": "Deil",
+  "p": 2020,
+  "t": [
+   [
+    2020,
+    2022,
+    "Team Picnic PostNL"
+   ],
+   [
+    2023,
+    null,
+    "Netcompany INEOS"
+   ]
+  ]
+ },
+ "r-dylan-van-baarle": {
+  "q": "Q612786",
+  "d": "1992-05-21",
+  "h": 187,
+  "w": 64,
+  "b": "Voorburg",
+  "p": 2014,
+  "t": [
+   [
+    2014,
+    2017,
+    "EF Education–EasyPost"
+   ],
+   [
+    2018,
+    2022,
+    "Netcompany INEOS"
+   ],
+   [
+    2023,
+    2025,
+    "Visma–Lease a Bike"
+   ],
+   [
+    2026,
+    null,
+    "Soudal–Safety Jogger"
+   ]
+  ]
+ },
+ "r-casper-van-uden": {
+  "q": "Q81704528",
+  "d": "2001-07-22",
+  "h": 181,
+  "b": "Schiedam",
+  "p": 2022,
+  "t": [
+   [
+    2022,
+    2026,
+    "Team Picnic PostNL"
+   ],
+   [
+    2027,
+    null,
+    "Alpecin–Premier Tech"
+   ]
+  ]
+ },
+ "r-primoz-roglic": {
+  "r": [
+   24,
+   2114.0
+  ],
+  "q": "Q2110167",
+  "d": "1989-10-29",
+  "h": 177,
+  "w": 65,
+  "b": "Trbovlje",
+  "p": 2016,
+  "t": [
+   [
+    2016,
+    2023,
+    "Visma–Lease a Bike"
+   ],
+   [
+    2024,
+    2026,
+    "Red Bull–Bora–Hansgrohe"
+   ],
+   [
+    2027,
+    null,
+    "NSN Cycling Team"
+   ]
+  ]
+ },
+ "r-biniam-girmay": {
+  "r": [
+   48,
+   1408.0
+  ],
+  "q": "Q60807605",
+  "d": "2000-04-02",
+  "h": 184,
+  "b": "Asmara",
+  "p": 2020,
+  "t": [
+   [
+    2020,
+    2021,
+    "Delko Marseille Provence"
+   ],
+   [
+    2021,
+    2025,
+    "Intermarché-Wanty"
+   ],
+   [
+    2026,
+    null,
+    "NSN Cycling Team"
+   ]
+  ]
+ },
+ "r-madis-mihkels": {
+  "q": "Q108673958",
+  "d": "2003-05-31",
+  "h": 184,
+  "w": 76,
+  "b": "Tartu",
+  "p": 2023,
+  "t": [
+   [
+    2023,
+    2024,
+    "Intermarché-Wanty"
+   ],
+   [
+    2025,
+    2026,
+    "EF Education–EasyPost"
+   ],
+   [
+    2027,
+    null,
+    "Alpecin–Premier Tech"
+   ]
+  ]
+ },
+ "r-tobias-halland-johannessen": {
+  "r": [
+   19,
+   2709.3
+  ],
+  "q": "Q104623401",
+  "d": "1999-08-23",
+  "h": 176,
+  "b": "Drøbak",
+  "p": 2022,
+  "t": [
+   [
+    2022,
+    null,
+    "Uno-X Mobility"
+   ]
+  ]
+ },
+ "r-lenny-martinez": {
+  "r": [
+   15,
+   2749.4
+  ],
+  "q": "Q108525409",
+  "d": "2003-07-11",
+  "h": 167,
+  "b": "Cannes",
+  "p": 2023,
+  "t": [
+   [
+    2023,
+    2024,
+    "Groupama–FDJ United"
+   ],
+   [
+    2025,
+    null,
+    "Bahrain Victorious"
+   ]
+  ]
+ },
+ "r-tom-pidcock": {
+  "r": [
+   5,
+   4411.5
+  ],
+  "q": "Q28033373",
+  "d": "1999-07-30",
+  "h": 170,
+  "w": 58,
+  "b": "Leeds",
+  "p": 2021,
+  "t": [
+   [
+    2021,
+    2024,
+    "Netcompany INEOS"
+   ],
+   [
+    2025,
+    null,
+    "Pinarello-Q36.5 Pro Cycling Team"
+   ]
+  ]
+ },
+ "r-lennert-van-eetvelt": {
+  "r": [
+   93,
+   972.0
+  ]
+ },
+ "r-mads-pedersen": {
+  "r": [
+   17,
+   2715.3
+  ],
+  "q": "Q3276247",
+  "d": "1995-12-18",
+  "h": 179,
+  "b": "Tølløse",
+  "p": 2014,
+  "t": [
+   [
+    2014,
+    2015,
+    "Cult Energy"
+   ],
+   [
+    2016,
+    2016,
+    "Stölting Service Group"
+   ],
+   [
+    2017,
+    null,
+    "Lidl–Trek"
+   ]
+  ]
+ },
+ "r-quinn-simmons": {
+  "r": [
+   27,
+   2022.8
+  ],
+  "q": "Q66417354",
+  "d": "2001-05-08",
+  "h": 182,
+  "w": 72,
+  "b": "Durango",
+  "p": 2020,
+  "t": [
+   [
+    2020,
+    null,
+    "Lidl–Trek"
+   ]
+  ]
+ },
+ "r-raul-garcia-pierna": {
+  "q": "Q88562699",
+  "d": "2001-02-23",
+  "h": 175,
+  "b": "Tres Cantos",
+  "p": 2021,
+  "t": [
+   [
+    2021,
+    2023,
+    "Equipo Kern Pharma"
+   ],
+   [
+    2024,
+    2025,
+    "Arkéa-B&B Hotels"
+   ],
+   [
+    2026,
+    null,
+    "Movistar"
+   ]
+  ]
+ },
+ "r-ramses-debruyne": {
+  "q": "Q104500680",
+  "d": "2002-08-31",
+  "b": "Rollegem",
+  "p": 2025,
+  "t": [
+   [
+    2025,
+    null,
+    "Alpecin–Premier Tech"
+   ]
+  ]
+ },
+ "r-sean-quinn": {
+  "q": "Q56760326",
+  "d": "2000-05-10",
+  "h": 187,
+  "w": 67,
+  "b": "Los Angeles",
+  "p": 2019,
+  "t": [
+   [
+    2019,
+    2021,
+    "Hagens Berman Jayco"
+   ],
+   [
+    2022,
+    null,
+    "EF Education–EasyPost"
+   ]
+  ]
+ },
+ "r-torstein-tr-en": {
+  "q": "Q23014031",
+  "d": "1995-07-16",
+  "h": 180,
+  "b": "Hønefoss",
+  "p": 2017,
+  "t": [
+   [
+    2017,
+    2023,
+    "Uno-X Mobility"
+   ],
+   [
+    2024,
+    2025,
+    "Bahrain Victorious"
+   ],
+   [
+    2026,
+    null,
+    "Uno-X Mobility"
+   ]
+  ]
+ },
+ "r-pablo-castrillo": {
+  "q": "Q112688830",
+  "d": "2001-01-02",
+  "h": 183,
+  "b": "Jaca",
+  "p": 2023,
+  "t": [
+   [
+    2023,
+    2024,
+    "Equipo Kern Pharma"
+   ],
+   [
+    2025,
+    null,
+    "Movistar"
+   ]
+  ]
+ },
+ "r-mathias-vacek": {
+  "r": [
+   95,
+   954.0
+  ],
+  "q": "Q81907798",
+  "d": "2002-06-12",
+  "h": 188,
+  "b": "Beroun",
+  "p": 2021,
+  "t": [
+   [
+    2021,
+    2022,
+    "Gazprom–RusVelo"
+   ],
+   [
+    2023,
+    null,
+    "Lidl–Trek"
+   ]
+  ]
+ },
+ "r-olav-kooij": {
+  "r": [
+   39,
+   1687.9
+  ],
+  "q": "Q87069488",
+  "d": "2001-10-17",
+  "h": 184,
+  "b": "Numansdorp",
+  "p": 2021,
+  "t": [
+   [
+    2021,
+    2025,
+    "Visma–Lease a Bike"
+   ],
+   [
+    2026,
+    null,
+    "Decathlon CMA CGM"
+   ]
+  ]
+ },
+ "r-max-kanter": {
+  "r": [
+   66,
+   1259.9
+  ],
+  "q": "Q23563453",
+  "d": "1997-10-22",
+  "h": 176,
+  "b": "Cottbus",
+  "p": 2019,
+  "t": [
+   [
+    2019,
+    2021,
+    "Team Picnic PostNL"
+   ],
+   [
+    2022,
+    2023,
+    "Movistar"
+   ],
+   [
+    2024,
+    null,
+    "XDS Astana"
+   ]
+  ]
+ },
+ "r-tim-merlier": {
+  "r": [
+   38,
+   1715.9
+  ],
+  "q": "Q1870370",
+  "d": "1992-10-30",
+  "h": 185,
+  "w": 74,
+  "b": "Wortegem-Petegem",
+  "p": 2017,
+  "t": [
+   [
+    2017,
+    2018,
+    "Verandas Willems-Crelan"
+   ],
+   [
+    2019,
+    2019,
+    "Pauwels Sauzen-Vastgoedservice"
+   ],
+   [
+    2019,
+    2022,
+    "Alpecin–Premier Tech"
+   ],
+   [
+    2023,
+    null,
+    "Soudal–Safety Jogger"
+   ]
+  ]
+ },
+ "r-huub-artz": {
+  "q": "Q112803449",
+  "d": "2002-05-14",
+  "h": 186,
+  "b": "Wintelre",
+  "p": 2025,
+  "t": [
+   [
+    2025,
+    2025,
+    "Intermarché-Wanty"
+   ],
+   [
+    2026,
+    null,
+    "Lotto–Intermarché"
+   ]
+  ]
+ },
+ "r-anthony-turgis": {
+  "r": [
+   96,
+   945.8
+  ],
+  "q": "Q2852985",
+  "d": "1994-05-16",
+  "h": 179,
+  "w": 69,
+  "b": "Bourg-la-Reine",
+  "p": 2015,
+  "t": [
+   [
+    2015,
+    2018,
+    "Cofidis"
+   ],
+   [
+    2019,
+    2026,
+    "TotalEnergies"
+   ],
+   [
+    2027,
+    null,
+    "XDS Astana"
+   ]
+  ]
+ },
+ "r-s-ren-w-renskjold": {
+  "r": [
+   64,
+   1269.3
+  ],
+  "q": "Q53744100",
+  "d": "2000-03-12",
+  "h": 191,
+  "b": "Mandal",
+  "p": 2021,
+  "t": [
+   [
+    2021,
+    null,
+    "Uno-X Mobility"
+   ]
+  ]
+ },
+ "r-sepp-kuss": {
+  "r": [
+   50,
+   1370.3
+  ],
+  "q": "Q29438120",
+  "d": "1994-09-13",
+  "h": 180,
+  "w": 64,
+  "b": "Durango",
+  "p": 2016,
+  "t": [
+   [
+    2016,
+    2017,
+    "Human Powered Health"
+   ],
+   [
+    2018,
+    null,
+    "Visma–Lease a Bike"
+   ]
+  ]
+ },
+ "r-phil-bauhaus": {
+  "q": "Q17295843",
+  "d": "1994-07-08",
+  "h": 184,
+  "w": 71,
+  "b": "Bocholt",
+  "p": 2013,
+  "t": [
+   [
+    2013,
+    2014,
+    "Stölting Service Group"
+   ],
+   [
+    2015,
+    2016,
+    "Red Bull–Bora–Hansgrohe"
+   ],
+   [
+    2017,
+    2018,
+    "Team Picnic PostNL"
+   ],
+   [
+    2019,
+    null,
+    "Bahrain Victorious"
+   ]
+  ]
+ },
+ "r-dorian-godon": {
+  "r": [
+   55,
+   1311.0
+  ],
+  "q": "Q27119798",
+  "d": "1996-05-25",
+  "h": 190,
+  "w": 73,
+  "b": "Vitry-sur-Seine",
+  "p": 2017,
+  "t": [
+   [
+    2017,
+    2018,
+    "Cofidis"
+   ],
+   [
+    2019,
+    2025,
+    "Decathlon CMA CGM"
+   ],
+   [
+    2026,
+    null,
+    "Netcompany INEOS"
+   ]
+  ]
+ },
+ "r-tom-van-asbroeck": {
+  "q": "Q3530907",
+  "d": "1990-04-19",
+  "h": 182,
+  "w": 69,
+  "b": "Aalst",
+  "p": 2012,
+  "t": [
+   [
+    2012,
+    2014,
+    "Team Flanders-Baloise"
+   ],
+   [
+    2015,
+    2016,
+    "Visma–Lease a Bike"
+   ],
+   [
+    2017,
+    2018,
+    "EF Education–EasyPost"
+   ],
+   [
+    2019,
+    null,
+    "NSN Cycling Team"
+   ]
+  ]
+ },
+ "r-rick-pluimers": {
+  "q": "Q65031611",
+  "d": "2000-12-07",
+  "h": 179,
+  "b": "Enter",
+  "p": 2023,
+  "t": [
+   [
+    2023,
+    null,
+    "Tudor Pro Cycling Team"
+   ]
+  ]
+ },
+ "r-clement-russo": {
+  "q": "Q21156237",
+  "d": "1995-01-20",
+  "h": 186,
+  "w": 73,
+  "b": "Lyon",
+  "p": 2018,
+  "t": [
+   [
+    2018,
+    2023,
+    "Arkéa-B&B Hotels"
+   ],
+   [
+    2024,
+    null,
+    "Groupama–FDJ United"
+   ]
+  ]
+ },
+ "r-mathieu-van-der-poel": {
+  "r": [
+   10,
+   3404.6
+  ],
+  "q": "Q3078910",
+  "d": "1995-01-19",
+  "h": 184,
+  "b": "Kapellen",
+  "p": 2014,
+  "t": [
+   [
+    2014,
+    null,
+    "Alpecin–Premier Tech"
+   ]
+  ]
+ },
+ "r-alex-baudin": {
+  "r": [
+   68,
+   1232.6
+  ],
+  "q": "Q107206621",
+  "d": "2001-05-25",
+  "h": 183,
+  "b": "Albertville",
+  "p": 2022,
+  "t": [
+   [
+    2022,
+    2022,
+    "Tudor Pro Cycling Team"
+   ],
+   [
+    2023,
+    2024,
+    "Decathlon CMA CGM"
+   ],
+   [
+    2025,
+    null,
+    "EF Education–EasyPost"
+   ]
+  ]
+ },
+ "r-michael-matthews": {
+  "r": [
+   54,
+   1347.9
+  ],
+  "q": "Q561546",
+  "d": "1990-09-26",
+  "h": 178,
+  "w": 72,
+  "b": "Canberra",
+  "p": 2011,
+  "t": [
+   [
+    2011,
+    2012,
+    "Visma–Lease a Bike"
+   ],
+   [
+    2013,
+    2016,
+    "Jayco GreenEdge"
+   ],
+   [
+    2017,
+    2020,
+    "Team Picnic PostNL"
+   ],
+   [
+    2021,
+    null,
+    "Jayco GreenEdge"
+   ]
+  ]
+ },
+ "r-nicolas-breuillard": {
+  "q": "Q110866033",
+  "d": "2000-03-13",
+  "b": "Pertuis",
+  "p": 2024,
+  "t": [
+   [
+    2024,
+    2025,
+    "Saint Michel-Preference Home-Auber93"
+   ],
+   [
+    2026,
+    2026,
+    "TotalEnergies"
+   ],
+   [
+    2027,
+    null,
+    "XDS Astana"
+   ]
+  ]
+ },
+ "r-jordan-jegat": {
+  "r": [
+   77,
+   1060.6
+  ],
+  "q": "Q110628763",
+  "d": "1999-06-07",
+  "h": 176,
+  "b": "Vannes",
+  "p": 2024,
+  "t": [
+   [
+    2024,
+    2026,
+    "TotalEnergies"
+   ],
+   [
+    2027,
+    null,
+    "Lidl–Trek"
+   ]
+  ]
+ },
+ "r-fernando-gaviria": {
+  "q": "Q16889614",
+  "d": "1994-08-19",
+  "h": 180,
+  "w": 71,
+  "b": "La Ceja del Tambo",
+  "p": 2016,
+  "t": [
+   [
+    2016,
+    2018,
+    "Soudal–Safety Jogger"
+   ],
+   [
+    2019,
+    2022,
+    "UAE Team Emirates XRG"
+   ],
+   [
+    2023,
+    2025,
+    "Movistar"
+   ],
+   [
+    2026,
+    null,
+    "Caja Rural-Seguros RGA"
+   ]
+  ]
+ },
+ "r-mauro-schmid": {
+  "r": [
+   13,
+   2918.4
+  ],
+  "q": "Q55669158",
+  "d": "1999-12-04",
+  "h": 187,
+  "b": "Bülach",
+  "p": 2018,
+  "t": [
+   [
+    2018,
+    2018,
+    "Akros-Excelsior-Thömus"
+   ],
+   [
+    2019,
+    2019,
+    "Tudor Pro Cycling Team"
+   ],
+   [
+    2020,
+    2020,
+    "Leopard Pro Cycling"
+   ],
+   [
+    2021,
+    2021,
+    "Qhubeka NextHash"
+   ],
+   [
+    2022,
+    2023,
+    "Soudal–Safety Jogger"
+   ],
+   [
+    2024,
+    null,
+    "Jayco GreenEdge"
+   ]
+  ]
+ },
+ "r-harold-tejada": {
+  "r": [
+   73,
+   1100.0
+  ],
+  "q": "Q28055682",
+  "d": "1997-04-27",
+  "h": 180,
+  "w": 63,
+  "b": "Pitalito",
+  "p": 2020,
+  "t": [
+   [
+    2020,
+    2026,
+    "XDS Astana"
+   ]
+  ]
+ },
+ "r-maxim-van-gils": {
+  "q": "Q98214464",
+  "d": "1999-11-25",
+  "h": 174,
+  "b": "Brasschaat",
+  "p": 2021,
+  "t": [
+   [
+    2021,
+    2024,
+    "Lotto–Intermarché"
+   ],
+   [
+    2025,
+    null,
+    "Red Bull–Bora–Hansgrohe"
+   ]
+  ]
+ },
+ "r-clement-braz-afonso": {
+  "q": "Q109332793",
+  "d": "1999-11-08",
+  "b": "Brive-la-Gaillarde",
+  "p": 2025,
+  "t": [
+   [
+    2025,
+    null,
+    "Groupama–FDJ United"
+   ]
+  ]
+ },
+ "r-tim-wellens": {
+  "q": "Q2298644",
+  "d": "1991-05-10",
+  "h": 183,
+  "w": 71,
+  "b": "Sint-Truiden",
+  "p": 2012,
+  "t": [
+   [
+    2012,
+    2022,
+    "Lotto–Intermarché"
+   ],
+   [
+    2023,
+    null,
+    "UAE Team Emirates XRG"
+   ]
+  ]
+ },
+ "r-luke-plapp": {
+  "r": [
+   76,
+   1065.9
+  ],
+  "q": "Q56739574",
+  "d": "2000-12-25",
+  "h": 181,
+  "b": "Melbourne",
+  "p": 2022,
+  "t": [
+   [
+    2022,
+    2023,
+    "Netcompany INEOS"
+   ],
+   [
+    2024,
+    null,
+    "Jayco GreenEdge"
+   ]
+  ]
+ },
+ "r-adam-yates": {
+  "q": "Q15041743",
+  "d": "1992-08-07",
+  "h": 172,
+  "w": 58,
+  "b": "Bury",
+  "p": 2014,
+  "t": [
+   [
+    2014,
+    2020,
+    "Jayco GreenEdge"
+   ],
+   [
+    2021,
+    2022,
+    "Netcompany INEOS"
+   ],
+   [
+    2023,
+    null,
+    "UAE Team Emirates XRG"
+   ]
+  ]
+ },
+ "r-mattia-cattaneo": {
+  "q": "Q522424",
+  "d": "1990-10-25",
+  "h": 184,
+  "b": "Alzano Lombardo",
+  "p": 2013,
+  "t": [
+   [
+    2013,
+    2016,
+    "UAE Team Emirates XRG"
+   ],
+   [
+    2017,
+    2019,
+    "GW Erco Sportfitness"
+   ],
+   [
+    2020,
+    2025,
+    "Soudal–Safety Jogger"
+   ],
+   [
+    2026,
+    null,
+    "Red Bull–Bora–Hansgrohe"
+   ]
+  ]
+ },
+ "r-bruno-armirail": {
+  "q": "Q17580013",
+  "d": "1994-04-11",
+  "h": 190,
+  "w": 71,
+  "b": "Bagnères-de-Bigorre",
+  "p": 2018,
+  "t": [
+   [
+    2018,
+    2023,
+    "Groupama–FDJ United"
+   ],
+   [
+    2024,
+    2025,
+    "Decathlon CMA CGM"
+   ],
+   [
+    2026,
+    null,
+    "Visma–Lease a Bike"
+   ]
+  ]
+ },
+ "r-lewis-askey": {
+  "r": [
+   88,
+   992.0
+  ],
+  "q": "Q98107954",
+  "d": "2001-05-04",
+  "h": 187,
+  "b": "Cannock",
+  "p": 2022,
+  "t": [
+   [
+    2022,
+    2025,
+    "Groupama–FDJ United"
+   ],
+   [
+    2026,
+    null,
+    "NSN Cycling Team"
+   ]
+  ]
+ },
+ "r-aaron-gate": {
+  "q": "Q302046",
+  "d": "1990-11-26",
+  "h": 181,
+  "w": 71,
+  "b": "Auckland",
+  "p": 2017,
+  "t": [
+   [
+    2017,
+    2018,
+    "Aqua Blue Sport"
+   ],
+   [
+    2019,
+    2019,
+    "EvoPro Racing"
+   ],
+   [
+    2020,
+    2023,
+    "Bolton Equities Black Spoke Pro Cycling"
+   ],
+   [
+    2024,
+    2024,
+    "Burgos-Burpellet-BH"
+   ],
+   [
+    2025,
+    null,
+    "XDS Astana"
+   ]
+  ]
+ },
+ "r-valentin-paret-peintre": {
+  "r": [
+   97,
+   942.9
+  ],
+  "q": "Q99668972",
+  "d": "2001-01-14",
+  "h": 178,
+  "b": "Annemasse",
+  "p": 2022,
+  "t": [
+   [
+    2022,
+    2024,
+    "Decathlon CMA CGM"
+   ],
+   [
+    2025,
+    null,
+    "Soudal–Safety Jogger"
+   ]
+  ]
+ },
+ "r-matej-mohoric": {
+  "q": "Q3298399",
+  "d": "1994-10-19",
+  "h": 185,
+  "w": 70,
+  "b": "Kranj",
+  "p": 2014,
+  "t": [
+   [
+    2014,
+    2014,
+    "Cannondale Pro Cycling Team"
+   ],
+   [
+    2015,
+    2015,
+    "EF Education–EasyPost"
+   ],
+   [
+    2016,
+    2017,
+    "UAE Team Emirates XRG"
+   ],
+   [
+    2018,
+    null,
+    "Bahrain Victorious"
+   ]
+  ]
+ },
+ "r-michael-storer": {
+  "r": [
+   89,
+   989.0
+  ],
+  "q": "Q18202455",
+  "d": "1997-02-28",
+  "h": 177,
+  "b": "Perth",
+  "p": 2018,
+  "t": [
+   [
+    2018,
+    2021,
+    "Team Picnic PostNL"
+   ],
+   [
+    2022,
+    2023,
+    "Groupama–FDJ United"
+   ],
+   [
+    2024,
+    null,
+    "Tudor Pro Cycling Team"
+   ]
+  ]
+ },
+ "r-nicolas-tivani": {
+  "q": "Q22230902",
+  "d": "1995-10-31",
+  "h": 176,
+  "b": "Pocito",
+  "p": 2023,
+  "t": [
+   [
+    2023,
+    2023,
+    "Solution Tech-NIPPO Rali"
+   ],
+   [
+    2024,
+    null,
+    "Aviludo-Louletano-Loulé"
+   ]
+  ]
+ },
+ "r-tomas-contte": {
+  "q": "Q38603973",
+  "d": "1998-08-01",
+  "b": "Zárate",
+  "t": [
+   [
+    2020,
+    2020,
+    "Municipalidad de Pocito"
+   ],
+   [
+    2021,
+    null,
+    "Aviludo-Louletano-Loulé"
+   ]
+  ]
+ },
+ "r-giulio-ciccone": {
+  "r": [
+   16,
+   2728.0
+  ],
+  "q": "Q20830929",
+  "d": "1994-12-20",
+  "h": 176,
+  "w": 58,
+  "b": "Chieti",
+  "p": 2014,
+  "t": [
+   [
+    2014,
+    2015,
+    "MBH Bank CSB Telecom Fort"
+   ],
+   [
+    2016,
+    2018,
+    "Bardiani CSF 7 Saber"
+   ],
+   [
+    2019,
+    2026,
+    "Lidl–Trek"
+   ],
+   [
+    2027,
+    null,
+    "Pinarello-Q36.5 Pro Cycling Team"
+   ]
+  ]
+ },
+ "r-jay-vine": {
+  "q": "Q60906040",
+  "d": "1995-11-16",
+  "h": 184,
+  "b": "Townsville",
+  "p": 2021,
+  "t": [
+   [
+    2021,
+    2022,
+    "Alpecin–Premier Tech"
+   ],
+   [
+    2023,
+    null,
+    "UAE Team Emirates XRG"
+   ]
+  ]
+ },
+ "r-harry-sweeny": {
+  "q": "Q47088532",
+  "d": "1998-07-09",
+  "h": 186,
+  "b": "Warwick",
+  "p": 2021,
+  "t": [
+   [
+    2021,
+    2023,
+    "Lotto–Intermarché"
+   ],
+   [
+    2024,
+    null,
+    "EF Education–EasyPost"
+   ]
+  ]
+ },
+ "r-marco-brenner": {
+  "r": [
+   53,
+   1358.0
+  ],
+  "q": "Q66123642",
+  "d": "2002-08-27",
+  "h": 178,
+  "b": "Augsburg",
+  "p": 2021,
+  "t": [
+   [
+    2021,
+    2023,
+    "Team Picnic PostNL"
+   ],
+   [
+    2024,
+    null,
+    "Tudor Pro Cycling Team"
+   ]
+  ]
+ },
+ "r-andreas-kron": {
+  "q": "Q28970245",
+  "d": "1998-06-01",
+  "h": 177,
+  "b": "Albertslund",
+  "p": 2017,
+  "t": [
+   [
+    2017,
+    2020,
+    "Riwal Cycling Team"
+   ],
+   [
+    2021,
+    2024,
+    "Lotto–Intermarché"
+   ],
+   [
+    2025,
+    null,
+    "Uno-X Mobility"
+   ]
+  ]
+ },
+ "r-andrea-raccagni-noviero": {
+  "q": "Q116854661",
+  "d": "2004-01-26",
+  "h": 183,
+  "b": "Genoa",
+  "p": 2025,
+  "t": [
+   [
+    2025,
+    null,
+    "Soudal–Safety Jogger"
+   ]
+  ]
+ },
+ "r-anthon-charmig": {
+  "r": [
+   49,
+   1396.3
+  ],
+  "q": "Q28924539",
+  "d": "1998-03-25",
+  "h": 182,
+  "b": "Aarhus",
+  "p": 2022,
+  "t": [
+   [
+    2022,
+    2023,
+    "Uno-X Mobility"
+   ],
+   [
+    2024,
+    2025,
+    "XDS Astana"
+   ],
+   [
+    2026,
+    null,
+    "Uno-X Mobility"
+   ]
+  ]
+ },
+ "r-filippo-zana": {
+  "r": [
+   84,
+   1022.0
+  ],
+  "q": "Q64418935",
+  "d": "1999-03-18",
+  "h": 185,
+  "b": "Thiene",
+  "p": 2020,
+  "t": [
+   [
+    2020,
+    2022,
+    "Bardiani CSF 7 Saber"
+   ],
+   [
+    2023,
+    2025,
+    "Jayco GreenEdge"
+   ],
+   [
+    2026,
+    null,
+    "Soudal–Safety Jogger"
+   ]
+  ]
+ },
+ "r-matteo-sobrero": {
+  "q": "Q51884025",
+  "d": "1997-05-14",
+  "h": 177,
+  "b": "Alba",
+  "p": 2017,
+  "t": [
+   [
+    2017,
+    2017,
+    "MBH Bank CSB Telecom Fort"
+   ],
+   [
+    2018,
+    2019,
+    "Q36.5 Continental Cycling Team"
+   ],
+   [
+    2020,
+    2020,
+    "Qhubeka NextHash"
+   ],
+   [
+    2021,
+    2021,
+    "XDS Astana"
+   ],
+   [
+    2022,
+    2023,
+    "Jayco GreenEdge"
+   ],
+   [
+    2024,
+    2025,
+    "Red Bull–Bora–Hansgrohe"
+   ],
+   [
+    2026,
+    null,
+    "Lidl–Trek"
+   ]
+  ]
+ },
+ "r-tobias-lund-andresen": {
+  "r": [
+   25,
+   2098.0
+  ],
+  "q": "Q98918621",
+  "d": "2002-08-20",
+  "b": "Taastrup",
+  "p": 2023,
+  "t": [
+   [
+    2023,
+    2025,
+    "Team Picnic PostNL"
+   ],
+   [
+    2026,
+    null,
+    "Decathlon CMA CGM"
+   ]
+  ]
+ },
+ "r-martin-urianstad": {
+  "q": "Q55740352",
+  "d": "1999-02-06",
+  "h": 175,
+  "b": "Stavanger",
+  "p": 2019,
+  "t": [
+   [
+    2019,
+    null,
+    "Uno-X Mobility"
+   ]
+  ]
+ },
+ "r-ethan-vernon": {
+  "q": "Q61059363",
+  "d": "2000-08-26",
+  "h": 188,
+  "b": "Bedford",
+  "p": 2022,
+  "t": [
+   [
+    2022,
+    2023,
+    "Soudal–Safety Jogger"
+   ],
+   [
+    2024,
+    null,
+    "NSN Cycling Team"
+   ]
+  ]
+ },
+ "r-laurence-pithie": {
+  "r": [
+   33,
+   1857.9
+  ],
+  "q": "Q84148556",
+  "d": "2002-07-17",
+  "h": 187,
+  "b": "Christchurch",
+  "p": 2023,
+  "t": [
+   [
+    2023,
+    2024,
+    "Groupama–FDJ United"
+   ],
+   [
+    2025,
+    null,
+    "Red Bull–Bora–Hansgrohe"
+   ]
+  ]
+ },
+ "r-pierre-gautherat": {
+  "q": "Q113377183",
+  "d": "2003-01-16",
+  "h": 177,
+  "b": "Colmar",
+  "p": 2023,
+  "t": [
+   [
+    2023,
+    2026,
+    "Decathlon CMA CGM"
+   ],
+   [
+    2027,
+    null,
+    "UAE Team Emirates XRG"
+   ]
+  ]
+ },
+ "r-maikel-zijlaard": {
+  "q": "Q46836617",
+  "d": "1999-06-01",
+  "b": "Rotterdam",
+  "p": 2018,
+  "t": [
+   [
+    2018,
+    2019,
+    "Hagens Berman Jayco"
+   ],
+   [
+    2020,
+    2021,
+    "SEG Racing Academy"
+   ],
+   [
+    2022,
+    2022,
+    "VolkerWessels Cycling Team"
+   ],
+   [
+    2023,
+    null,
+    "Tudor Pro Cycling Team"
+   ]
+  ]
+ },
+ "r-oliver-bleddyn": {
+  "q": "Q118124441",
+  "d": "2002-01-27",
+  "h": 180,
+  "w": 69,
+  "b": "Plymouth",
+  "p": 2027,
+  "t": [
+   [
+    2027,
+    null,
+    "Jayco GreenEdge"
+   ]
+  ]
+ },
+ "r-jensen-plowright": {
+  "q": "Q60809091",
+  "d": "2000-05-15",
+  "h": 176,
+  "b": "Melbourne",
+  "p": 2019,
+  "t": [
+   [
+    2019,
+    2019,
+    "Drapac-EF Cannondale Holistic Development"
+   ],
+   [
+    2020,
+    2021,
+    "Team BridgeLane"
+   ],
+   [
+    2022,
+    2022,
+    "Groupama–FDJ United Continental Team"
+   ],
+   [
+    2023,
+    null,
+    "Alpecin–Premier Tech"
+   ]
+  ]
+ },
+ "r-matthew-brennan": {
+  "r": [
+   28,
+   2020.0
+  ],
+  "q": "Q121947253",
+  "d": "2005-08-06",
+  "b": "Darlington",
+  "p": 2025,
+  "t": [
+   [
+    2025,
+    null,
+    "Visma–Lease a Bike"
+   ]
+  ]
+ },
+ "r-sam-welsford": {
+  "q": "Q22917783",
+  "d": "1996-01-19",
+  "h": 180,
+  "w": 82,
+  "b": "Subiaco",
+  "p": 2022,
+  "t": [
+   [
+    2022,
+    2023,
+    "Team Picnic PostNL"
+   ],
+   [
+    2024,
+    2025,
+    "Red Bull–Bora–Hansgrohe"
+   ],
+   [
+    2026,
+    2026,
+    "Netcompany INEOS"
+   ],
+   [
+    2027,
+    null,
+    "Jayco GreenEdge"
+   ]
+  ]
+ },
+ "r-danny-van-poppel": {
+  "q": "Q1164826",
+  "d": "1993-07-26",
+  "h": 183,
+  "w": 80,
+  "b": "Utrecht",
+  "p": 2013,
+  "t": [
+   [
+    2013,
+    2013,
+    "Vacansoleil-DCM"
+   ],
+   [
+    2014,
+    2015,
+    "Lidl–Trek"
+   ],
+   [
+    2016,
+    2017,
+    "Netcompany INEOS"
+   ],
+   [
+    2018,
+    2019,
+    "Visma–Lease a Bike"
+   ],
+   [
+    2020,
+    2021,
+    "Intermarché-Wanty"
+   ],
+   [
+    2022,
+    null,
+    "Red Bull–Bora–Hansgrohe"
+   ]
+  ]
+ },
+ "r-liam-walsh": {
+  "q": "Q112619776",
+  "d": "2001-05-29",
+  "b": "Brisbane",
+  "t": [
+   [
+    2023,
+    2024,
+    "Team BridgeLane"
+   ],
+   [
+    2025,
+    null,
+    "CCACHE x BODYWRAP"
+   ]
+  ]
+ },
+ "r-lionel-taminiaux": {
+  "q": "Q22073936",
+  "d": "1996-05-21",
+  "h": 173,
+  "b": "Ottignies",
+  "p": 2019,
+  "t": [
+   [
+    2019,
+    2020,
+    "Wagner Bazin WB"
+   ],
+   [
+    2021,
+    2023,
+    "Alpecin–Premier Tech"
+   ],
+   [
+    2024,
+    null,
+    "Lotto–Intermarché"
+   ]
+  ]
+ },
+ "r-luke-lamperti": {
+  "q": "Q106844557",
+  "d": "2002-12-31",
+  "h": 180,
+  "b": "Sebastopol",
+  "p": 2024,
+  "t": [
+   [
+    2024,
+    2025,
+    "Soudal–Safety Jogger"
+   ],
+   [
+    2026,
+    null,
+    "EF Education–EasyPost"
+   ]
+  ]
+ },
+ "r-jhonatan-narvaez": {
+  "r": [
+   79,
+   1053.0
+  ],
+  "q": "Q22043447",
+  "d": "1997-03-04",
+  "h": 174,
+  "w": 65,
+  "b": "El Playón de San Francisco",
+  "p": 2017,
+  "t": [
+   [
+    2017,
+    2017,
+    "Hagens Berman Jayco"
+   ],
+   [
+    2018,
+    2018,
+    "Soudal–Safety Jogger"
+   ],
+   [
+    2019,
+    2024,
+    "Netcompany INEOS"
+   ],
+   [
+    2025,
+    null,
+    "UAE Team Emirates XRG"
+   ]
+  ]
+ },
+ "r-natnael-tesfatsion": {
+  "r": [
+   69,
+   1231.0
+  ],
+  "q": "Q47500963",
+  "d": "1999-05-23",
+  "h": 175,
+  "b": "Asmara",
+  "p": 2021,
+  "t": [
+   [
+    2021,
+    2022,
+    "GW Erco Sportfitness"
+   ],
+   [
+    2023,
+    2024,
+    "Lidl–Trek"
+   ],
+   [
+    2025,
+    null,
+    "Movistar"
+   ]
+  ]
+ },
+ "r-lewis-bower": {
+  "q": "Q115788168",
+  "d": "2004-10-14",
+  "b": "Auckland",
+  "p": 2025,
+  "t": [
+   [
+    2025,
+    null,
+    "Groupama–FDJ United"
+   ]
+  ]
+ },
+ "r-jake-stewart": {
+  "q": "Q50825357",
+  "d": "1999-10-02",
+  "h": 179,
+  "b": "Coventry",
+  "p": 2020,
+  "t": [
+   [
+    2020,
+    2023,
+    "Groupama–FDJ United"
+   ],
+   [
+    2024,
+    null,
+    "NSN Cycling Team"
+   ]
+  ]
+ },
+ "r-zak-erzen": {
+  "q": "Q124215155",
+  "d": "2005-10-19",
+  "b": "Novo Mesto",
+  "p": 2025,
+  "t": [
+   [
+    2025,
+    null,
+    "Bahrain Victorious"
+   ]
+  ]
+ },
+ "r-finn-fisher-black": {
+  "r": [
+   92,
+   979.9
+  ],
+  "q": "Q68347643",
+  "d": "2001-12-21",
+  "h": 189,
+  "b": "Benenden",
+  "p": 2021,
+  "t": [
+   [
+    2021,
+    2024,
+    "UAE Team Emirates XRG"
+   ],
+   [
+    2025,
+    null,
+    "Red Bull–Bora–Hansgrohe"
+   ]
+  ]
+ },
+ "r-matthew-fox": {
+  "q": "Q128518843",
+  "d": "2002-09-28",
+  "b": "Keighley",
+  "p": 2026,
+  "t": [
+   [
+    2026,
+    null,
+    "Lotto–Intermarché"
+   ]
+  ]
+ },
+ "r-brady-gilmore": {
+  "q": "Q113533320",
+  "d": "2001-04-14",
+  "h": 172,
+  "w": 70,
+  "b": "Kalgoorlie",
+  "p": 2026,
+  "t": [
+   [
+    2026,
+    null,
+    "NSN Cycling Team"
+   ]
+  ]
+ },
+ "r-edoardo-zambanini": {
+  "q": "Q98925954",
+  "d": "2001-04-21",
+  "h": 180,
+  "b": "Dro",
+  "p": 2022,
+  "t": [
+   [
+    2022,
+    null,
+    "Bahrain Victorious"
+   ]
+  ]
+ },
+ "r-simone-velasco": {
+  "q": "Q20727821",
+  "d": "1995-12-02",
+  "h": 170,
+  "b": "Bologna",
+  "p": 2016,
+  "t": [
+   [
+    2016,
+    2017,
+    "Bardiani CSF 7 Saber"
+   ],
+   [
+    2018,
+    2019,
+    "Vini Zabù"
+   ],
+   [
+    2020,
+    2021,
+    "Gazprom–RusVelo"
+   ],
+   [
+    2022,
+    null,
+    "XDS Astana"
+   ]
+  ]
+ },
+ "r-patrick-eddy": {
+  "q": "Q109585930",
+  "d": "2002-10-17",
+  "h": 185,
+  "b": "Echuca",
+  "p": 2024,
+  "t": [
+   [
+    2024,
+    2025,
+    "Team Picnic PostNL"
+   ],
+   [
+    2026,
+    null,
+    "Team Brennan"
+   ]
+  ]
+ },
+ "r-andrea-bagioli": {
+  "q": "Q52623696",
+  "d": "1999-03-23",
+  "h": 176,
+  "w": 60,
+  "b": "Sondrio",
+  "p": 2018,
+  "t": [
+   [
+    2018,
+    2019,
+    "MBH Bank CSB Telecom Fort"
+   ],
+   [
+    2020,
+    2023,
+    "Soudal–Safety Jogger"
+   ],
+   [
+    2024,
+    2026,
+    "Lidl–Trek"
+   ],
+   [
+    2027,
+    null,
+    "XDS Astana"
+   ]
+  ]
+ },
+ "r-bastien-tronchon": {
+  "q": "Q113377240",
+  "d": "2002-03-29",
+  "h": 185,
+  "b": "Chambéry",
+  "p": 2023,
+  "t": [
+   [
+    2023,
+    2025,
+    "Decathlon CMA CGM"
+   ],
+   [
+    2026,
+    null,
+    "Groupama–FDJ United"
+   ]
+  ]
+ },
+ "r-magnus-sheffield": {
+  "q": "Q68682689",
+  "d": "2002-04-19",
+  "h": 183,
+  "b": "Pittsford",
+  "p": 2021,
+  "t": [
+   [
+    2021,
+    2021,
+    "Human Powered Health"
+   ],
+   [
+    2022,
+    2026,
+    "Netcompany INEOS"
+   ],
+   [
+    2027,
+    null,
+    "Uno-X Mobility"
+   ]
+  ]
+ },
+ "r-patrick-konrad": {
+  "q": "Q3369566",
+  "d": "1991-10-13",
+  "h": 180,
+  "w": 65,
+  "b": "Mödling",
+  "p": 2012,
+  "t": [
+   [
+    2012,
+    2012,
+    "Team Vorarlberg"
+   ],
+   [
+    2013,
+    2013,
+    "Klein Constantia"
+   ],
+   [
+    2014,
+    2014,
+    "Team Felt Felbermayr"
+   ],
+   [
+    2015,
+    2023,
+    "Red Bull–Bora–Hansgrohe"
+   ],
+   [
+    2024,
+    null,
+    "Lidl–Trek"
+   ]
+  ]
+ },
+ "r-michael-woods": {
+  "q": "Q18211822",
+  "d": "1986-10-12",
+  "h": 175,
+  "w": 63,
+  "b": "Toronto",
+  "p": 2014,
+  "t": [
+   [
+    2014,
+    2014,
+    "Amore & Vita"
+   ],
+   [
+    2014,
+    2014,
+    "5 Hour Energy"
+   ],
+   [
+    2015,
+    2015,
+    "Human Powered Health"
+   ],
+   [
+    2016,
+    2020,
+    "EF Education–EasyPost"
+   ],
+   [
+    2021,
+    2025,
+    "NSN Cycling Team"
+   ]
+  ]
+ },
+ "r-fergus-browning": {
+  "q": "Q113573972",
+  "d": "2003-12-04",
+  "b": "Yarraville",
+  "p": 2025,
+  "t": [
+   [
+    2025,
+    2025,
+    "CCACHE x BODYWRAP"
+   ],
+   [
+    2025,
+    2025,
+    "Hagens Berman Jayco"
+   ],
+   [
+    2026,
+    null,
+    "Terengganu Cycling Team"
+   ]
+  ]
+ },
+ "r-albert-withen-philipsen": {
+  "q": "Q116200192",
+  "d": "2006-09-03",
+  "h": 184,
+  "b": "Holte",
+  "p": 2025,
+  "t": [
+   [
+    2025,
+    null,
+    "Lidl–Trek"
+   ]
+  ]
+ },
+ "r-matthew-walls": {
+  "q": "Q36696956",
+  "d": "1998-04-20",
+  "h": 170,
+  "b": "Oldham",
+  "p": 2021,
+  "t": [
+   [
+    2021,
+    2023,
+    "Red Bull–Bora–Hansgrohe"
+   ],
+   [
+    2024,
+    2025,
+    "Groupama–FDJ United"
+   ],
+   [
+    2026,
+    null,
+    "Team Storck-MRW Bau"
+   ]
+  ]
+ },
+ "r-ben-swift": {
+  "q": "Q545318",
+  "d": "1987-11-05",
+  "h": 179,
+  "w": 68,
+  "b": "Rotherham",
+  "p": 2009,
+  "t": [
+   [
+    2009,
+    2009,
+    "Katusha-Alpecin"
+   ],
+   [
+    2010,
+    2016,
+    "Netcompany INEOS"
+   ],
+   [
+    2017,
+    2018,
+    "UAE Team Emirates XRG"
+   ],
+   [
+    2019,
+    null,
+    "Netcompany INEOS"
+   ]
+  ]
+ },
+ "r-simon-dehairs": {
+  "q": "Q110768699",
+  "d": "2001-06-04",
+  "b": "Tienen",
+  "p": 2025,
+  "t": [
+   [
+    2025,
+    2026,
+    "Alpecin–Premier Tech"
+   ]
+  ]
+ },
+ "r-corbin-strong": {
+  "r": [
+   85,
+   1018.0
+  ],
+  "q": "Q61756536",
+  "d": "2000-04-30",
+  "h": 173,
+  "b": "Invercargill",
+  "p": 2022,
+  "t": [
+   [
+    2022,
+    null,
+    "NSN Cycling Team"
+   ]
+  ]
+ },
+ "r-jacopo-mosca": {
+  "q": "Q27117926",
+  "d": "1993-08-29",
+  "b": "Savigliano",
+  "p": 2017,
+  "t": [
+   [
+    2017,
+    2018,
+    "Vini Zabù"
+   ],
+   [
+    2019,
+    2019,
+    "D'Amico UM Tools"
+   ],
+   [
+    2019,
+    null,
+    "Lidl–Trek"
+   ]
+  ]
+ },
+ "r-arne-marit": {
+  "q": "Q63026830",
+  "d": "1999-01-21",
+  "h": 185,
+  "b": "Galmaarden",
+  "p": 2021,
+  "t": [
+   [
+    2021,
+    2022,
+    "Team Flanders-Baloise"
+   ],
+   [
+    2023,
+    2025,
+    "Intermarché-Wanty"
+   ],
+   [
+    2026,
+    null,
+    "Red Bull–Bora–Hansgrohe"
+   ]
+  ]
+ },
+ "r-bryan-coquard": {
+  "r": [
+   82,
+   1042.3
+  ],
+  "q": "Q994991",
+  "d": "1992-04-25",
+  "h": 169,
+  "w": 58,
+  "b": "Saint-Nazaire",
+  "p": 2013,
+  "t": [
+   [
+    2013,
+    2017,
+    "TotalEnergies"
+   ],
+   [
+    2018,
+    2021,
+    "B&B Hotels p/b KTM"
+   ],
+   [
+    2022,
+    null,
+    "Cofidis"
+   ]
+  ]
+ },
+ "r-henri-uhlig": {
+  "q": "Q108030781",
+  "d": "2001-08-01",
+  "h": 181,
+  "b": "Regensburg",
+  "p": 2024,
+  "t": [
+   [
+    2024,
+    null,
+    "Alpecin–Premier Tech"
+   ]
+  ]
+ },
+ "r-alexis-renard": {
+  "q": "Q79052941",
+  "d": "1999-06-01",
+  "h": 186,
+  "w": 77,
+  "b": "Saint-Brieuc",
+  "p": 2020,
+  "t": [
+   [
+    2020,
+    2021,
+    "NSN Cycling Team"
+   ],
+   [
+    2022,
+    null,
+    "Cofidis"
+   ]
+  ]
+ },
+ "r-remy-rochas": {
+  "q": "Q24238710",
+  "d": "1996-05-18",
+  "h": 164,
+  "b": "La Motte-Servolex",
+  "p": 2019,
+  "t": [
+   [
+    2019,
+    2020,
+    "Delko Marseille Provence"
+   ],
+   [
+    2021,
+    2023,
+    "Cofidis"
+   ],
+   [
+    2024,
+    2026,
+    "Groupama–FDJ United"
+   ]
+  ]
+ },
+ "r-j-rgen-nordhagen": {
+  "q": "Q112960261",
+  "d": "2005-01-10",
+  "h": 177,
+  "b": "Tranby",
+  "p": 2025,
+  "t": [
+   [
+    2025,
+    null,
+    "Visma–Lease a Bike"
+   ]
+  ]
+ },
+ "r-jonathan-milan": {
+  "r": [
+   62,
+   1285.0
+  ],
+  "q": "Q86530997",
+  "d": "2000-10-01",
+  "h": 194,
+  "b": "Tolmezzo",
+  "p": 2021,
+  "t": [
+   [
+    2021,
+    2023,
+    "Bahrain Victorious"
+   ],
+   [
+    2024,
+    null,
+    "Lidl–Trek"
+   ]
+  ]
+ },
+ "r-silvan-dillier": {
+  "q": "Q2286427",
+  "d": "1990-08-03",
+  "h": 183,
+  "w": 75,
+  "b": "Baden",
+  "p": 2011,
+  "t": [
+   [
+    2011,
+    2011,
+    "Team Vorarlberg"
+   ],
+   [
+    2013,
+    2013,
+    "BMC Development"
+   ],
+   [
+    2014,
+    2017,
+    "CCC Team"
+   ],
+   [
+    2018,
+    2020,
+    "Decathlon CMA CGM"
+   ],
+   [
+    2021,
+    null,
+    "Alpecin–Premier Tech"
+   ]
+  ]
+ },
+ "r-cees-bol": {
+  "q": "Q21157748",
+  "d": "1995-07-27",
+  "h": 194,
+  "b": "Zaandam",
+  "p": 2019,
+  "t": [
+   [
+    2019,
+    2022,
+    "Team Picnic PostNL"
+   ],
+   [
+    2023,
+    2025,
+    "XDS Astana"
+   ],
+   [
+    2026,
+    null,
+    "Decathlon CMA CGM"
+   ]
+  ]
+ },
+ "r-matteo-malucelli": {
+  "q": "Q20127294",
+  "d": "1993-10-20",
+  "h": 171,
+  "w": 69,
+  "b": "Forlì",
+  "p": 2017,
+  "t": [
+   [
+    2017,
+    2018,
+    "GW Erco Sportfitness"
+   ],
+   [
+    2019,
+    2020,
+    "Caja Rural-Seguros RGA"
+   ],
+   [
+    2021,
+    2021,
+    "GW Erco Sportfitness"
+   ],
+   [
+    2022,
+    2022,
+    "Gazprom–RusVelo"
+   ],
+   [
+    2023,
+    2023,
+    "Wagner Bazin WB"
+   ],
+   [
+    2024,
+    2024,
+    "Team Ukyo"
+   ],
+   [
+    2025,
+    null,
+    "XDS Astana"
+   ]
+  ]
+ },
+ "r-alessandro-romele": {
+  "r": [
+   99,
+   927.0
+  ],
+  "q": "Q113582993",
+  "d": "2003-08-30",
+  "h": 186,
+  "b": "Iseo",
+  "p": 2022,
+  "t": [
+   [
+    2022,
+    2023,
+    "MBH Bank CSB Telecom Fort"
+   ],
+   [
+    2024,
+    2024,
+    "XDS Astana Development Team"
+   ],
+   [
+    2025,
+    null,
+    "XDS Astana"
+   ]
+  ]
+ },
+ "r-riley-pickrell": {
+  "q": "Q112585294",
+  "d": "2001-08-16",
+  "h": 169,
+  "b": "Victoria",
+  "p": 2024,
+  "t": [
+   [
+    2024,
+    2025,
+    "NSN Cycling Team"
+   ],
+   [
+    2026,
+    null,
+    "Modern Adventure Pro Cycling"
+   ]
+  ]
+ },
+ "r-remi-cavagna": {
+  "q": "Q16044437",
+  "d": "1995-08-10",
+  "h": 186,
+  "w": 78,
+  "b": "Clermont-Ferrand",
+  "p": 2017,
+  "t": [
+   [
+    2017,
+    2023,
+    "Soudal–Safety Jogger"
+   ],
+   [
+    2024,
+    2024,
+    "Movistar"
+   ],
+   [
+    2025,
+    null,
+    "Groupama–FDJ United"
+   ]
+  ]
+ },
+ "r-ethan-hayter": {
+  "q": "Q27999582",
+  "d": "1998-09-18",
+  "h": 178,
+  "b": "London",
+  "p": 2020,
+  "t": [
+   [
+    2020,
+    2024,
+    "Netcompany INEOS"
+   ],
+   [
+    2025,
+    2026,
+    "Soudal–Safety Jogger"
+   ],
+   [
+    2027,
+    null,
+    "Pinarello-Q36.5 Pro Cycling Team"
+   ]
+  ]
+ },
+ "r-daan-hoole": {
+  "q": "Q47001778",
+  "d": "1999-02-22",
+  "h": 198,
+  "b": "Zuidland",
+  "p": 2022,
+  "t": [
+   [
+    2022,
+    2025,
+    "Lidl–Trek"
+   ],
+   [
+    2026,
+    null,
+    "Decathlon CMA CGM"
+   ]
+  ]
+ },
+ "r-artem-shmidt": {
+  "q": "Q114246781",
+  "d": "2004-01-30",
+  "h": 191,
+  "b": "Cumming",
+  "p": 2023,
+  "t": [
+   [
+    2023,
+    2024,
+    "Hagens Berman Jayco"
+   ],
+   [
+    2024,
+    2026,
+    "Netcompany INEOS"
+   ],
+   [
+    2027,
+    null,
+    "NSN Cycling Team"
+   ]
+  ]
+ },
+ "r-florian-vermeersch": {
+  "r": [
+   74,
+   1095.8
+  ],
+  "q": "Q67182830",
+  "d": "1999-03-12",
+  "h": 193,
+  "b": "Ghent",
+  "p": 2020,
+  "t": [
+   [
+    2020,
+    2024,
+    "Lotto–Intermarché"
+   ],
+   [
+    2025,
+    null,
+    "UAE Team Emirates XRG"
+   ]
+  ]
+ },
+ "r-stefan-bissegger": {
+  "q": "Q27892515",
+  "d": "1998-09-13",
+  "h": 178,
+  "b": "Weinfelden",
+  "p": 2018,
+  "t": [
+   [
+    2018,
+    2018,
+    "Akros-Excelsior-Thömus"
+   ],
+   [
+    2019,
+    2019,
+    "Tudor Pro Cycling Team"
+   ],
+   [
+    2020,
+    2024,
+    "EF Education–EasyPost"
+   ],
+   [
+    2025,
+    null,
+    "Decathlon CMA CGM"
+   ]
+  ]
+ },
+ "r-rune-herregodts": {
+  "q": "Q50398822",
+  "d": "1998-07-27",
+  "h": 181,
+  "b": "Aalst",
+  "p": 2021,
+  "t": [
+   [
+    2021,
+    2022,
+    "Team Flanders-Baloise"
+   ],
+   [
+    2023,
+    2024,
+    "Intermarché-Wanty"
+   ],
+   [
+    2025,
+    2026,
+    "UAE Team Emirates XRG"
+   ],
+   [
+    2027,
+    null,
+    "Movistar"
+   ]
+  ]
+ },
+ "r-matteo-milan": {
+  "q": "Q113377828",
+  "d": "2003-01-22",
+  "b": "Tolmezzo",
+  "p": 2026,
+  "t": [
+   [
+    2026,
+    null,
+    "Groupama–FDJ United"
+   ]
+  ]
+ },
+ "r-gerben-thijssen": {
+  "q": "Q27886462",
+  "d": "1998-06-21",
+  "h": 174,
+  "b": "Genk",
+  "p": 2019,
+  "t": [
+   [
+    2019,
+    2021,
+    "Lotto–Intermarché"
+   ],
+   [
+    2022,
+    2025,
+    "Intermarché-Wanty"
+   ],
+   [
+    2026,
+    null,
+    "Alpecin–Premier Tech"
+   ]
+  ]
+ },
+ "r-robin-froidevaux": {
+  "q": "Q28819083",
+  "d": "1998-10-17",
+  "h": 182,
+  "b": "Morges",
+  "p": 2018,
+  "t": [
+   [
+    2018,
+    2020,
+    "Akros-Excelsior-Thömus"
+   ],
+   [
+    2021,
+    null,
+    "Tudor Pro Cycling Team"
+   ]
+  ]
+ },
+ "r-steffen-de-schuyteneer": {
+  "q": "Q122640082",
+  "d": "2005-02-24",
+  "b": "Geraardsbergen",
+  "p": 2025,
+  "t": [
+   [
+    2025,
+    null,
+    "Lotto–Intermarché"
+   ]
+  ]
+ },
+ "r-emmanuel-houcou": {
+  "q": "Q126010132",
+  "d": "2003-02-14",
+  "b": "Schœlcher",
+  "p": 2026,
+  "t": [
+   [
+    2026,
+    null,
+    "Pinarello-Q36.5 Pro Cycling Team"
+   ]
+  ]
+ },
+ "r-erlend-blikra": {
+  "q": "Q17057510",
+  "d": "1997-01-11",
+  "h": 186,
+  "b": "Stavanger",
+  "p": 2020,
+  "t": [
+   [
+    2020,
+    null,
+    "Uno-X Mobility"
+   ]
+  ]
+ },
+ "r-luka-mezgec": {
+  "q": "Q961199",
+  "d": "1988-06-27",
+  "h": 183,
+  "w": 72,
+  "b": "Kranj",
+  "p": 2013,
+  "t": [
+   [
+    2013,
+    2015,
+    "Team Picnic PostNL"
+   ],
+   [
+    2016,
+    2026,
+    "Jayco GreenEdge"
+   ]
+  ]
+ },
+ "r-daniel-skerl": {
+  "q": "Q113376353",
+  "d": "2003-03-21",
+  "b": "Trieste",
+  "p": 2025,
+  "t": [
+   [
+    2025,
+    null,
+    "Bahrain Victorious"
+   ]
+  ]
+ },
+ "r-axel-huens": {
+  "q": "Q117190347",
+  "d": "2001-09-05",
+  "b": "Compiègne",
+  "p": 2024,
+  "t": [
+   [
+    2024,
+    2025,
+    "Unibet Rose Rockets"
+   ],
+   [
+    2026,
+    null,
+    "Groupama–FDJ United"
+   ]
+  ]
+ },
+ "r-nicolo-parisini": {
+  "q": "Q60322880",
+  "d": "2000-04-25",
+  "h": 183,
+  "b": "Voghera",
+  "p": 2023,
+  "t": [
+   [
+    2023,
+    null,
+    "Pinarello-Q36.5 Pro Cycling Team"
+   ]
+  ]
+ },
+ "r-david-gaudu": {
+  "q": "Q21705205",
+  "d": "1996-10-10",
+  "h": 173,
+  "w": 53,
+  "b": "Landivisiau",
+  "p": 2017,
+  "t": [
+   [
+    2017,
+    null,
+    "Groupama–FDJ United"
+   ]
+  ]
+ },
+ "r-pello-bilbao": {
+  "r": [
+   47,
+   1416.3
+  ],
+  "q": "Q1067547",
+  "d": "1990-02-25",
+  "h": 169,
+  "w": 56,
+  "b": "Guernica",
+  "p": 2009,
+  "t": [
+   [
+    2009,
+    2010,
+    "Euskaltel-Euskadi"
+   ],
+   [
+    2011,
+    2011,
+    "Orbea"
+   ],
+   [
+    2011,
+    2013,
+    "Euskaltel-Euskadi"
+   ],
+   [
+    2014,
+    2016,
+    "Caja Rural-Seguros RGA"
+   ],
+   [
+    2017,
+    2019,
+    "XDS Astana"
+   ],
+   [
+    2020,
+    null,
+    "Bahrain Victorious"
+   ]
+  ]
+ },
+ "r-ivan-romeo": {
+  "r": [
+   90,
+   986.6
+  ],
+  "q": "Q111233184",
+  "d": "2003-08-16",
+  "h": 193,
+  "b": "Valladolid",
+  "p": 2022,
+  "t": [
+   [
+    2022,
+    2022,
+    "Hagens Berman Jayco"
+   ],
+   [
+    2023,
+    null,
+    "Movistar"
+   ]
+  ]
+ },
+ "r-william-junior-lecerf": {
+  "q": "Q113574354",
+  "d": "2002-10-15",
+  "h": 169,
+  "w": 54,
+  "b": "Halle",
+  "p": 2024,
+  "t": [
+   [
+    2024,
+    null,
+    "Soudal–Safety Jogger"
+   ]
+  ]
+ },
+ "r--or-e-uric": {
+  "q": "Q98960845",
+  "d": "2000-06-21",
+  "b": "Aranđelovac",
+  "p": 2025,
+  "t": [
+   [
+    2025,
+    null,
+    "Solution Tech-NIPPO Rali"
+   ]
+  ]
+ },
+ "r-max-walscheid": {
+  "q": "Q17580397",
+  "d": "1993-06-13",
+  "h": 199,
+  "w": 89,
+  "b": "Neuwied",
+  "p": 2012,
+  "t": [
+   [
+    2012,
+    2014,
+    "Stölting Service Group"
+   ],
+   [
+    2015,
+    2015,
+    "Team Lotto Kern-Haus Outlet Montabaur"
+   ],
+   [
+    2016,
+    2019,
+    "Team Picnic PostNL"
+   ],
+   [
+    2020,
+    2021,
+    "Qhubeka NextHash"
+   ],
+   [
+    2022,
+    2023,
+    "Cofidis"
+   ],
+   [
+    2024,
+    2025,
+    "Jayco GreenEdge"
+   ],
+   [
+    2026,
+    null,
+    "Lidl–Trek"
+   ]
+  ]
+ },
+ "r-daniel-mclay": {
+  "q": "Q3014440",
+  "d": "1992-01-03",
+  "h": 187,
+  "w": 72,
+  "b": "Wellington",
+  "p": 2015,
+  "t": [
+   [
+    2015,
+    2017,
+    "Arkéa-B&B Hotels"
+   ],
+   [
+    2018,
+    2019,
+    "EF Education–EasyPost"
+   ],
+   [
+    2020,
+    2024,
+    "Arkéa-B&B Hotels"
+   ],
+   [
+    2025,
+    2025,
+    "Visma–Lease a Bike"
+   ]
+  ]
+ },
+ "r-dylan-groenewegen": {
+  "r": [
+   43,
+   1534.0
+  ],
+  "q": "Q15143907",
+  "d": "1993-06-21",
+  "h": 177,
+  "w": 70,
+  "b": "Amsterdam",
+  "p": 2015,
+  "t": [
+   [
+    2015,
+    2015,
+    "Roompot-Charles"
+   ],
+   [
+    2016,
+    2021,
+    "Visma–Lease a Bike"
+   ],
+   [
+    2022,
+    2025,
+    "Jayco GreenEdge"
+   ],
+   [
+    2026,
+    null,
+    "Unibet Rose Rockets"
+   ]
+  ]
+ },
+ "r-elmar-reinders": {
+  "q": "Q18202629",
+  "d": "1992-03-14",
+  "h": 190,
+  "b": "Emmen",
+  "p": 2017,
+  "t": [
+   [
+    2017,
+    2019,
+    "Roompot-Charles"
+   ],
+   [
+    2020,
+    2022,
+    "Riwal Cycling Team"
+   ],
+   [
+    2022,
+    2025,
+    "Jayco GreenEdge"
+   ],
+   [
+    2026,
+    null,
+    "Unibet Rose Rockets"
+   ]
+  ]
+ },
+ "r-dusan-rajovic": {
+  "q": "Q28105199",
+  "d": "1997-11-19",
+  "h": 183,
+  "b": "Kraljevo",
+  "p": 2020,
+  "t": [
+   [
+    2020,
+    2021,
+    "Delko Marseille Provence"
+   ],
+   [
+    2022,
+    2022,
+    "Solution Tech-NIPPO Rali"
+   ],
+   [
+    2023,
+    2024,
+    "Bahrain Victorious"
+   ],
+   [
+    2025,
+    null,
+    "Solution Tech-NIPPO Rali"
+   ]
+  ]
+ },
+ "r-enrico-zanoncello": {
+  "q": "Q101110559",
+  "d": "1997-08-02",
+  "h": 170,
+  "b": "Isola della Scala",
+  "p": 2016,
+  "t": [
+   [
+    2016,
+    2018,
+    "MBH Bank CSB Telecom Fort"
+   ],
+   [
+    2019,
+    2020,
+    "Zalf Euromobil Fior"
+   ],
+   [
+    2021,
+    null,
+    "Bardiani CSF 7 Saber"
+   ]
+  ]
+ },
+ "r-tim-van-dijke": {
+  "q": "Q98399456",
+  "d": "2000-03-15",
+  "h": 190,
+  "b": "Goes",
+  "p": 2022,
+  "t": [
+   [
+    2022,
+    2024,
+    "Visma–Lease a Bike"
+   ],
+   [
+    2025,
+    null,
+    "Red Bull–Bora–Hansgrohe"
+   ]
+  ]
+ },
+ "r-christophe-laporte": {
+  "r": [
+   34,
+   1816.0
+  ],
+  "q": "Q16539438",
+  "d": "1992-12-11",
+  "h": 189,
+  "w": 76,
+  "b": "La Seyne-sur-Mer",
+  "p": 2014,
+  "t": [
+   [
+    2014,
+    2021,
+    "Cofidis"
+   ],
+   [
+    2022,
+    null,
+    "Visma–Lease a Bike"
+   ]
+  ]
+ },
+ "r-aime-de-gendt": {
+  "q": "Q18023297",
+  "d": "1994-06-17",
+  "h": 182,
+  "w": 75,
+  "b": "Aalst",
+  "p": 2016,
+  "t": [
+   [
+    2016,
+    2018,
+    "Team Flanders-Baloise"
+   ],
+   [
+    2019,
+    2023,
+    "Intermarché-Wanty"
+   ],
+   [
+    2024,
+    2025,
+    "Cofidis"
+   ],
+   [
+    2026,
+    null,
+    "Pinarello-Q36.5 Pro Cycling Team"
+   ]
+  ]
+ },
+ "r-brent-van-moer": {
+  "q": "Q30116870",
+  "d": "1998-01-12",
+  "h": 191,
+  "b": "Beveren",
+  "p": 2019,
+  "t": [
+   [
+    2019,
+    2019,
+    "Lotto-Groupe Wanty"
+   ],
+   [
+    2019,
+    2025,
+    "Lotto–Intermarché"
+   ],
+   [
+    2026,
+    null,
+    "Pinarello-Q36.5 Pro Cycling Team"
+   ]
+  ]
+ },
+ "r-lukas-kubis": {
+  "r": [
+   75,
+   1074.0
+  ],
+  "q": "Q68094030",
+  "d": "2000-01-31",
+  "h": 175,
+  "b": "Zvolen",
+  "p": 2024,
+  "t": [
+   [
+    2024,
+    2024,
+    "Kasper crypto4me"
+   ],
+   [
+    2025,
+    null,
+    "Unibet Rose Rockets"
+   ]
+  ]
+ },
+ "r-piet-allegaert": {
+  "q": "Q18565737",
+  "d": "1995-01-20",
+  "h": 181,
+  "w": 70,
+  "b": "Moorslede",
+  "p": 2017,
+  "t": [
+   [
+    2017,
+    2019,
+    "Team Flanders-Baloise"
+   ],
+   [
+    2020,
+    null,
+    "Cofidis"
+   ]
+  ]
+ },
+ "r-vincenzo-albanese": {
+  "q": "Q23851295",
+  "d": "1996-11-12",
+  "h": 175,
+  "w": 70,
+  "b": "Oliveto Citra",
+  "p": 2017,
+  "t": [
+   [
+    2017,
+    2020,
+    "Bardiani CSF 7 Saber"
+   ],
+   [
+    2021,
+    2023,
+    "Team Polti VisitMalta"
+   ],
+   [
+    2024,
+    2024,
+    "Arkéa-B&B Hotels"
+   ],
+   [
+    2025,
+    null,
+    "EF Education–EasyPost"
+   ]
+  ]
+ },
+ "r-marijn-van-den-berg": {
+  "q": "Q64032838",
+  "d": "1999-07-19",
+  "h": 183,
+  "b": "De Meern",
+  "p": 2022,
+  "t": [
+   [
+    2022,
+    null,
+    "EF Education–EasyPost"
+   ]
+  ]
+ },
+ "r-alex-aranburu": {
+  "r": [
+   41,
+   1611.0
+  ],
+  "q": "Q22661686",
+  "d": "1995-09-19",
+  "h": 178,
+  "b": "Ezkio-Itsaso",
+  "p": 2016,
+  "t": [
+   [
+    2016,
+    2016,
+    "Euskadi Basque Country-Murias"
+   ],
+   [
+    2017,
+    2019,
+    "Caja Rural-Seguros RGA"
+   ],
+   [
+    2020,
+    2021,
+    "XDS Astana"
+   ],
+   [
+    2022,
+    2024,
+    "Movistar"
+   ],
+   [
+    2025,
+    null,
+    "Cofidis"
+   ]
+  ]
+ },
+ "r-pau-marti": {
+  "q": "Q117304146",
+  "d": "2004-11-24",
+  "b": "Moixent",
+  "p": 2026,
+  "t": [
+   [
+    2026,
+    null,
+    "NSN Cycling Team"
+   ]
+  ]
+ },
+ "r-ion-izagirre": {
+  "r": [
+   45,
+   1470.3
+  ],
+  "q": "Q459475",
+  "d": "1989-02-04",
+  "h": 173,
+  "w": 60,
+  "b": "Ormaiztegi",
+  "p": 2011,
+  "t": [
+   [
+    2011,
+    2013,
+    "Euskaltel-Euskadi"
+   ],
+   [
+    2014,
+    2016,
+    "Movistar"
+   ],
+   [
+    2017,
+    2018,
+    "Bahrain Victorious"
+   ],
+   [
+    2019,
+    2021,
+    "XDS Astana"
+   ],
+   [
+    2022,
+    2026,
+    "Cofidis"
+   ]
+  ]
+ },
+ "r-marc-hirschi": {
+  "q": "Q26883544",
+  "d": "1998-08-24",
+  "h": 173,
+  "w": 57,
+  "b": "Bern",
+  "p": 2019,
+  "t": [
+   [
+    2019,
+    2020,
+    "Team Picnic PostNL"
+   ],
+   [
+    2021,
+    2024,
+    "UAE Team Emirates XRG"
+   ],
+   [
+    2025,
+    null,
+    "Tudor Pro Cycling Team"
+   ]
+  ]
+ },
+ "r-felix-gro-schartner": {
+  "q": "Q1403486",
+  "d": "1993-12-23",
+  "h": 184,
+  "w": 64,
+  "b": "Wels",
+  "p": 2016,
+  "t": [
+   [
+    2016,
+    2017,
+    "CCC Development Team"
+   ],
+   [
+    2018,
+    2022,
+    "Red Bull–Bora–Hansgrohe"
+   ],
+   [
+    2023,
+    null,
+    "UAE Team Emirates XRG"
+   ]
+  ]
+ },
+ "r-rui-costa": {
+  "q": "Q363962",
+  "d": "1986-10-05",
+  "h": 182,
+  "w": 67,
+  "b": "Póvoa de Varzim",
+  "p": 2007,
+  "t": [
+   [
+    2007,
+    2008,
+    "S.L. Benfica (cycling)"
+   ],
+   [
+    2009,
+    2013,
+    "Movistar"
+   ],
+   [
+    2014,
+    2022,
+    "UAE Team Emirates XRG"
+   ],
+   [
+    2023,
+    2023,
+    "Intermarché-Wanty"
+   ],
+   [
+    2024,
+    2025,
+    "EF Education–EasyPost"
+   ]
+  ]
+ },
+ "r-quinten-hermans": {
+  "r": [
+   86,
+   1010.5
+  ],
+  "q": "Q22304741",
+  "d": "1995-07-29",
+  "h": 174,
+  "b": "Turnhout",
+  "p": 2020,
+  "t": [
+   [
+    2020,
+    2022,
+    "Intermarché-Wanty"
+   ],
+   [
+    2023,
+    2025,
+    "Alpecin–Premier Tech"
+   ],
+   [
+    2026,
+    null,
+    "Pinarello-Q36.5 Pro Cycling Team"
+   ]
+  ]
+ },
+ "r-julian-alaphilippe": {
+  "q": "Q3189071",
+  "d": "1992-06-11",
+  "h": 173,
+  "w": 62,
+  "b": "Saint-Amand-Montrond",
+  "p": 2014,
+  "t": [
+   [
+    2014,
+    2024,
+    "Soudal–Safety Jogger"
+   ],
+   [
+    2025,
+    2026,
+    "Tudor Pro Cycling Team"
+   ]
+  ]
+ },
+ "r-lorenzo-rota": {
+  "q": "Q18201815",
+  "d": "1995-05-23",
+  "h": 172,
+  "w": 59,
+  "b": "Bergamo",
+  "p": 2016,
+  "t": [
+   [
+    2016,
+    2019,
+    "Bardiani CSF 7 Saber"
+   ],
+   [
+    2020,
+    2020,
+    "Vini Zabù"
+   ],
+   [
+    2021,
+    2025,
+    "Intermarché-Wanty"
+   ],
+   [
+    2026,
+    null,
+    "Lotto–Intermarché"
+   ]
+  ]
+ },
+ "r-felix-engelhardt": {
+  "q": "Q65555336",
+  "d": "2000-08-19",
+  "b": "Ulm",
+  "p": 2023,
+  "t": [
+   [
+    2023,
+    null,
+    "Jayco GreenEdge"
+   ]
+  ]
+ },
+ "r-patrick-gamper": {
+  "q": "Q22808368",
+  "d": "1997-02-18",
+  "h": 192,
+  "w": 81,
+  "b": "Münster",
+  "p": 2018,
+  "t": [
+   [
+    2018,
+    2019,
+    "Team Polti VisitMalta"
+   ],
+   [
+    2020,
+    2024,
+    "Red Bull–Bora–Hansgrohe"
+   ],
+   [
+    2025,
+    null,
+    "Jayco GreenEdge"
+   ]
+  ]
+ },
+ "r-andrea-vendrame": {
+  "r": [
+   83,
+   1037.0
+  ],
+  "q": "Q26912695",
+  "d": "1994-07-20",
+  "h": 168,
+  "w": 67,
+  "b": "Conegliano",
+  "p": 2013,
+  "t": [
+   [
+    2013,
+    2014,
+    "Akros-Excelsior-Thömus"
+   ],
+   [
+    2015,
+    2016,
+    "Zalf Euromobil Fior"
+   ],
+   [
+    2017,
+    2019,
+    "GW Erco Sportfitness"
+   ],
+   [
+    2020,
+    2025,
+    "Decathlon CMA CGM"
+   ],
+   [
+    2026,
+    null,
+    "Jayco GreenEdge"
+   ]
+  ]
+ },
+ "r-victor-langellotti": {
+  "q": "Q30729071",
+  "d": "1995-06-07",
+  "h": 177,
+  "b": "Commune of Monaco",
+  "p": 2018,
+  "t": [
+   [
+    2018,
+    2024,
+    "Burgos-Burpellet-BH"
+   ],
+   [
+    2025,
+    2026,
+    "Netcompany INEOS"
+   ],
+   [
+    2026,
+    null,
+    "XDS Astana"
+   ]
+  ]
+ },
+ "r-urko-berrade": {
+  "q": "Q41671283",
+  "d": "1997-11-28",
+  "h": 184,
+  "b": "Pamplona",
+  "p": 2019,
+  "t": [
+   [
+    2019,
+    2019,
+    "Euskadi Basque Country-Murias"
+   ],
+   [
+    2020,
+    2026,
+    "Equipo Kern Pharma"
+   ],
+   [
+    2027,
+    null,
+    "XDS Astana"
+   ]
+  ]
+ },
+ "r-henok-mulubrhan": {
+  "q": "Q47403643",
+  "d": "1999-11-11",
+  "h": 176,
+  "b": "Asmara",
+  "p": 2022,
+  "t": [
+   [
+    2022,
+    2022,
+    "Bike Aid"
+   ],
+   [
+    2022,
+    2023,
+    "Bardiani CSF 7 Saber"
+   ],
+   [
+    2024,
+    null,
+    "XDS Astana"
+   ]
+  ]
+ },
+ "r-anton-kuzmin": {
+  "q": "Q24262499",
+  "d": "1996-11-20",
+  "h": 186,
+  "b": "Taldykorgan",
+  "p": 2020,
+  "t": [
+   [
+    2020,
+    2021,
+    "Gazprom–RusVelo"
+   ],
+   [
+    2022,
+    2023,
+    "Almaty Continental Team"
+   ],
+   [
+    2024,
+    null,
+    "XDS Astana"
+   ]
+  ]
+ },
+ "r-nikiforos-arvanitou": {
+  "q": "Q113563535",
+  "d": "2003-01-13",
+  "b": "Athens",
+  "t": [
+   [
+    2022,
+    2022,
+    "Guerciotti–Kiwi Atlantico"
+   ],
+   [
+    2023,
+    2023,
+    "Monzon-Incolor-Gub"
+   ],
+   [
+    2024,
+    2025,
+    "Novapor Speedbike"
+   ],
+   [
+    2025,
+    2026,
+    "Team United Shipping"
+   ],
+   [
+    2027,
+    null,
+    "XDS Astana"
+   ]
+  ]
+ },
+ "r-chris-harper": {
+  "q": "Q22938795",
+  "d": "1994-11-23",
+  "h": 185,
+  "b": "Thursday Island",
+  "p": 2020,
+  "t": [
+   [
+    2020,
+    2022,
+    "Visma–Lease a Bike"
+   ],
+   [
+    2023,
+    2025,
+    "Jayco GreenEdge"
+   ],
+   [
+    2026,
+    null,
+    "Pinarello-Q36.5 Pro Cycling Team"
+   ]
+  ]
+ },
+ "r-matteo-trentin": {
+  "q": "Q971841",
+  "d": "1989-08-02",
+  "h": 179,
+  "w": 74,
+  "b": "Borgo Valsugana",
+  "p": 2010,
+  "t": [
+   [
+    2010,
+    2010,
+    "Akros-Excelsior-Thömus"
+   ],
+   [
+    2011,
+    2017,
+    "Soudal–Safety Jogger"
+   ],
+   [
+    2018,
+    2019,
+    "Jayco GreenEdge"
+   ],
+   [
+    2020,
+    2020,
+    "CCC Team"
+   ],
+   [
+    2021,
+    2023,
+    "UAE Team Emirates XRG"
+   ],
+   [
+    2024,
+    null,
+    "Tudor Pro Cycling Team"
+   ]
+  ]
+ },
+ "r-fred-wright": {
+  "q": "Q50825364",
+  "d": "1999-06-13",
+  "h": 184,
+  "b": "London",
+  "p": 2020,
+  "t": [
+   [
+    2020,
+    2025,
+    "Bahrain Victorious"
+   ],
+   [
+    2026,
+    null,
+    "Pinarello-Q36.5 Pro Cycling Team"
+   ]
+  ]
+ },
+ "r-gianni-vermeersch": {
+  "q": "Q16639072",
+  "d": "1992-11-19",
+  "h": 173,
+  "b": "Roeselare",
+  "p": 2011,
+  "t": [
+   [
+    2011,
+    2013,
+    "Alpecin–Premier Tech"
+   ],
+   [
+    2013,
+    2016,
+    "Pauwels Sauzen-Altez Industriebouw"
+   ],
+   [
+    2016,
+    2016,
+    "Vérandas Willems–Crelan"
+   ],
+   [
+    2017,
+    2025,
+    "Alpecin–Premier Tech"
+   ],
+   [
+    2026,
+    null,
+    "Red Bull–Bora–Hansgrohe"
+   ]
+  ]
+ },
+ "r-ben-healy": {
+  "q": "Q66639018",
+  "d": "2000-09-11",
+  "h": 175,
+  "b": "Kingswinford",
+  "p": 2022,
+  "t": [
+   [
+    2022,
+    null,
+    "EF Education–EasyPost"
+   ]
+  ]
+ },
+ "r-roger-adria": {
+  "q": "Q55538254",
+  "d": "1998-04-18",
+  "h": 179,
+  "b": "Barcelona",
+  "p": 2020,
+  "t": [
+   [
+    2020,
+    2023,
+    "Equipo Kern Pharma"
+   ],
+   [
+    2024,
+    2025,
+    "Red Bull–Bora–Hansgrohe"
+   ],
+   [
+    2026,
+    null,
+    "Movistar"
+   ]
+  ]
+ },
+ "r-tiesj-benoot": {
+  "q": "Q17473716",
+  "d": "1994-03-11",
+  "h": 190,
+  "w": 72,
+  "b": "Ghent",
+  "p": 2015,
+  "t": [
+   [
+    2015,
+    2019,
+    "Lotto–Intermarché"
+   ],
+   [
+    2020,
+    2021,
+    "Team Picnic PostNL"
+   ],
+   [
+    2022,
+    2025,
+    "Visma–Lease a Bike"
+   ],
+   [
+    2026,
+    null,
+    "Decathlon CMA CGM"
+   ]
+  ]
+ },
+ "r-ivan-garcia-cortina": {
+  "q": "Q19841288",
+  "d": "1995-11-20",
+  "h": 183,
+  "b": "Gijón",
+  "p": 2014,
+  "t": [
+   [
+    2014,
+    2014,
+    "Euskaltel-Euskadi"
+   ],
+   [
+    2015,
+    2016,
+    "Klein Constantia"
+   ],
+   [
+    2017,
+    2020,
+    "Bahrain Victorious"
+   ],
+   [
+    2021,
+    2026,
+    "Movistar"
+   ],
+   [
+    2027,
+    null,
+    "Alpecin–Premier Tech"
+   ]
+  ]
+ },
+ "r-davide-ballerini": {
+  "q": "Q17496883",
+  "d": "1994-09-21",
+  "h": 183,
+  "b": "Cantù",
+  "p": 2017,
+  "t": [
+   [
+    2017,
+    2018,
+    "GW Erco Sportfitness"
+   ],
+   [
+    2019,
+    2019,
+    "XDS Astana"
+   ],
+   [
+    2020,
+    2023,
+    "Soudal–Safety Jogger"
+   ],
+   [
+    2024,
+    null,
+    "XDS Astana"
+   ]
+  ]
+ },
+ "r-mick-van-dijke": {
+  "q": "Q98295541",
+  "d": "2000-03-15",
+  "h": 190,
+  "b": "Goes",
+  "p": 2021,
+  "t": [
+   [
+    2021,
+    2024,
+    "Visma–Lease a Bike"
+   ],
+   [
+    2025,
+    null,
+    "Red Bull–Bora–Hansgrohe"
+   ]
+  ]
+ },
+ "r-nils-politt": {
+  "q": "Q1742901",
+  "d": "1994-03-06",
+  "h": 192,
+  "w": 80,
+  "b": "Cologne",
+  "p": 2013,
+  "t": [
+   [
+    2013,
+    2015,
+    "Stölting Service Group"
+   ],
+   [
+    2016,
+    2019,
+    "Katusha-Alpecin"
+   ],
+   [
+    2020,
+    2020,
+    "NSN Cycling Team"
+   ],
+   [
+    2021,
+    2023,
+    "Red Bull–Bora–Hansgrohe"
+   ],
+   [
+    2024,
+    null,
+    "UAE Team Emirates XRG"
+   ]
+  ]
+ },
+ "r-mike-teunissen": {
+  "r": [
+   91,
+   983.9
+  ],
+  "q": "Q923744",
+  "d": "1992-08-25",
+  "h": 184,
+  "w": 73,
+  "b": "Ysselsteyn",
+  "p": 2015,
+  "t": [
+   [
+    2015,
+    2016,
+    "Visma–Lease a Bike"
+   ],
+   [
+    2017,
+    2018,
+    "Team Picnic PostNL"
+   ],
+   [
+    2019,
+    2022,
+    "Visma–Lease a Bike"
+   ],
+   [
+    2023,
+    2024,
+    "Intermarché-Wanty"
+   ],
+   [
+    2025,
+    null,
+    "XDS Astana"
+   ]
+  ]
+ },
+ "r-jonas-rutsch": {
+  "q": "Q28856768",
+  "d": "1998-01-24",
+  "h": 197,
+  "w": 82,
+  "b": "Erbach",
+  "p": 2020,
+  "t": [
+   [
+    2020,
+    2024,
+    "EF Education–EasyPost"
+   ],
+   [
+    2025,
+    2025,
+    "Intermarché-Wanty"
+   ],
+   [
+    2026,
+    null,
+    "Lotto–Intermarché"
+   ]
+  ]
+ },
+ "r-markus-hoelgaard": {
+  "q": "Q16663153",
+  "d": "1994-10-04",
+  "h": 187,
+  "b": "Ålgård",
+  "p": 2019,
+  "t": [
+   [
+    2019,
+    2021,
+    "Uno-X Mobility"
+   ],
+   [
+    2022,
+    2023,
+    "Lidl–Trek"
+   ],
+   [
+    2024,
+    null,
+    "Uno-X Mobility"
+   ]
+  ]
+ },
+ "r-laurenz-rex": {
+  "q": "Q51289657",
+  "d": "1999-12-15",
+  "h": 193,
+  "b": "Marburg",
+  "p": 2021,
+  "t": [
+   [
+    2021,
+    2022,
+    "Wagner Bazin WB"
+   ],
+   [
+    2023,
+    2025,
+    "Intermarché-Wanty"
+   ],
+   [
+    2026,
+    null,
+    "Soudal–Safety Jogger"
+   ]
+  ]
+ },
+ "r-emiel-verstrynge": {
+  "q": "Q105163127",
+  "d": "2002-02-04",
+  "h": 189,
+  "b": "Eeklo",
+  "p": 2025,
+  "t": [
+   [
+    2025,
+    null,
+    "Alpecin–Premier Tech"
+   ]
+  ]
+ },
+ "r-egan-bernal": {
+  "r": [
+   71,
+   1158.8
+  ],
+  "q": "Q21936667",
+  "d": "1997-01-13",
+  "h": 175,
+  "w": 60,
+  "b": "Zipaquirá",
+  "p": 2016,
+  "t": [
+   [
+    2016,
+    2017,
+    "GW Erco Sportfitness"
+   ],
+   [
+    2018,
+    null,
+    "Netcompany INEOS"
+   ]
+  ]
+ },
+ "r-christian-scaroni": {
+  "r": [
+   11,
+   3062.0
+  ],
+  "q": "Q36471684",
+  "d": "1997-10-16",
+  "h": 175,
+  "b": "Brescia",
+  "p": 2020,
+  "t": [
+   [
+    2020,
+    2022,
+    "Gazprom–RusVelo"
+   ],
+   [
+    2022,
+    null,
+    "XDS Astana"
+   ]
+  ]
+ },
+ "r-thibau-nys": {
+  "q": "Q81760753",
+  "d": "2002-11-12",
+  "h": 176,
+  "b": "Bonheiden",
+  "p": 2023,
+  "t": [
+   [
+    2023,
+    null,
+    "Lidl–Trek"
+   ]
+  ]
+ },
+ "r-axel-laurance": {
+  "q": "Q107137242",
+  "d": "2001-04-13",
+  "h": 179,
+  "b": "Calan",
+  "p": 2022,
+  "t": [
+   [
+    2022,
+    2022,
+    "B&B Hotels p/b KTM"
+   ],
+   [
+    2023,
+    2023,
+    "Alpecin-Premier Tech Development Team"
+   ],
+   [
+    2024,
+    2024,
+    "Alpecin–Premier Tech"
+   ],
+   [
+    2025,
+    null,
+    "Netcompany INEOS"
+   ]
+  ]
+ },
+ "r-mathys-rondel": {
+  "r": [
+   70,
+   1228.1
+  ],
+  "q": "Q116502516",
+  "d": "2003-09-23",
+  "b": "Le Mans",
+  "p": 2024,
+  "t": [
+   [
+    2024,
+    null,
+    "Tudor Pro Cycling Team"
+   ]
+  ]
+ },
+ "r-cian-uijtdebroeks": {
+  "q": "Q104213439",
+  "d": "2003-02-28",
+  "h": 185,
+  "w": 68,
+  "b": "Abolens",
+  "p": 2022,
+  "t": [
+   [
+    2022,
+    2023,
+    "Red Bull–Bora–Hansgrohe"
+   ],
+   [
+    2024,
+    2025,
+    "Visma–Lease a Bike"
+   ],
+   [
+    2026,
+    null,
+    "Movistar"
+   ]
+  ]
+ },
+ "r-benoit-cosnefroy": {
+  "r": [
+   23,
+   2355.3
+  ],
+  "q": "Q21705200",
+  "d": "1995-10-17",
+  "h": 176,
+  "w": 64,
+  "b": "Cherbourg",
+  "p": 2017,
+  "t": [
+   [
+    2017,
+    2017,
+    "Decathlon CMA CGM Development Team"
+   ],
+   [
+    2017,
+    2025,
+    "Decathlon CMA CGM"
+   ],
+   [
+    2026,
+    null,
+    "UAE Team Emirates XRG"
+   ]
+  ]
+ },
+ "r-mauri-vansevenant": {
+  "q": "Q66604871",
+  "d": "1999-06-01",
+  "h": 175,
+  "b": "Ostend",
+  "p": 2020,
+  "t": [
+   [
+    2020,
+    2026,
+    "Soudal–Safety Jogger"
+   ],
+   [
+    2027,
+    null,
+    "Lotto–Intermarché"
+   ]
+  ]
+ },
+ "r-ewen-costiou": {
+  "q": "Q108713273",
+  "d": "2002-11-10",
+  "b": "Brest",
+  "p": 2023,
+  "t": [
+   [
+    2023,
+    2025,
+    "Arkéa-B&B Hotels"
+   ],
+   [
+    2026,
+    null,
+    "Groupama–FDJ United"
+   ]
+  ]
+ },
+ "r-louis-barre": {
+  "r": [
+   100,
+   925.0
+  ],
+  "q": "Q108505408",
+  "d": "2000-04-06",
+  "h": 184,
+  "b": "Nantes",
+  "p": 2023,
+  "t": [
+   [
+    2023,
+    2024,
+    "Arkéa-B&B Hotels"
+   ],
+   [
+    2025,
+    2025,
+    "Intermarché-Wanty"
+   ],
+   [
+    2026,
+    null,
+    "Visma–Lease a Bike"
+   ]
+  ]
+ },
+ "r-ben-tulett": {
+  "r": [
+   63,
+   1283.6
+  ],
+  "q": "Q66692105",
+  "d": "2001-08-26",
+  "h": 169,
+  "b": "Sevenoaks",
+  "p": 2020,
+  "t": [
+   [
+    2020,
+    2021,
+    "Alpecin–Premier Tech"
+   ],
+   [
+    2022,
+    2023,
+    "Netcompany INEOS"
+   ],
+   [
+    2024,
+    null,
+    "Visma–Lease a Bike"
+   ]
+  ]
+ },
+ "r-per-strand-hagenes": {
+  "q": "Q107400489",
+  "d": "2003-07-10",
+  "h": 186,
+  "b": "Sandnes Municipality",
+  "p": 2024,
+  "t": [
+   [
+    2024,
+    null,
+    "Visma–Lease a Bike"
+   ]
+  ]
+ },
+ "r-stan-dewulf": {
+  "q": "Q29082792",
+  "d": "1997-12-20",
+  "h": 174,
+  "b": "Stavele",
+  "p": 2019,
+  "t": [
+   [
+    2019,
+    2020,
+    "Lotto–Intermarché"
+   ],
+   [
+    2021,
+    2026,
+    "Decathlon CMA CGM"
+   ],
+   [
+    2027,
+    null,
+    "Lotto–Intermarché"
+   ]
+  ]
+ },
+ "r-jonas-abrahamsen": {
+  "q": "Q23013999",
+  "d": "1995-09-20",
+  "h": 183,
+  "b": "Skien",
+  "p": 2017,
+  "t": [
+   [
+    2017,
+    null,
+    "Uno-X Mobility"
+   ]
+  ]
+ },
+ "r-casper-pedersen": {
+  "q": "Q20109709",
+  "d": "1996-03-15",
+  "h": 186,
+  "w": 74,
+  "b": "Copenhagen",
+  "p": 2015,
+  "t": [
+   [
+    2015,
+    2016,
+    "Riwal Cycling Team"
+   ],
+   [
+    2017,
+    2017,
+    "Giant-Castelli"
+   ],
+   [
+    2018,
+    2018,
+    "Aqua Blue Sport"
+   ],
+   [
+    2019,
+    2022,
+    "Team Picnic PostNL"
+   ],
+   [
+    2023,
+    2026,
+    "Soudal–Safety Jogger"
+   ],
+   [
+    2027,
+    null,
+    "Uno-X Mobility"
+   ]
+  ]
+ },
+ "r-robert-donaldson": {
+  "q": "Q110975545",
+  "d": "2002-04-08",
+  "b": "Manchester",
+  "p": 2025,
+  "t": [
+   [
+    2025,
+    null,
+    "Jayco GreenEdge"
+   ]
+  ]
+ },
+ "r-alexander-kristoff": {
+  "q": "Q352080",
+  "d": "1987-07-05",
+  "h": 181,
+  "w": 78,
+  "b": "Stavanger",
+  "p": 2006,
+  "t": [
+   [
+    2006,
+    2006,
+    "Cult Energy"
+   ],
+   [
+    2007,
+    2009,
+    "Joker Fuel of Norway"
+   ],
+   [
+    2010,
+    2011,
+    "CCC Team"
+   ],
+   [
+    2012,
+    2017,
+    "Katusha-Alpecin"
+   ],
+   [
+    2018,
+    2021,
+    "UAE Team Emirates XRG"
+   ],
+   [
+    2022,
+    2022,
+    "Intermarché-Wanty"
+   ],
+   [
+    2023,
+    2025,
+    "Uno-X Mobility"
+   ]
+  ]
+ },
+ "r-jenno-berckmoes": {
+  "r": [
+   35,
+   1761.0
+  ],
+  "q": "Q107585334",
+  "d": "2001-02-04",
+  "h": 177,
+  "b": "Ghent",
+  "p": 2022,
+  "t": [
+   [
+    2022,
+    2023,
+    "Team Flanders-Baloise"
+   ],
+   [
+    2024,
+    null,
+    "Lotto–Intermarché"
+   ]
+  ]
+ },
+ "r-orluis-aular": {
+  "q": "Q22283121",
+  "d": "1996-11-05",
+  "h": 176,
+  "b": "Nirgua",
+  "p": 2020,
+  "t": [
+   [
+    2020,
+    2024,
+    "Caja Rural-Seguros RGA"
+   ],
+   [
+    2025,
+    null,
+    "Movistar"
+   ]
+  ]
+ },
+ "r-vito-braet": {
+  "q": "Q108300042",
+  "d": "2000-11-02",
+  "h": 184,
+  "b": "Torhout",
+  "p": 2022,
+  "t": [
+   [
+    2022,
+    2023,
+    "Team Flanders-Baloise"
+   ],
+   [
+    2024,
+    2025,
+    "Intermarché-Wanty"
+   ],
+   [
+    2026,
+    null,
+    "Lotto–Intermarché"
+   ]
+  ]
+ },
+ "r-tibor-del-grosso": {
+  "q": "Q112803957",
+  "d": "2003-07-27",
+  "b": "Eelde",
+  "p": 2025,
+  "t": [
+   [
+    2025,
+    null,
+    "Alpecin–Premier Tech"
+   ]
+  ]
+ },
+ "r-dries-de-bondt": {
+  "q": "Q22574131",
+  "d": "1991-07-04",
+  "h": 184,
+  "b": "Bornem",
+  "p": 2017,
+  "t": [
+   [
+    2017,
+    2018,
+    "Verandas Willems-Crelan"
+   ],
+   [
+    2019,
+    2023,
+    "Alpecin–Premier Tech"
+   ],
+   [
+    2024,
+    2025,
+    "Decathlon CMA CGM"
+   ],
+   [
+    2026,
+    null,
+    "Jayco GreenEdge"
+   ]
+  ]
+ },
+ "r-arjen-livyns": {
+  "q": "Q26461227",
+  "d": "1994-09-01",
+  "h": 170,
+  "b": "Waregem",
+  "p": 2018,
+  "t": [
+   [
+    2018,
+    2018,
+    "Verandas Willems-Crelan"
+   ],
+   [
+    2019,
+    2019,
+    "Roompot-Charles"
+   ],
+   [
+    2020,
+    2022,
+    "Wagner Bazin WB"
+   ],
+   [
+    2023,
+    2025,
+    "Lotto–Intermarché"
+   ],
+   [
+    2026,
+    null,
+    "XDS Astana"
+   ]
+  ]
+ },
+ "r-alec-segaert": {
+  "q": "Q108458135",
+  "d": "2003-01-16",
+  "h": 188,
+  "w": 79,
+  "b": "Roeselare",
+  "p": 2023,
+  "t": [
+   [
+    2023,
+    2025,
+    "Lotto–Intermarché"
+   ],
+   [
+    2026,
+    null,
+    "Bahrain Victorious"
+   ]
+  ]
+ },
+ "r-gal-glivar": {
+  "q": "Q105946298",
+  "d": "2002-05-01",
+  "h": 171,
+  "b": "Novo Mesto",
+  "p": 2025,
+  "t": [
+   [
+    2025,
+    null,
+    "Alpecin–Premier Tech"
+   ]
+  ]
+ },
+ "r-francesco-busatto": {
+  "q": "Q111085741",
+  "d": "2002-11-01",
+  "h": 172,
+  "b": "Bassano del Grappa",
+  "p": 2024,
+  "t": [
+   [
+    2024,
+    2025,
+    "Intermarché-Wanty"
+   ],
+   [
+    2026,
+    null,
+    "Alpecin–Premier Tech"
+   ]
+  ]
+ },
+ "r-juan-sebastian-molano": {
+  "q": "Q18402398",
+  "d": "1994-11-04",
+  "h": 180,
+  "w": 72,
+  "b": "Paipa",
+  "p": 2015,
+  "t": [
+   [
+    2015,
+    2015,
+    "Colombia"
+   ],
+   [
+    2016,
+    2018,
+    "Manzana Postobón Team"
+   ],
+   [
+    2019,
+    2026,
+    "UAE Team Emirates XRG"
+   ],
+   [
+    2027,
+    null,
+    "Lotto–Intermarché"
+   ]
+  ]
+ },
+ "r-stanis-aw-anio-kowski": {
+  "q": "Q21994776",
+  "d": "1997-01-20",
+  "h": 181,
+  "b": "Warsaw",
+  "p": 2016,
+  "t": [
+   [
+    2016,
+    2016,
+    "ActiveJet"
+   ],
+   [
+    2017,
+    2018,
+    "Mazowsze Serce Polski"
+   ],
+   [
+    2019,
+    2020,
+    "CCC Development Team"
+   ],
+   [
+    2021,
+    2022,
+    "Wagner Bazin WB"
+   ],
+   [
+    2023,
+    2023,
+    "Human Powered Health"
+   ],
+   [
+    2024,
+    null,
+    "Cofidis"
+   ]
+  ]
+ },
+ "r-georg-zimmermann": {
+  "q": "Q22806865",
+  "d": "1997-10-11",
+  "h": 181,
+  "b": "Augsburg",
+  "p": 2020,
+  "t": [
+   [
+    2020,
+    2020,
+    "CCC Team"
+   ],
+   [
+    2021,
+    2025,
+    "Intermarché-Wanty"
+   ],
+   [
+    2026,
+    2026,
+    "Lotto–Intermarché"
+   ],
+   [
+    2027,
+    null,
+    "Lidl–Trek"
+   ]
+  ]
+ },
+ "r-simone-gualdi": {
+  "q": "Q124392756",
+  "d": "2005-04-16",
+  "b": "Alzano Lombardo",
+  "p": 2026,
+  "t": [
+   [
+    2026,
+    null,
+    "Lotto–Intermarché"
+   ]
+  ]
+ },
+ "r-florian-stork": {
+  "q": "Q27918496",
+  "d": "1997-04-27",
+  "h": 185,
+  "b": "Bünde",
+  "p": 2019,
+  "t": [
+   [
+    2019,
+    2023,
+    "Team Picnic PostNL"
+   ],
+   [
+    2024,
+    null,
+    "Tudor Pro Cycling Team"
+   ]
+  ]
+ },
+ "r-adria-pericas": {
+  "q": "Q131926375",
+  "d": "2006-05-26",
+  "b": "Tona",
+  "p": 2026,
+  "t": [
+   [
+    2026,
+    null,
+    "UAE Team Emirates XRG"
+   ]
+  ]
+ },
+ "r-jon-barrenetxea": {
+  "q": "Q101555569",
+  "d": "2000-04-20",
+  "h": 188,
+  "b": "Gamiz-Fika",
+  "p": 2021,
+  "t": [
+   [
+    2021,
+    2023,
+    "Caja Rural-Seguros RGA"
+   ],
+   [
+    2024,
+    null,
+    "Movistar"
+   ]
+  ]
+ },
+ "r-frederik-wandahl": {
+  "q": "Q45995914",
+  "d": "2001-05-09",
+  "h": 178,
+  "b": "Stockholm",
+  "p": 2021,
+  "t": [
+   [
+    2021,
+    null,
+    "Red Bull–Bora–Hansgrohe"
+   ]
+  ]
+ },
+ "r-stefano-oldani": {
+  "q": "Q42937409",
+  "d": "1998-01-10",
+  "h": 178,
+  "w": 62,
+  "b": "Milan",
+  "p": 2017,
+  "t": [
+   [
+    2017,
+    2018,
+    "MBH Bank CSB Telecom Fort"
+   ],
+   [
+    2019,
+    2019,
+    "Team Polti VisitMalta"
+   ],
+   [
+    2020,
+    2021,
+    "Lotto–Intermarché"
+   ],
+   [
+    2022,
+    2023,
+    "Alpecin–Premier Tech"
+   ],
+   [
+    2024,
+    2025,
+    "Cofidis"
+   ],
+   [
+    2026,
+    null,
+    "Caja Rural-Seguros RGA"
+   ]
+  ]
+ },
+ "r-nico-denz": {
+  "q": "Q18611148",
+  "d": "1994-02-15",
+  "h": 183,
+  "w": 71,
+  "b": "Waldshut-Tiengen",
+  "p": 2016,
+  "t": [
+   [
+    2016,
+    2019,
+    "Decathlon CMA CGM"
+   ],
+   [
+    2020,
+    2022,
+    "Team Picnic PostNL"
+   ],
+   [
+    2023,
+    null,
+    "Red Bull–Bora–Hansgrohe"
+   ]
+  ]
+ },
+ "r-warren-barguil": {
+  "q": "Q3509840",
+  "d": "1991-10-28",
+  "h": 183,
+  "w": 60,
+  "b": "Hennebont",
+  "p": 2013,
+  "t": [
+   [
+    2013,
+    2017,
+    "Team Picnic PostNL"
+   ],
+   [
+    2018,
+    2023,
+    "Arkéa-B&B Hotels"
+   ],
+   [
+    2024,
+    null,
+    "Team Picnic PostNL"
+   ]
+  ]
+ },
+ "r-tord-gudmestad": {
+  "q": "Q98716203",
+  "d": "2001-05-08",
+  "b": "Nærbø",
+  "p": 2022,
+  "t": [
+   [
+    2022,
+    2024,
+    "Uno-X Mobility"
+   ],
+   [
+    2025,
+    null,
+    "Decathlon CMA CGM"
+   ]
+  ]
+ },
+ "r-frits-biesterbos": {
+  "q": "Q132795825",
+  "d": "2002-02-14",
+  "b": "Apeldoorn",
+  "p": 2026,
+  "t": [
+   [
+    2026,
+    null,
+    "Team Picnic PostNL"
+   ]
+  ]
+ },
+ "r-jason-tesson": {
+  "q": "Q98690982",
+  "d": "1998-01-09",
+  "h": 166,
+  "b": "Angers",
+  "p": 2021,
+  "t": [
+   [
+    2021,
+    2022,
+    "Saint Michel-Preference Home-Auber93"
+   ],
+   [
+    2023,
+    null,
+    "TotalEnergies"
+   ]
+  ]
+ },
+ "r-s-ren-kragh-andersen": {
+  "q": "Q3511555",
+  "d": "1994-08-10",
+  "h": 178,
+  "w": 73,
+  "b": "Strib",
+  "p": 2016,
+  "t": [
+   [
+    2016,
+    2022,
+    "Team Picnic PostNL"
+   ],
+   [
+    2023,
+    2024,
+    "Alpecin–Premier Tech"
+   ],
+   [
+    2025,
+    null,
+    "Lidl–Trek"
+   ]
+  ]
+ },
+ "r-arnaud-demare": {
+  "q": "Q552724",
+  "d": "1991-08-26",
+  "h": 181,
+  "w": 78,
+  "b": "Beauvais",
+  "p": 2012,
+  "t": [
+   [
+    2012,
+    2023,
+    "Groupama–FDJ United"
+   ],
+   [
+    2023,
+    2025,
+    "Arkéa-B&B Hotels"
+   ]
+  ]
+ },
+ "r-hugo-page": {
+  "q": "Q76362040",
+  "d": "2001-07-24",
+  "h": 185,
+  "b": "Chartres",
+  "p": 2022,
+  "t": [
+   [
+    2022,
+    2025,
+    "Intermarché-Wanty"
+   ],
+   [
+    2026,
+    null,
+    "Cofidis"
+   ]
+  ]
+ },
+ "r-marcel-camprubi": {
+  "q": "Q114320555",
+  "d": "2001-09-15",
+  "h": 178,
+  "b": "Barcelona",
+  "p": 2023,
+  "t": [
+   [
+    2023,
+    null,
+    "Pinarello-Q36.5 Pro Cycling Team"
+   ]
+  ]
+ },
+ "r-leo-bisiaux": {
+  "r": [
+   98,
+   941.5
+  ],
+  "q": "Q113009175",
+  "d": "2005-02-14",
+  "h": 181,
+  "b": "Fontainebleau",
+  "p": 2025,
+  "t": [
+   [
+    2025,
+    null,
+    "Decathlon CMA CGM"
+   ]
+  ]
+ },
+ "r-xandro-meurisse": {
+  "q": "Q17469736",
+  "d": "1992-01-31",
+  "h": 181,
+  "b": "Kortrijk",
+  "p": 2017,
+  "t": [
+   [
+    2017,
+    2020,
+    "Intermarché-Wanty"
+   ],
+   [
+    2021,
+    2025,
+    "Alpecin–Premier Tech"
+   ],
+   [
+    2026,
+    null,
+    "Pinarello-Q36.5 Pro Cycling Team"
+   ]
+  ]
+ },
+ "r-paul-penhoet": {
+  "q": "Q99526041",
+  "d": "2001-12-28",
+  "h": 174,
+  "b": "Clamart",
+  "p": 2022,
+  "t": [
+   [
+    2022,
+    2026,
+    "Groupama–FDJ United"
+   ],
+   [
+    2027,
+    null,
+    "Team Picnic PostNL"
+   ]
+  ]
+ },
+ "r-rory-townsend": {
+  "q": "Q41770535",
+  "d": "1995-06-30",
+  "h": 184,
+  "b": "Kingston upon Thames",
+  "p": 2023,
+  "t": [
+   [
+    2023,
+    2023,
+    "Bolton Equities Black Spoke Pro Cycling"
+   ],
+   [
+    2024,
+    2025,
+    "Pinarello-Q36.5 Pro Cycling Team"
+   ],
+   [
+    2026,
+    null,
+    "Unibet Rose Rockets"
+   ]
+  ]
+ },
+ "r-matis-louvel": {
+  "q": "Q65923084",
+  "d": "1999-07-19",
+  "h": 187,
+  "b": "Mont-Saint-Aignan",
+  "p": 2020,
+  "t": [
+   [
+    2020,
+    2024,
+    "Arkéa-B&B Hotels"
+   ],
+   [
+    2025,
+    null,
+    "NSN Cycling Team"
+   ]
+  ]
+ },
+ "r-alexander-kamp": {
+  "q": "Q16525988",
+  "d": "1993-12-14",
+  "b": "Køge",
+  "p": 2013,
+  "t": [
+   [
+    2013,
+    2013,
+    "Cult Energy"
+   ],
+   [
+    2014,
+    2014,
+    "Christina Watches-Kuma"
+   ],
+   [
+    2015,
+    2015,
+    "Team ColoQuick"
+   ],
+   [
+    2016,
+    2016,
+    "Stölting Service Group"
+   ],
+   [
+    2017,
+    2018,
+    "Waoo"
+   ],
+   [
+    2019,
+    2019,
+    "Riwal Cycling Team"
+   ],
+   [
+    2020,
+    2022,
+    "Lidl–Trek"
+   ],
+   [
+    2023,
+    2024,
+    "Tudor Pro Cycling Team"
+   ],
+   [
+    2025,
+    2025,
+    "Intermarché-Wanty"
+   ],
+   [
+    2026,
+    2026,
+    "Uno-X Mobility"
+   ],
+   [
+    2027,
+    null,
+    "TotalEnergies"
+   ]
+  ]
+ },
+ "r-alessandro-borgo": {
+  "q": "Q124388016",
+  "d": "2005-02-06",
+  "b": "Conegliano",
+  "p": 2026,
+  "t": [
+   [
+    2026,
+    null,
+    "Bahrain Victorious"
+   ]
+  ]
+ },
+ "r-emil-herzog": {
+  "q": "Q112960109",
+  "d": "2004-10-06",
+  "h": 184,
+  "w": 74,
+  "b": "Simmerberg",
+  "p": 2023,
+  "t": [
+   [
+    2023,
+    2023,
+    "Hagens Berman Jayco"
+   ],
+   [
+    2024,
+    2026,
+    "Red Bull–Bora–Hansgrohe"
+   ],
+   [
+    2027,
+    null,
+    "EF Education–EasyPost"
+   ]
+  ]
+ },
+ "r-paul-lapeira": {
+  "r": [
+   59,
+   1297.0
+  ],
+  "q": "Q106840528",
+  "d": "2000-05-25",
+  "h": 176,
+  "b": "Fougères",
+  "p": 2022,
+  "t": [
+   [
+    2022,
+    null,
+    "Decathlon CMA CGM"
+   ]
+  ]
+ },
+ "r-alexandre-delettre": {
+  "q": "Q66562474",
+  "d": "1997-10-25",
+  "h": 170,
+  "b": "Gonesse",
+  "p": 2016,
+  "t": [
+   [
+    2016,
+    2018,
+    "Delko Marseille Provence"
+   ],
+   [
+    2019,
+    2020,
+    "Vélo Club Villefranche Beaujolais"
+   ],
+   [
+    2021,
+    2021,
+    "Delko Marseille Provence"
+   ],
+   [
+    2022,
+    2023,
+    "Cofidis"
+   ],
+   [
+    2024,
+    2024,
+    "Saint Michel-Preference Home-Auber93"
+   ],
+   [
+    2025,
+    2026,
+    "TotalEnergies"
+   ],
+   [
+    2027,
+    null,
+    "Groupama–FDJ United"
+   ]
+  ]
+ },
+ "r-max-schachmann": {
+  "q": "Q15715324",
+  "d": "1994-01-09",
+  "h": 183,
+  "w": 70,
+  "b": "Berlin",
+  "p": 2017,
+  "t": [
+   [
+    2017,
+    2018,
+    "Soudal–Safety Jogger"
+   ],
+   [
+    2019,
+    2024,
+    "Red Bull–Bora–Hansgrohe"
+   ],
+   [
+    2025,
+    2026,
+    "Soudal–Safety Jogger"
+   ],
+   [
+    2027,
+    null,
+    "Netcompany INEOS"
+   ]
+  ]
+ },
+ "r-alberto-bettiol": {
+  "q": "Q16525836",
+  "d": "1993-10-29",
+  "h": 180,
+  "w": 68,
+  "b": "Poggibonsi",
+  "p": 2014,
+  "t": [
+   [
+    2014,
+    2014,
+    "Cannondale Pro Cycling Team"
+   ],
+   [
+    2015,
+    2017,
+    "EF Education–EasyPost"
+   ],
+   [
+    2018,
+    2018,
+    "CCC Team"
+   ],
+   [
+    2019,
+    2024,
+    "EF Education–EasyPost"
+   ],
+   [
+    2024,
+    null,
+    "XDS Astana"
+   ]
+  ]
+ },
+ "r-afonso-eulalio": {
+  "r": [
+   51,
+   1366.0
+  ],
+  "q": "Q110942452",
+  "d": "2001-09-30",
+  "h": 174,
+  "b": "Figueira da Foz",
+  "p": 2025,
+  "t": [
+   [
+    2025,
+    null,
+    "Bahrain Victorious"
+   ]
+  ]
+ },
+ "r-georg-steinhauser": {
+  "q": "Q106760696",
+  "d": "2001-10-21",
+  "b": "Lindenberg im Allgäu",
+  "p": 2022,
+  "t": [
+   [
+    2022,
+    2026,
+    "EF Education–EasyPost"
+   ],
+   [
+    2027,
+    null,
+    "Red Bull–Bora–Hansgrohe"
+   ]
+  ]
+ },
+ "r-marc-soler": {
+  "q": "Q18214742",
+  "d": "1993-11-22",
+  "h": 186,
+  "w": 68,
+  "b": "Vilanova i la Geltrú",
+  "p": 2015,
+  "t": [
+   [
+    2015,
+    2021,
+    "Movistar"
+   ],
+   [
+    2022,
+    null,
+    "UAE Team Emirates XRG"
+   ]
+  ]
+ },
+ "r-clement-champoussin": {
+  "q": "Q30118202",
+  "d": "1998-05-29",
+  "h": 180,
+  "b": "Nice",
+  "p": 2020,
+  "t": [
+   [
+    2020,
+    2020,
+    "Decathlon CMA CGM Development Team"
+   ],
+   [
+    2020,
+    2022,
+    "Decathlon CMA CGM"
+   ],
+   [
+    2023,
+    2024,
+    "Arkéa-B&B Hotels"
+   ],
+   [
+    2025,
+    2026,
+    "XDS Astana"
+   ],
+   [
+    2027,
+    null,
+    "Netcompany INEOS"
+   ]
+  ]
+ },
+ "r-tobias-foss": {
+  "q": "Q23902247",
+  "d": "1997-05-25",
+  "h": 184,
+  "b": "Vingrom",
+  "p": 2018,
+  "t": [
+   [
+    2018,
+    2019,
+    "Uno-X Mobility"
+   ],
+   [
+    2020,
+    2023,
+    "Visma–Lease a Bike"
+   ],
+   [
+    2024,
+    null,
+    "Netcompany INEOS"
+   ]
+  ]
+ },
+ "r-thomas-gachignard": {
+  "q": "Q113482273",
+  "d": "2000-08-17",
+  "b": "Niort",
+  "p": 2023,
+  "t": [
+   [
+    2023,
+    2023,
+    "Saint Michel-Preference Home-Auber93"
+   ],
+   [
+    2024,
+    null,
+    "TotalEnergies"
+   ]
+  ]
+ },
+ "r-mikel-landa": {
+  "q": "Q930658",
+  "d": "1989-12-13",
+  "h": 173,
+  "w": 63,
+  "b": "Murgia",
+  "p": 2008,
+  "t": [
+   [
+    2008,
+    2009,
+    "Euskaltel-Euskadi"
+   ],
+   [
+    2010,
+    2010,
+    "Orbea"
+   ],
+   [
+    2011,
+    2013,
+    "Euskaltel-Euskadi"
+   ],
+   [
+    2014,
+    2015,
+    "XDS Astana"
+   ],
+   [
+    2016,
+    2017,
+    "Netcompany INEOS"
+   ],
+   [
+    2018,
+    2019,
+    "Movistar"
+   ],
+   [
+    2020,
+    2023,
+    "Bahrain Victorious"
+   ],
+   [
+    2024,
+    2026,
+    "Soudal–Safety Jogger"
+   ],
+   [
+    2027,
+    null,
+    "Euskaltel-Euskadi"
+   ]
+  ]
+ },
+ "r-david-de-la-cruz": {
+  "q": "Q2717076",
+  "d": "1989-05-06",
+  "h": 182,
+  "w": 66,
+  "b": "Sabadell",
+  "p": 2010,
+  "t": [
+   [
+    2010,
+    2012,
+    "Caja Rural-Seguros RGA"
+   ],
+   [
+    2013,
+    2014,
+    "Red Bull–Bora–Hansgrohe"
+   ],
+   [
+    2015,
+    2017,
+    "Soudal–Safety Jogger"
+   ],
+   [
+    2018,
+    2019,
+    "Netcompany INEOS"
+   ],
+   [
+    2020,
+    2021,
+    "UAE Team Emirates XRG"
+   ],
+   [
+    2022,
+    2023,
+    "XDS Astana"
+   ],
+   [
+    2024,
+    null,
+    "Pinarello-Q36.5 Pro Cycling Team"
+   ]
+  ]
+ },
+ "r-manuele-tarozzi": {
+  "q": "Q107178901",
+  "d": "1998-06-20",
+  "b": "Faenza",
+  "p": 2022,
+  "t": [
+   [
+    2022,
+    null,
+    "Bardiani CSF 7 Saber"
+   ]
+  ]
+ },
+ "r-fredrik-dversnes": {
+  "q": "Q58846183",
+  "d": "1997-03-20",
+  "b": "Egersund",
+  "p": 2022,
+  "t": [
+   [
+    2022,
+    null,
+    "Uno-X Mobility"
+   ]
+  ]
+ },
+ "r-simon-yates": {
+  "q": "Q3328610",
+  "d": "1992-08-07",
+  "h": 172,
+  "w": 58,
+  "b": "Bury",
+  "p": 2014,
+  "t": [
+   [
+    2014,
+    2024,
+    "Jayco GreenEdge"
+   ],
+   [
+    2025,
+    2025,
+    "Visma–Lease a Bike"
+   ]
+  ]
+ },
+ "r-igor-arrieta": {
+  "r": [
+   94,
+   958.1
+  ],
+  "q": "Q107294837",
+  "d": "2002-12-08",
+  "h": 182,
+  "b": "Uharte Arakil",
+  "p": 2022,
+  "t": [
+   [
+    2022,
+    2023,
+    "Equipo Kern Pharma"
+   ],
+   [
+    2024,
+    2026,
+    "UAE Team Emirates XRG"
+   ],
+   [
+    2027,
+    null,
+    "Lidl–Trek"
+   ]
+  ]
+ },
+ "r-andrew-august": {
+  "q": "Q118165428",
+  "d": "2005-10-12",
+  "h": 171,
+  "b": "Rochester",
+  "p": 2024,
+  "t": [
+   [
+    2024,
+    null,
+    "Netcompany INEOS"
+   ]
+  ]
+ },
+ "r-caleb-ewan": {
+  "q": "Q2933765",
+  "d": "1994-07-11",
+  "h": 165,
+  "w": 61,
+  "b": "Sydney",
+  "p": 2015,
+  "t": [
+   [
+    2015,
+    2018,
+    "Jayco GreenEdge"
+   ],
+   [
+    2019,
+    2023,
+    "Lotto–Intermarché"
+   ],
+   [
+    2024,
+    2024,
+    "Jayco GreenEdge"
+   ],
+   [
+    2025,
+    2025,
+    "Netcompany INEOS"
+   ]
+  ]
+ },
+ "r-luke-tuckwell": {
+  "q": "Q125169243",
+  "d": "2004-06-21",
+  "b": "Orange",
+  "p": 2026,
+  "t": [
+   [
+    2026,
+    null,
+    "Red Bull–Bora–Hansgrohe"
+   ]
+  ]
+ },
+ "r-jefferson-alveiro-cepeda": {
+  "q": "Q21093468",
+  "d": "1996-03-03",
+  "h": 170,
+  "b": "Quito",
+  "p": 2019,
+  "t": [
+   [
+    2019,
+    2019,
+    "Caja Rural-Alea"
+   ],
+   [
+    2019,
+    2024,
+    "Caja Rural-Seguros RGA"
+   ],
+   [
+    2025,
+    null,
+    "Movistar"
+   ]
+  ]
+ },
+ "r-lorenzo-fortunato": {
+  "q": "Q27117863",
+  "d": "1996-05-09",
+  "h": 170,
+  "b": "Bologna",
+  "p": 2019,
+  "t": [
+   [
+    2019,
+    2020,
+    "Vini Zabù"
+   ],
+   [
+    2021,
+    2023,
+    "Team Polti VisitMalta"
+   ],
+   [
+    2024,
+    null,
+    "XDS Astana"
+   ]
+  ]
+ },
+ "r-roland-thalmann": {
+  "q": "Q21993949",
+  "d": "1993-08-05",
+  "h": 178,
+  "b": "Romoos",
+  "p": 2015,
+  "t": [
+   [
+    2015,
+    2017,
+    "Akros-Excelsior-Thömus"
+   ],
+   [
+    2018,
+    2022,
+    "Team Vorarlberg"
+   ],
+   [
+    2023,
+    2026,
+    "Tudor Pro Cycling Team"
+   ],
+   [
+    2027,
+    null,
+    "Tudor Pro Cycling Team U23"
+   ]
+  ]
+ },
+ "r-carlos-rodriguez": {
+  "q": "Q79787760",
+  "d": "2001-02-02",
+  "h": 183,
+  "w": 67,
+  "b": "Almuñécar",
+  "p": 2020,
+  "t": [
+   [
+    2020,
+    null,
+    "Netcompany INEOS"
+   ]
+  ]
+ },
+ "r-juan-pedro-lopez": {
+  "q": "Q53952912",
+  "d": "1997-07-31",
+  "h": 170,
+  "b": "Lebrija",
+  "p": 2018,
+  "t": [
+   [
+    2018,
+    2019,
+    "Team Polti VisitMalta"
+   ],
+   [
+    2020,
+    2025,
+    "Lidl–Trek"
+   ],
+   [
+    2026,
+    null,
+    "Movistar"
+   ]
+  ]
+ },
+ "r-ben-zwiehoff": {
+  "q": "Q23668642",
+  "d": "1994-02-22",
+  "h": 182,
+  "b": "Essen",
+  "p": 2021,
+  "t": [
+   [
+    2021,
+    null,
+    "Red Bull–Bora–Hansgrohe"
+   ]
+  ]
+ },
+ "r-cristian-rodriguez": {
+  "q": "Q21091416",
+  "d": "1995-03-03",
+  "h": 177,
+  "w": 60,
+  "b": "El Ejido",
+  "p": 2016,
+  "t": [
+   [
+    2016,
+    2017,
+    "Vini Zabù"
+   ],
+   [
+    2018,
+    2020,
+    "Caja Rural-Seguros RGA"
+   ],
+   [
+    2021,
+    2022,
+    "TotalEnergies"
+   ],
+   [
+    2023,
+    2025,
+    "Arkéa-B&B Hotels"
+   ],
+   [
+    2026,
+    2026,
+    "XDS Astana"
+   ],
+   [
+    2027,
+    null,
+    "Bahrain Victorious"
+   ]
+  ]
+ },
+ "r-jose-felix-parra": {
+  "q": "Q72107479",
+  "d": "1997-01-16",
+  "h": 171,
+  "b": "Ossa de Montiel",
+  "p": 2020,
+  "t": [
+   [
+    2020,
+    2025,
+    "Equipo Kern Pharma"
+   ],
+   [
+    2026,
+    null,
+    "Caja Rural-Seguros RGA"
+   ]
+  ]
+ },
+ "r-nadav-raisberg": {
+  "q": "Q64786715",
+  "d": "2001-03-29",
+  "h": 178,
+  "b": "Dafna",
+  "p": 2024,
+  "t": [
+   [
+    2024,
+    null,
+    "NSN Cycling Team"
+   ]
+  ]
+ },
+ "r-sergio-higuita": {
+  "q": "Q28026420",
+  "d": "1997-08-01",
+  "h": 163,
+  "w": 54,
+  "b": "Medellín",
+  "p": 2015,
+  "t": [
+   [
+    2015,
+    2018,
+    "Manzana Postobón Team"
+   ],
+   [
+    2019,
+    2019,
+    "Euskaltel-Euskadi"
+   ],
+   [
+    2019,
+    2021,
+    "EF Education–EasyPost"
+   ],
+   [
+    2022,
+    2024,
+    "Red Bull–Bora–Hansgrohe"
+   ],
+   [
+    2025,
+    null,
+    "XDS Astana"
+   ]
+  ]
+ },
+ "r-bart-lemmen": {
+  "q": "Q110663570",
+  "d": "1995-10-14",
+  "h": 180,
+  "b": "Utrecht",
+  "p": 2023,
+  "t": [
+   [
+    2023,
+    2023,
+    "Human Powered Health"
+   ],
+   [
+    2024,
+    null,
+    "Visma–Lease a Bike"
+   ]
+  ]
+ },
+ "r-louis-vervaeke": {
+  "q": "Q17278473",
+  "d": "1993-10-06",
+  "h": 180,
+  "w": 65,
+  "b": "Ronse",
+  "p": 2014,
+  "t": [
+   [
+    2014,
+    2017,
+    "Lotto–Intermarché"
+   ],
+   [
+    2018,
+    2019,
+    "Team Picnic PostNL"
+   ],
+   [
+    2020,
+    2021,
+    "Alpecin–Premier Tech"
+   ],
+   [
+    2022,
+    null,
+    "Soudal–Safety Jogger"
+   ]
+  ]
+ },
+ "r-lennard-kamna": {
+  "q": "Q17352860",
+  "d": "1996-09-09",
+  "h": 181,
+  "w": 65,
+  "b": "Wedel",
+  "p": 2015,
+  "t": [
+   [
+    2015,
+    2016,
+    "Stölting Service Group"
+   ],
+   [
+    2017,
+    2019,
+    "Team Picnic PostNL"
+   ],
+   [
+    2020,
+    2024,
+    "Red Bull–Bora–Hansgrohe"
+   ],
+   [
+    2025,
+    null,
+    "Lidl–Trek"
+   ]
+  ]
+ },
+ "r-aleksandr-vlasov": {
+  "q": "Q29262131",
+  "d": "1996-04-23",
+  "h": 186,
+  "w": 67,
+  "b": "Vyborg",
+  "p": 2018,
+  "t": [
+   [
+    2018,
+    2019,
+    "Gazprom–RusVelo"
+   ],
+   [
+    2020,
+    2021,
+    "XDS Astana"
+   ],
+   [
+    2022,
+    null,
+    "Red Bull–Bora–Hansgrohe"
+   ]
+  ]
+ },
+ "r-walter-calzoni": {
+  "q": "Q112229173",
+  "d": "2001-08-08",
+  "h": 172,
+  "b": "Esine",
+  "p": 2023,
+  "t": [
+   [
+    2023,
+    null,
+    "Pinarello-Q36.5 Pro Cycling Team"
+   ]
+  ]
+ },
+ "r-rafa-majka": {
+  "q": "Q1363271",
+  "d": "1989-09-12",
+  "h": 173,
+  "w": 62,
+  "b": "Zegartowice",
+  "p": 2011,
+  "t": [
+   [
+    2011,
+    2011,
+    "U.C. Trevigiani Energiapura Marchiol"
+   ],
+   [
+    2011,
+    2016,
+    "Tinkoff"
+   ],
+   [
+    2017,
+    2020,
+    "Red Bull–Bora–Hansgrohe"
+   ],
+   [
+    2021,
+    2025,
+    "UAE Team Emirates XRG"
+   ]
+  ]
+ },
+ "r-ben-turner": {
+  "q": "Q60321057",
+  "d": "1999-05-28",
+  "h": 194,
+  "b": "Doncaster",
+  "p": 2017,
+  "t": [
+   [
+    2017,
+    2017,
+    "HMT Hospitals–Giant Junior Cycling Team"
+   ],
+   [
+    2017,
+    2019,
+    "Alpecin–Premier Tech"
+   ],
+   [
+    2019,
+    2020,
+    "Creafin-Fristads"
+   ],
+   [
+    2020,
+    2021,
+    "Trinity Racing"
+   ],
+   [
+    2022,
+    2026,
+    "Netcompany INEOS"
+   ],
+   [
+    2027,
+    null,
+    "Soudal–Safety Jogger"
+   ]
+  ]
+ },
+ "r-timo-kielich": {
+  "q": "Q61653922",
+  "d": "1999-08-05",
+  "h": 185,
+  "b": "Sint-Truiden",
+  "p": 2018,
+  "t": [
+   [
+    2018,
+    2018,
+    "Alpecin–Premier Tech"
+   ],
+   [
+    2018,
+    2018,
+    "Seven Racing"
+   ],
+   [
+    2019,
+    2023,
+    "Crelan-Corendon"
+   ],
+   [
+    2021,
+    2023,
+    "Alpecin-Premier Tech Development Team"
+   ],
+   [
+    2024,
+    2025,
+    "Alpecin–Premier Tech"
+   ],
+   [
+    2026,
+    null,
+    "Visma–Lease a Bike"
+   ]
+  ]
+ },
+ "r-filippo-fiorelli": {
+  "q": "Q26736198",
+  "d": "1994-11-19",
+  "b": "Palermo",
+  "p": 2020,
+  "t": [
+   [
+    2020,
+    2025,
+    "Bardiani CSF 7 Saber"
+   ],
+   [
+    2026,
+    null,
+    "Visma–Lease a Bike"
+   ]
+  ]
+ },
+ "r-pietro-mattio": {
+  "q": "Q113542226",
+  "d": "2004-06-27",
+  "b": "Piasco",
+  "p": 2026,
+  "t": [
+   [
+    2026,
+    null,
+    "Visma–Lease a Bike"
+   ]
+  ]
+ },
+ "r-toms-skujins": {
+  "q": "Q3531433",
+  "d": "1991-06-15",
+  "h": 178,
+  "w": 70,
+  "b": "Sigulda",
+  "p": 2011,
+  "t": [
+   [
+    2011,
+    2012,
+    "Delko Marseille Provence"
+   ],
+   [
+    2013,
+    2013,
+    "Rietumu-Delfin"
+   ],
+   [
+    2014,
+    2015,
+    "Holowesko-Citadel-Hincapie Sportswear"
+   ],
+   [
+    2016,
+    2017,
+    "EF Education–EasyPost"
+   ],
+   [
+    2018,
+    null,
+    "Lidl–Trek"
+   ]
+  ]
+ },
+ "r-martin-tj-tta": {
+  "q": "Q108221864",
+  "d": "2001-03-27",
+  "b": "Oslo",
+  "p": 2025,
+  "t": [
+   [
+    2025,
+    2025,
+    "Arkéa-B&B Hotels"
+   ],
+   [
+    2026,
+    null,
+    "Uno-X Mobility"
+   ]
+  ]
+ },
+ "r-baptiste-veistroffer": {
+  "q": "Q115285200",
+  "d": "2000-05-29",
+  "b": "Vernon",
+  "p": 2025,
+  "t": [
+   [
+    2025,
+    null,
+    "Lotto–Intermarché"
+   ]
+  ]
+ },
+ "r-paul-double": {
+  "q": "Q79145914",
+  "d": "1996-06-25",
+  "h": 171,
+  "b": "Winchester",
+  "p": 2019,
+  "t": [
+   [
+    2019,
+    2019,
+    "MBH Bank CSB Telecom Fort"
+   ],
+   [
+    2021,
+    2022,
+    "MG.K Vis Costruzioni e Ambiente"
+   ],
+   [
+    2023,
+    2023,
+    "Human Powered Health"
+   ],
+   [
+    2024,
+    2024,
+    "Team Polti VisitMalta"
+   ],
+   [
+    2025,
+    null,
+    "Jayco GreenEdge"
+   ]
+  ]
+ },
+ "r-victor-lafay": {
+  "q": "Q36011902",
+  "d": "1996-01-17",
+  "h": 177,
+  "w": 65,
+  "b": "Lyon",
+  "p": 2018,
+  "t": [
+   [
+    2018,
+    2018,
+    "Bourg-en-Bresse Ain Cyclisme"
+   ],
+   [
+    2018,
+    2023,
+    "Cofidis"
+   ],
+   [
+    2024,
+    2025,
+    "Decathlon CMA CGM"
+   ],
+   [
+    2026,
+    2026,
+    "Unibet Rose Rockets"
+   ]
+  ]
+ },
+ "r-mikkel-fr-lich-honore": {
+  "q": "Q29462362",
+  "d": "1997-01-21",
+  "h": 185,
+  "b": "Fredericia",
+  "p": 2019,
+  "t": [
+   [
+    2019,
+    2022,
+    "Soudal–Safety Jogger"
+   ],
+   [
+    2023,
+    2026,
+    "EF Education–EasyPost"
+   ],
+   [
+    2027,
+    null,
+    "Jayco GreenEdge"
+   ]
+  ]
+ },
+ "r-kamiel-bonneu": {
+  "q": "Q109935927",
+  "d": "1999-08-01",
+  "h": 178,
+  "b": "Hamont-Achel",
+  "p": 2022,
+  "t": [
+   [
+    2022,
+    2024,
+    "Team Flanders-Baloise"
+   ],
+   [
+    2025,
+    2025,
+    "Intermarché-Wanty"
+   ],
+   [
+    2026,
+    null,
+    "Solution Tech-NIPPO Rali"
+   ]
+  ]
+ },
+ "r-lukas-nerurkar": {
+  "q": "Q113573856",
+  "d": "2003-11-14",
+  "b": "Addis Ababa",
+  "p": 2024,
+  "t": [
+   [
+    2024,
+    null,
+    "EF Education–EasyPost"
+   ]
+  ]
+ },
+ "r-simon-guglielmi": {
+  "q": "Q30729050",
+  "d": "1997-07-01",
+  "h": 180,
+  "w": 66,
+  "b": "Chambéry",
+  "p": 2020,
+  "t": [
+   [
+    2020,
+    2021,
+    "Groupama–FDJ United"
+   ],
+   [
+    2022,
+    2025,
+    "Arkéa-B&B Hotels"
+   ],
+   [
+    2026,
+    2026,
+    "Saint Michel-Preference Home-Auber93"
+   ]
+  ]
+ },
+ "r-damiano-caruso": {
+  "q": "Q956604",
+  "d": "1987-10-12",
+  "h": 179,
+  "w": 65,
+  "b": "Ragusa",
+  "p": 2010,
+  "t": [
+   [
+    2010,
+    2010,
+    "Szuper Beton"
+   ],
+   [
+    2011,
+    2014,
+    "Cannondale Pro Cycling Team"
+   ],
+   [
+    2015,
+    2018,
+    "CCC Team"
+   ],
+   [
+    2019,
+    null,
+    "Bahrain Victorious"
+   ]
+  ]
+ },
+ "r-guillermo-thomas-silva": {
+  "r": [
+   37,
+   1729.0
+  ],
+  "q": "Q114771192",
+  "d": "2001-12-30",
+  "h": 175,
+  "b": "Maldonado",
+  "p": 2024,
+  "t": [
+   [
+    2024,
+    2025,
+    "Caja Rural-Seguros RGA"
+   ],
+   [
+    2026,
+    null,
+    "XDS Astana"
+   ]
+  ]
+ },
+ "r-einer-rubio": {
+  "q": "Q54932358",
+  "d": "1998-02-22",
+  "h": 164,
+  "w": 56,
+  "b": "Chiquiza",
+  "p": 2020,
+  "t": [
+   [
+    2020,
+    null,
+    "Movistar"
+   ]
+  ]
+ },
+ "r-joshua-tarling": {
+  "q": "Q108524848",
+  "d": "2004-02-15",
+  "h": 194,
+  "b": "Aberaeron",
+  "p": 2023,
+  "t": [
+   [
+    2023,
+    null,
+    "Netcompany INEOS"
+   ]
+  ]
+ },
+ "r-kasper-asgreen": {
+  "q": "Q23950146",
+  "d": "1995-02-08",
+  "h": 192,
+  "w": 75,
+  "b": "Kolding",
+  "p": 2018,
+  "t": [
+   [
+    2018,
+    2024,
+    "Soudal–Safety Jogger"
+   ],
+   [
+    2025,
+    2026,
+    "EF Education–EasyPost"
+   ],
+   [
+    2027,
+    null,
+    "NSN Cycling Team"
+   ]
+  ]
+ },
+ "r-carlos-verona": {
+  "q": "Q1151091",
+  "d": "1992-11-04",
+  "h": 186,
+  "w": 68,
+  "b": "San Lorenzo de El Escorial",
+  "p": 2011,
+  "t": [
+   [
+    2011,
+    2012,
+    "Burgos-Burpellet-BH"
+   ],
+   [
+    2013,
+    2016,
+    "Soudal–Safety Jogger"
+   ],
+   [
+    2016,
+    2018,
+    "Jayco GreenEdge"
+   ],
+   [
+    2019,
+    2023,
+    "Movistar"
+   ],
+   [
+    2024,
+    null,
+    "Lidl–Trek"
+   ]
+  ]
+ },
+ "r-nicolas-prodhomme": {
+  "q": "Q36473421",
+  "d": "1997-02-01",
+  "h": 174,
+  "b": "L'Aigle",
+  "p": 2021,
+  "t": [
+   [
+    2021,
+    null,
+    "Decathlon CMA CGM"
+   ]
+  ]
+ },
+ "r-jakob-omrzel": {
+  "r": [
+   81,
+   1046.0
+  ],
+  "q": "Q125524007",
+  "d": "2006-03-21",
+  "b": "Novo Mesto",
+  "p": 2026,
+  "t": [
+   [
+    2026,
+    null,
+    "Bahrain Victorious"
+   ]
+  ]
+ },
+ "r-clement-berthet": {
+  "q": "Q67404619",
+  "d": "1997-08-02",
+  "h": 184,
+  "b": "Pierre-Bénite",
+  "p": 2021,
+  "t": [
+   [
+    2021,
+    2021,
+    "Delko Marseille Provence"
+   ],
+   [
+    2021,
+    2025,
+    "Decathlon CMA CGM"
+   ],
+   [
+    2026,
+    null,
+    "Groupama–FDJ United"
+   ]
+  ]
+ },
+ "r-andreas-leknessund": {
+  "r": [
+   65,
+   1261.3
+  ],
+  "q": "Q54555081",
+  "d": "1999-05-21",
+  "h": 185,
+  "b": "Tromsø Municipality",
+  "p": 2018,
+  "t": [
+   [
+    2018,
+    2020,
+    "Uno-X Mobility"
+   ],
+   [
+    2021,
+    2023,
+    "Team Picnic PostNL"
+   ],
+   [
+    2024,
+    null,
+    "Uno-X Mobility"
+   ]
+  ]
+ },
+ "r-edward-dunbar": {
+  "q": "Q20973524",
+  "d": "1996-09-01",
+  "h": 170,
+  "b": "Banteer",
+  "p": 2016,
+  "t": [
+   [
+    2016,
+    2017,
+    "Hagens Berman Jayco"
+   ],
+   [
+    2018,
+    2018,
+    "Aqua Blue Sport"
+   ],
+   [
+    2018,
+    2022,
+    "Netcompany INEOS"
+   ],
+   [
+    2023,
+    2025,
+    "Jayco GreenEdge"
+   ],
+   [
+    2026,
+    null,
+    "Pinarello-Q36.5 Pro Cycling Team"
+   ]
+  ]
+ },
+ "r-diego-ulissi": {
+  "q": "Q440041",
+  "d": "1989-07-15",
+  "h": 175,
+  "w": 61,
+  "b": "Cecina",
+  "p": 2010,
+  "t": [
+   [
+    2010,
+    2024,
+    "UAE Team Emirates XRG"
+   ],
+   [
+    2025,
+    null,
+    "XDS Astana"
+   ]
+  ]
+ },
+ "r-max-poole": {
+  "q": "Q108675206",
+  "d": "2003-03-01",
+  "h": 185,
+  "b": "Scunthorpe",
+  "p": 2023,
+  "t": [
+   [
+    2023,
+    null,
+    "Team Picnic PostNL"
+   ]
+  ]
+ },
+ "r-nicola-conci": {
+  "q": "Q29109966",
+  "d": "1997-01-05",
+  "h": 184,
+  "b": "Trento",
+  "p": 2018,
+  "t": [
+   [
+    2018,
+    2021,
+    "Lidl–Trek"
+   ],
+   [
+    2022,
+    2022,
+    "Gazprom–RusVelo"
+   ],
+   [
+    2022,
+    2022,
+    "Alpecin-Premier Tech Development Team"
+   ],
+   [
+    2023,
+    2024,
+    "Alpecin–Premier Tech"
+   ],
+   [
+    2025,
+    null,
+    "XDS Astana"
+   ]
+  ]
+ },
+ "r-edoardo-affini": {
+  "q": "Q20742847",
+  "d": "1996-06-24",
+  "h": 192,
+  "b": "Mantua",
+  "p": 2015,
+  "t": [
+   [
+    2015,
+    2015,
+    "MBH Bank CSB Telecom Fort"
+   ],
+   [
+    2016,
+    2016,
+    "Selle Italia-Cieffe-Ursus"
+   ],
+   [
+    2017,
+    2018,
+    "SEG Racing Academy"
+   ],
+   [
+    2019,
+    2020,
+    "Jayco GreenEdge"
+   ],
+   [
+    2021,
+    null,
+    "Visma–Lease a Bike"
+   ]
+  ]
+ },
+ "r-michael-hepburn": {
+  "q": "Q925687",
+  "d": "1991-08-17",
+  "h": 188,
+  "w": 76,
+  "b": "Brisbane",
+  "p": 2012,
+  "t": [
+   [
+    2012,
+    null,
+    "Jayco GreenEdge"
+   ]
+  ]
+ },
+ "r-matevz-govekar": {
+  "q": "Q106755942",
+  "d": "2000-04-17",
+  "h": 180,
+  "b": "Ljubljana",
+  "p": 2022,
+  "t": [
+   [
+    2022,
+    null,
+    "Bahrain Victorious"
+   ]
+  ]
+ },
+ "r-mirco-maestri": {
+  "q": "Q21130242",
+  "d": "1991-10-26",
+  "h": 182,
+  "w": 72,
+  "b": "Guastalla",
+  "p": 2016,
+  "t": [
+   [
+    2016,
+    2021,
+    "Bardiani CSF 7 Saber"
+   ],
+   [
+    2022,
+    null,
+    "Team Polti VisitMalta"
+   ]
+  ]
+ },
+ "r-gianmarco-garofoli": {
+  "q": "Q68682870",
+  "d": "2002-10-06",
+  "h": 180,
+  "b": "Ancona",
+  "p": 2023,
+  "t": [
+   [
+    2023,
+    2024,
+    "XDS Astana"
+   ],
+   [
+    2025,
+    null,
+    "Soudal–Safety Jogger"
+   ]
+  ]
+ },
+ "r-gijs-leemreize": {
+  "q": "Q85108591",
+  "d": "1999-10-23",
+  "h": 190,
+  "b": "Ruurlo",
+  "p": 2021,
+  "t": [
+   [
+    2021,
+    2023,
+    "Visma–Lease a Bike"
+   ],
+   [
+    2024,
+    null,
+    "Team Picnic PostNL"
+   ]
+  ]
+ },
+ "r-edward-planckaert": {
+  "q": "Q24262390",
+  "d": "1995-02-01",
+  "h": 175,
+  "b": "Kortrijk",
+  "p": 2017,
+  "t": [
+   [
+    2017,
+    2020,
+    "Team Flanders-Baloise"
+   ],
+   [
+    2021,
+    null,
+    "Alpecin–Premier Tech"
+   ]
+  ]
+ },
+ "r-filippo-magli": {
+  "q": "Q99522699",
+  "d": "1999-04-29",
+  "b": "Empoli",
+  "p": 2023,
+  "t": [
+   [
+    2023,
+    null,
+    "Bardiani CSF 7 Saber"
+   ]
+  ]
+ },
+ "r-alex-edmondson": {
+  "q": "Q1737115",
+  "d": "1993-12-22",
+  "h": 184,
+  "w": 76,
+  "b": "Miri",
+  "p": 2016,
+  "t": [
+   [
+    2016,
+    2022,
+    "Jayco GreenEdge"
+   ],
+   [
+    2023,
+    2025,
+    "Team Picnic PostNL"
+   ]
+  ]
+ },
+ "r-davide-de-pretto": {
+  "q": "Q113006464",
+  "d": "2002-04-19",
+  "b": "Thiene",
+  "p": 2024,
+  "t": [
+   [
+    2024,
+    null,
+    "Jayco GreenEdge"
+   ]
+  ]
+ },
+ "r-larry-warbasse": {
+  "q": "Q3219927",
+  "d": "1990-06-28",
+  "h": 183,
+  "w": 66,
+  "b": "Dearborn",
+  "p": 2012,
+  "t": [
+   [
+    2012,
+    2012,
+    "Holowesko-Citadel-Hincapie Sportswear"
+   ],
+   [
+    2013,
+    2014,
+    "CCC Team"
+   ],
+   [
+    2015,
+    2016,
+    "IAM Cycling"
+   ],
+   [
+    2017,
+    2018,
+    "Aqua Blue Sport"
+   ],
+   [
+    2019,
+    2024,
+    "Decathlon CMA CGM"
+   ],
+   [
+    2025,
+    null,
+    "Tudor Pro Cycling Team"
+   ]
+  ]
+ },
+ "r-alessandro-verre": {
+  "q": "Q98926058",
+  "d": "2001-11-17",
+  "b": "Marsicovetere",
+  "p": 2021,
+  "t": [
+   [
+    2021,
+    2021,
+    "MBH Bank CSB Telecom Fort"
+   ],
+   [
+    2022,
+    2025,
+    "Arkéa-B&B Hotels"
+   ],
+   [
+    2026,
+    null,
+    "MBH Bank CSB Telecom Fort"
+   ]
+  ]
+ },
+ "r-martin-marcellusi": {
+  "q": "Q85632257",
+  "d": "2000-04-05",
+  "h": 172,
+  "b": "Rome",
+  "p": 2022,
+  "t": [
+   [
+    2022,
+    null,
+    "Bardiani CSF 7 Saber"
+   ]
+  ]
+ },
+ "r-filippo-baroncini": {
+  "q": "Q60322890",
+  "d": "2000-08-26",
+  "h": 188,
+  "b": "Massa Lombarda",
+  "p": 2021,
+  "t": [
+   [
+    2021,
+    2021,
+    "MBH Bank CSB Telecom Fort"
+   ],
+   [
+    2022,
+    2023,
+    "Lidl–Trek"
+   ],
+   [
+    2024,
+    null,
+    "UAE Team Emirates XRG"
+   ]
+  ]
+ },
+ "r-giovanni-lonardi": {
+  "q": "Q28971052",
+  "d": "1996-11-09",
+  "h": 180,
+  "b": "Verona",
+  "p": 2019,
+  "t": [
+   [
+    2019,
+    2019,
+    "Nippo-Vini Fantini-Faizanè"
+   ],
+   [
+    2020,
+    2021,
+    "Bardiani CSF 7 Saber"
+   ],
+   [
+    2022,
+    2026,
+    "Team Polti VisitMalta"
+   ],
+   [
+    2027,
+    null,
+    "Groupama–FDJ United"
+   ]
+  ]
+ },
+ "r-brandon-rivera": {
+  "q": "Q48982129",
+  "d": "1996-03-21",
+  "h": 169,
+  "w": 57,
+  "b": "Zipaquirá",
+  "p": 2020,
+  "t": [
+   [
+    2020,
+    null,
+    "Netcompany INEOS"
+   ]
+  ]
+ },
+ "r-sam-bennett": {
+  "q": "Q2216398",
+  "d": "1990-10-16",
+  "h": 177,
+  "w": 70,
+  "b": "Wervik",
+  "p": 2010,
+  "t": [
+   [
+    2010,
+    2010,
+    "Delko Marseille Provence"
+   ],
+   [
+    2011,
+    2013,
+    "An Post-ChainReaction"
+   ],
+   [
+    2014,
+    2019,
+    "Red Bull–Bora–Hansgrohe"
+   ],
+   [
+    2020,
+    2021,
+    "Soudal–Safety Jogger"
+   ],
+   [
+    2022,
+    2023,
+    "Red Bull–Bora–Hansgrohe"
+   ],
+   [
+    2024,
+    2025,
+    "Decathlon CMA CGM"
+   ],
+   [
+    2026,
+    null,
+    "Pinarello-Q36.5 Pro Cycling Team"
+   ]
+  ]
+ },
+ "r-quentin-pacher": {
+  "q": "Q17516086",
+  "d": "1992-01-06",
+  "h": 179,
+  "b": "Libourne",
+  "p": 2016,
+  "t": [
+   [
+    2016,
+    2017,
+    "Delko Marseille Provence"
+   ],
+   [
+    2018,
+    2021,
+    "B&B Hotels p/b KTM"
+   ],
+   [
+    2022,
+    null,
+    "Groupama–FDJ United"
+   ]
+  ]
+ },
+ "r-wilco-kelderman": {
+  "q": "Q283851",
+  "d": "1991-03-25",
+  "h": 185,
+  "w": 65,
+  "b": "Amersfoort",
+  "p": 2012,
+  "t": [
+   [
+    2012,
+    2016,
+    "Visma–Lease a Bike"
+   ],
+   [
+    2017,
+    2020,
+    "Team Picnic PostNL"
+   ],
+   [
+    2021,
+    2022,
+    "Red Bull–Bora–Hansgrohe"
+   ],
+   [
+    2023,
+    null,
+    "Visma–Lease a Bike"
+   ]
+  ]
+ },
+ "r-alessio-martinelli": {
+  "q": "Q68682523",
+  "d": "2001-04-26",
+  "b": "Sondalo",
+  "p": 2020,
+  "t": [
+   [
+    2020,
+    2021,
+    "MBH Bank CSB Telecom Fort"
+   ],
+   [
+    2022,
+    null,
+    "Bardiani CSF 7 Saber"
+   ]
+  ]
+ },
+ "r-dries-van-gestel": {
+  "q": "Q19628790",
+  "d": "1994-09-30",
+  "h": 187,
+  "b": "Turnhout",
+  "p": 2016,
+  "t": [
+   [
+    2016,
+    2019,
+    "Team Flanders-Baloise"
+   ],
+   [
+    2020,
+    2024,
+    "TotalEnergies"
+   ],
+   [
+    2025,
+    null,
+    "Soudal–Safety Jogger"
+   ]
+  ]
+ },
+ "r-sjoerd-bax": {
+  "q": "Q20884049",
+  "d": "1996-01-06",
+  "h": 185,
+  "b": "Gorinchem",
+  "p": 2022,
+  "t": [
+   [
+    2022,
+    2022,
+    "Alpecin–Premier Tech"
+   ],
+   [
+    2023,
+    2024,
+    "UAE Team Emirates XRG"
+   ],
+   [
+    2025,
+    null,
+    "Pinarello-Q36.5 Pro Cycling Team"
+   ]
+  ]
+ },
+ "r-johan-price-pejtersen": {
+  "q": "Q42310154",
+  "d": "1999-05-26",
+  "h": 197,
+  "b": "Frederiksberg",
+  "p": 2020,
+  "t": [
+   [
+    2020,
+    2021,
+    "Uno-X Mobility"
+   ],
+   [
+    2022,
+    2024,
+    "Bahrain Victorious"
+   ],
+   [
+    2025,
+    2026,
+    "Alpecin–Premier Tech"
+   ]
+  ]
+ },
+ "r-mikkel-bjerg": {
+  "q": "Q27786531",
+  "d": "1998-11-03",
+  "h": 191,
+  "b": "Copenhagen",
+  "p": 2018,
+  "t": [
+   [
+    2018,
+    2019,
+    "Hagens Berman Jayco"
+   ],
+   [
+    2020,
+    null,
+    "UAE Team Emirates XRG"
+   ]
+  ]
+ },
+ "r-lorenzo-milesi": {
+  "q": "Q105503508",
+  "d": "2002-03-19",
+  "h": 180,
+  "b": "San Giovanni Bianco",
+  "p": 2023,
+  "t": [
+   [
+    2023,
+    2023,
+    "Team Picnic PostNL"
+   ],
+   [
+    2024,
+    2026,
+    "Movistar"
+   ],
+   [
+    2027,
+    null,
+    "Soudal–Safety Jogger"
+   ]
+  ]
+ },
+ "r-niklas-larsen": {
+  "q": "Q23008003",
+  "d": "1997-03-22",
+  "h": 180,
+  "b": "Slagelse",
+  "p": 2020,
+  "t": [
+   [
+    2020,
+    2024,
+    "Uno-X Mobility"
+   ],
+   [
+    2025,
+    2025,
+    "BHS-PL Beton Bornholm"
+   ],
+   [
+    2026,
+    null,
+    "Unibet Rose Rockets"
+   ]
+  ]
+ },
+ "r-ludovico-crescioli": {
+  "q": "Q124680074",
+  "d": "2003-10-20",
+  "b": "Empoli",
+  "p": 2025,
+  "t": [
+   [
+    2025,
+    2026,
+    "Team Polti VisitMalta"
+   ],
+   [
+    2027,
+    null,
+    "Groupama–FDJ United"
+   ]
+  ]
+ },
+ "r-toon-aerts": {
+  "q": "Q21762497",
+  "d": "1993-10-19",
+  "h": 188,
+  "b": "Malle",
+  "p": 2025,
+  "t": [
+   [
+    2025,
+    null,
+    "Lotto–Intermarché"
+   ]
+  ]
+ },
+ "r-sakarias-koller-l-land": {
+  "q": "Q104623447",
+  "d": "2001-09-20",
+  "h": 180,
+  "b": "Rådal",
+  "p": 2024,
+  "t": [
+   [
+    2024,
+    null,
+    "Uno-X Mobility"
+   ]
+  ]
+ },
+ "r-josh-kench": {
+  "q": "Q108266522",
+  "d": "2001-05-06",
+  "b": "North Shore",
+  "p": 2020,
+  "t": [
+   [
+    2020,
+    2023,
+    "Bolton Equities Black Spoke Pro Cycling"
+   ],
+   [
+    2024,
+    2024,
+    "Tianyoude Hotel Cycling Team"
+   ],
+   [
+    2025,
+    2025,
+    "Li Ning Star Cycling Team"
+   ],
+   [
+    2026,
+    null,
+    "Groupama–FDJ United"
+   ]
+  ]
+ },
+ "r-wout-poels": {
+  "q": "Q562309",
+  "d": "1987-10-01",
+  "h": 183,
+  "w": 65,
+  "b": "Venray",
+  "p": 2006,
+  "t": [
+   [
+    2006,
+    2013,
+    "Vacansoleil-DCM"
+   ],
+   [
+    2014,
+    2014,
+    "Soudal–Safety Jogger"
+   ],
+   [
+    2015,
+    2019,
+    "Netcompany INEOS"
+   ],
+   [
+    2020,
+    2024,
+    "Bahrain Victorious"
+   ],
+   [
+    2025,
+    2025,
+    "XDS Astana"
+   ],
+   [
+    2026,
+    null,
+    "Unibet Rose Rockets"
+   ]
+  ]
+ },
+ "r-jan-hirt": {
+  "q": "Q15260889",
+  "d": "1991-01-21",
+  "h": 181,
+  "w": 60,
+  "b": "Třebíč",
+  "p": 2015,
+  "t": [
+   [
+    2015,
+    2017,
+    "CCC Development Team"
+   ],
+   [
+    2018,
+    2019,
+    "XDS Astana"
+   ],
+   [
+    2020,
+    2020,
+    "CCC Team"
+   ],
+   [
+    2021,
+    2022,
+    "Intermarché-Wanty"
+   ],
+   [
+    2023,
+    2024,
+    "Soudal–Safety Jogger"
+   ],
+   [
+    2025,
+    null,
+    "NSN Cycling Team"
+   ]
+  ]
+ },
+ "r-mattia-bais": {
+  "q": "Q47505844",
+  "d": "1996-10-19",
+  "h": 175,
+  "w": 66,
+  "b": "Rovereto",
+  "p": 2020,
+  "t": [
+   [
+    2020,
+    2022,
+    "GW Erco Sportfitness"
+   ],
+   [
+    2023,
+    null,
+    "Team Polti VisitMalta"
+   ]
+  ]
+ },
+ "r-koen-bouwman": {
+  "q": "Q20743580",
+  "d": "1993-12-02",
+  "h": 178,
+  "w": 60,
+  "b": "Ulft",
+  "p": 2016,
+  "t": [
+   [
+    2016,
+    2024,
+    "Visma–Lease a Bike"
+   ],
+   [
+    2025,
+    2026,
+    "Jayco GreenEdge"
+   ],
+   [
+    2027,
+    null,
+    "Unibet Rose Rockets"
+   ]
+  ]
+ },
+ "r-johannes-kulset": {
+  "q": "Q112221124",
+  "d": "2004-04-14",
+  "h": 175,
+  "b": "Oslo",
+  "p": 2024,
+  "t": [
+   [
+    2024,
+    null,
+    "Uno-X Mobility"
+   ]
+  ]
+ },
+ "r-markel-beloki": {
+  "q": "Q122878661",
+  "d": "2005-07-27",
+  "h": 183,
+  "b": "Vitoria-Gasteiz",
+  "p": 2024,
+  "t": [
+   [
+    2024,
+    2026,
+    "EF Education–EasyPost"
+   ],
+   [
+    2027,
+    null,
+    "Netcompany INEOS"
+   ]
+  ]
+ },
+ "r-victor-campenaerts": {
+  "q": "Q16682579",
+  "d": "1991-10-28",
+  "h": 173,
+  "w": 72,
+  "b": "Wilrijk",
+  "p": 2014,
+  "t": [
+   [
+    2014,
+    2015,
+    "Team Flanders-Baloise"
+   ],
+   [
+    2016,
+    2017,
+    "Visma–Lease a Bike"
+   ],
+   [
+    2018,
+    2019,
+    "Lotto–Intermarché"
+   ],
+   [
+    2020,
+    2021,
+    "Qhubeka NextHash"
+   ],
+   [
+    2022,
+    2024,
+    "Lotto–Intermarché"
+   ],
+   [
+    2025,
+    null,
+    "Visma–Lease a Bike"
+   ]
+  ]
+ },
+ "r-michael-leonard": {
+  "q": "Q114451140",
+  "d": "2004-03-26",
+  "h": 170,
+  "b": "Oakville",
+  "p": 2023,
+  "t": [
+   [
+    2023,
+    2025,
+    "Netcompany INEOS"
+   ],
+   [
+    2026,
+    null,
+    "EF Education–EasyPost"
+   ]
+  ]
+ },
+ "r-luca-van-boven": {
+  "q": "Q112209014",
+  "d": "2000-01-06",
+  "h": 179,
+  "b": "Zottegem",
+  "p": 2023,
+  "t": [
+   [
+    2023,
+    2024,
+    "Wagner Bazin WB"
+   ],
+   [
+    2025,
+    2025,
+    "Intermarché-Wanty"
+   ],
+   [
+    2026,
+    null,
+    "Lotto–Intermarché"
+   ]
+  ]
+ },
+ "r-thibaud-gruel": {
+  "q": "Q112960230",
+  "d": "2004-05-01",
+  "h": 180,
+  "b": "Tours",
+  "p": 2024,
+  "t": [
+   [
+    2024,
+    null,
+    "Groupama–FDJ United"
+   ]
+  ]
+ },
+ "r-iuri-leitao": {
+  "q": "Q57986370",
+  "d": "1998-07-03",
+  "h": 175,
+  "b": "Viana do Castelo",
+  "p": 2022,
+  "t": [
+   [
+    2022,
+    null,
+    "Caja Rural-Seguros RGA"
+   ]
+  ]
+ },
+ "r-axel-zingle": {
+  "q": "Q24449734",
+  "d": "1998-12-18",
+  "h": 173,
+  "b": "Mulhouse",
+  "p": 2022,
+  "t": [
+   [
+    2022,
+    2024,
+    "Cofidis"
+   ],
+   [
+    2025,
+    null,
+    "Visma–Lease a Bike"
+   ]
+  ]
+ },
+ "r-fabio-van-den-bossche": {
+  "q": "Q61045746",
+  "d": "2000-09-21",
+  "h": 176,
+  "b": "Ghent",
+  "p": 2020,
+  "t": [
+   [
+    2020,
+    2021,
+    "Team Flanders-Baloise"
+   ],
+   [
+    2022,
+    2025,
+    "Alpecin–Premier Tech"
+   ],
+   [
+    2026,
+    null,
+    "Soudal–Safety Jogger"
+   ]
+  ]
+ },
+ "r-luc-wirtgen": {
+  "q": "Q42529505",
+  "d": "1998-07-07",
+  "h": 179,
+  "b": "Luxembourg",
+  "p": 2020,
+  "t": [
+   [
+    2020,
+    2022,
+    "Wagner Bazin WB"
+   ],
+   [
+    2023,
+    null,
+    "Tudor Pro Cycling Team"
+   ]
+  ]
+ },
+ "r-jon-aberasturi": {
+  "q": "Q1702728",
+  "d": "1989-03-28",
+  "h": 170,
+  "b": "Vitoria-Gasteiz",
+  "p": 2013,
+  "t": [
+   [
+    2013,
+    2013,
+    "Euskaltel-Euskadi"
+   ],
+   [
+    2014,
+    2014,
+    "Orbea"
+   ],
+   [
+    2016,
+    2017,
+    "Team Ukyo"
+   ],
+   [
+    2018,
+    2018,
+    "Euskadi Basque Country-Murias"
+   ],
+   [
+    2019,
+    2021,
+    "Caja Rural-Seguros RGA"
+   ],
+   [
+    2022,
+    2023,
+    "Lidl–Trek"
+   ],
+   [
+    2024,
+    null,
+    "Euskaltel-Euskadi"
+   ]
+  ]
+ },
+ "r-anders-foldager": {
+  "q": "Q102300538",
+  "d": "2001-07-27",
+  "h": 181,
+  "b": "Skive",
+  "p": 2024,
+  "t": [
+   [
+    2024,
+    null,
+    "Jayco GreenEdge"
+   ]
+  ]
+ },
+ "r-steff-cras": {
+  "q": "Q29947764",
+  "d": "1996-02-13",
+  "h": 183,
+  "w": 64,
+  "b": "Geel",
+  "p": 2018,
+  "t": [
+   [
+    2018,
+    2019,
+    "Katusha-Alpecin"
+   ],
+   [
+    2020,
+    2022,
+    "Lotto–Intermarché"
+   ],
+   [
+    2023,
+    2025,
+    "TotalEnergies"
+   ],
+   [
+    2026,
+    null,
+    "Soudal–Safety Jogger"
+   ]
+  ]
+ },
+ "r-pau-miquel": {
+  "q": "Q108458242",
+  "d": "2000-08-20",
+  "h": 180,
+  "b": "Sant Quirze del Vallès",
+  "p": 2022,
+  "t": [
+   [
+    2022,
+    2025,
+    "Equipo Kern Pharma"
+   ],
+   [
+    2026,
+    null,
+    "Bahrain Victorious"
+   ]
+  ]
+ },
+ "r-james-shaw": {
+  "q": "Q25172277",
+  "d": "1996-06-13",
+  "h": 179,
+  "b": "Nottingham",
+  "p": 2017,
+  "t": [
+   [
+    2017,
+    2018,
+    "Lotto–Intermarché"
+   ],
+   [
+    2019,
+    2019,
+    "Swift Carbon Pro Cycling"
+   ],
+   [
+    2020,
+    2020,
+    "Riwal Cycling Team"
+   ],
+   [
+    2021,
+    2021,
+    "Ribble Pro Cycling"
+   ],
+   [
+    2022,
+    2026,
+    "EF Education–EasyPost"
+   ],
+   [
+    2027,
+    null,
+    "Netcompany INEOS"
+   ]
+  ]
+ },
+ "r-reuben-thompson": {
+  "q": "Q100787515",
+  "d": "2001-02-15",
+  "h": 183,
+  "b": "Queenstown",
+  "p": 2023,
+  "t": [
+   [
+    2023,
+    2024,
+    "Groupama–FDJ United"
+   ],
+   [
+    2025,
+    null,
+    "Lotto–Intermarché"
+   ]
+  ]
+ },
+ "r-frank-van-den-broek": {
+  "q": "Q112305371",
+  "d": "2000-12-28",
+  "h": 178,
+  "b": "Warmond",
+  "p": 2024,
+  "t": [
+   [
+    2024,
+    null,
+    "Team Picnic PostNL"
+   ]
+  ]
+ },
+ "r-alberto-dainese": {
+  "q": "Q52146246",
+  "d": "1998-03-25",
+  "h": 176,
+  "w": 70,
+  "b": "Abano Terme",
+  "p": 2020,
+  "t": [
+   [
+    2020,
+    2023,
+    "Team Picnic PostNL"
+   ],
+   [
+    2024,
+    2025,
+    "Tudor Pro Cycling Team"
+   ],
+   [
+    2026,
+    null,
+    "Soudal–Safety Jogger"
+   ]
+  ]
+ },
+ "r-yevgeniy-fedorov": {
+  "q": "Q65559052",
+  "d": "2000-02-16",
+  "h": 193,
+  "w": 80,
+  "b": "Aktobe",
+  "p": 2021,
+  "t": [
+   [
+    2021,
+    null,
+    "XDS Astana"
+   ]
+  ]
+ },
+ "r-aurelien-paret-peintre": {
+  "q": "Q24509899",
+  "d": "1996-02-27",
+  "h": 184,
+  "b": "Annemasse",
+  "p": 2018,
+  "t": [
+   [
+    2018,
+    null,
+    "Decathlon CMA CGM"
+   ]
+  ]
+ },
+ "r-nicolas-vinokurov": {
+  "q": "Q110872621",
+  "d": "2002-07-07",
+  "h": 184,
+  "b": "Nice",
+  "p": 2024,
+  "t": [
+   [
+    2024,
+    null,
+    "XDS Astana"
+   ]
+  ]
+ },
+ "r-arvid-de-kleijn": {
+  "q": "Q23822852",
+  "d": "1994-03-21",
+  "h": 171,
+  "b": "Herveld",
+  "p": 2020,
+  "t": [
+   [
+    2020,
+    2020,
+    "Riwal Cycling Team"
+   ],
+   [
+    2021,
+    2022,
+    "Human Powered Health"
+   ],
+   [
+    2023,
+    null,
+    "Tudor Pro Cycling Team"
+   ]
+  ]
+ },
+ "r-amaury-capiot": {
+  "q": "Q17338499",
+  "d": "1993-06-25",
+  "h": 187,
+  "b": "Tongeren",
+  "p": 2015,
+  "t": [
+   [
+    2015,
+    2020,
+    "Team Flanders-Baloise"
+   ],
+   [
+    2021,
+    2025,
+    "Arkéa-B&B Hotels"
+   ],
+   [
+    2026,
+    null,
+    "Jayco GreenEdge"
+   ]
+  ]
+ },
+ "r-joshua-giddings": {
+  "q": "Q113574348",
+  "d": "2003-07-20",
+  "b": "Nottingham",
+  "p": 2025,
+  "t": [
+   [
+    2025,
+    null,
+    "Lotto–Intermarché"
+   ]
+  ]
+ },
+ "r-pepijn-reinderink": {
+  "q": "Q106498383",
+  "d": "2002-05-04",
+  "h": 181,
+  "w": 66,
+  "b": "Almelo",
+  "p": 2024,
+  "t": [
+   [
+    2024,
+    null,
+    "Soudal–Safety Jogger"
+   ]
+  ]
+ },
+ "r-carl-frederik-bevort": {
+  "q": "Q100327223",
+  "d": "2003-11-24",
+  "b": "Copenhagen",
+  "p": 2024,
+  "t": [
+   [
+    2024,
+    null,
+    "Uno-X Mobility"
+   ]
+  ]
+ },
+ "r-kim-heiduk": {
+  "q": "Q64415127",
+  "d": "2000-03-03",
+  "h": 184,
+  "b": "Herrenberg",
+  "p": 2022,
+  "t": [
+   [
+    2022,
+    null,
+    "Netcompany INEOS"
+   ]
+  ]
+ },
+ "r-simone-consonni": {
+  "q": "Q19938147",
+  "d": "1994-09-12",
+  "h": 165,
+  "w": 60,
+  "b": "Ponte San Pietro",
+  "p": 2013,
+  "t": [
+   [
+    2013,
+    2016,
+    "MBH Bank CSB Telecom Fort"
+   ],
+   [
+    2017,
+    2019,
+    "UAE Team Emirates XRG"
+   ],
+   [
+    2020,
+    2023,
+    "Cofidis"
+   ],
+   [
+    2024,
+    null,
+    "Lidl–Trek"
+   ]
+  ]
+ },
+ "r-samuele-battistella": {
+  "q": "Q54634025",
+  "d": "1998-11-14",
+  "h": 180,
+  "b": "Castelfranco Veneto",
+  "p": 2020,
+  "t": [
+   [
+    2020,
+    2020,
+    "Qhubeka NextHash"
+   ],
+   [
+    2021,
+    2024,
+    "XDS Astana"
+   ],
+   [
+    2025,
+    null,
+    "EF Education–EasyPost"
+   ]
+  ]
+ },
+ "r-clement-venturini": {
+  "r": [
+   78,
+   1060.0
+  ],
+  "q": "Q2980695",
+  "d": "1993-10-16",
+  "h": 165,
+  "w": 60,
+  "b": "Villeurbanne",
+  "p": 2014,
+  "t": [
+   [
+    2014,
+    2017,
+    "Cofidis"
+   ],
+   [
+    2018,
+    2023,
+    "Decathlon CMA CGM"
+   ],
+   [
+    2024,
+    2025,
+    "Arkéa-B&B Hotels"
+   ],
+   [
+    2026,
+    2026,
+    "Unibet Rose Rockets"
+   ],
+   [
+    2027,
+    null,
+    "Lotto–Intermarché"
+   ]
+  ]
+ },
+ "r-alan-hatherly": {
+  "q": "Q26605655",
+  "d": "1996-03-15",
+  "h": 178,
+  "w": 62,
+  "b": "Durban",
+  "p": 2025,
+  "t": [
+   [
+    2025,
+    null,
+    "Jayco GreenEdge"
+   ]
+  ]
+ },
+ "r-benjamin-thomas": {
+  "q": "Q18342129",
+  "d": "1995-09-12",
+  "h": 179,
+  "b": "Lavaur",
+  "p": 2018,
+  "t": [
+   [
+    2018,
+    2021,
+    "Groupama–FDJ United"
+   ],
+   [
+    2022,
+    null,
+    "Cofidis"
+   ]
+  ]
+ },
+ "r-stian-fredheim": {
+  "q": "Q109212222",
+  "d": "2003-03-23",
+  "h": 183,
+  "w": 72,
+  "b": "Kristiansand Municipality",
+  "p": 2023,
+  "t": [
+   [
+    2023,
+    null,
+    "Uno-X Mobility"
+   ]
+  ]
+ },
+ "r-brieuc-rolland": {
+  "q": "Q114640317",
+  "d": "2003-08-13",
+  "b": "Rennes",
+  "p": 2025,
+  "t": [
+   [
+    2025,
+    null,
+    "Groupama–FDJ United"
+   ]
+  ]
+ },
+ "r-julien-bernard": {
+  "q": "Q20895645",
+  "d": "1992-03-17",
+  "h": 176,
+  "w": 60,
+  "b": "Nevers",
+  "p": 2016,
+  "t": [
+   [
+    2016,
+    null,
+    "Lidl–Trek"
+   ]
+  ]
+ },
+ "r-emanuel-buchmann": {
+  "q": "Q18169741",
+  "d": "1992-11-18",
+  "h": 181,
+  "w": 62,
+  "b": "Ravensburg",
+  "p": 2015,
+  "t": [
+   [
+    2015,
+    2024,
+    "Red Bull–Bora–Hansgrohe"
+   ],
+   [
+    2025,
+    null,
+    "Cofidis"
+   ]
+  ]
+ },
+ "r-kevin-vermaerke": {
+  "q": "Q56760318",
+  "d": "2000-10-16",
+  "h": 179,
+  "b": "Rancho Santa Margarita",
+  "p": 2019,
+  "t": [
+   [
+    2019,
+    2020,
+    "Hagens Berman Jayco"
+   ],
+   [
+    2021,
+    2025,
+    "Team Picnic PostNL"
+   ],
+   [
+    2026,
+    null,
+    "UAE Team Emirates XRG"
+   ]
+  ]
+ },
+ "r-rudy-molard": {
+  "q": "Q282045",
+  "d": "1989-09-17",
+  "h": 178,
+  "w": 62,
+  "b": "Gleizé",
+  "p": 2012,
+  "t": [
+   [
+    2012,
+    2016,
+    "Cofidis"
+   ],
+   [
+    2017,
+    2026,
+    "Groupama–FDJ United"
+   ]
+  ]
+ },
+ "r-henri-francois-renard-haquin": {
+  "q": "Q126927936",
+  "d": "2002-12-12",
+  "h": 185,
+  "b": "Val-de-Meuse",
+  "p": 2025,
+  "t": [
+   [
+    2025,
+    2025,
+    "Wagner Bazin WB"
+   ],
+   [
+    2026,
+    null,
+    "Team Picnic PostNL"
+   ]
+  ]
+ },
+ "r-vlad-van-mechelen": {
+  "q": "Q108675205",
+  "d": "2004-06-02",
+  "h": 172,
+  "b": "Leuven",
+  "p": 2025,
+  "t": [
+   [
+    2025,
+    null,
+    "Bahrain Victorious"
+   ]
+  ]
+ },
+ "r-matteo-vercher": {
+  "q": "Q113387691",
+  "d": "2001-01-26",
+  "h": 171,
+  "b": "Lyon",
+  "p": 2023,
+  "t": [
+   [
+    2023,
+    2026,
+    "TotalEnergies"
+   ],
+   [
+    2027,
+    null,
+    "Burgos-Burpellet-BH"
+   ]
+  ]
+ },
+ "r-lars-craps": {
+  "q": "Q116854579",
+  "d": "2001-10-17",
+  "h": 184,
+  "b": "Leuven",
+  "p": 2024,
+  "t": [
+   [
+    2024,
+    2024,
+    "Team Flanders-Baloise"
+   ],
+   [
+    2025,
+    null,
+    "Lotto–Intermarché"
+   ]
+  ]
+ },
+ "r-jan-castellon": {
+  "q": "Q130372533",
+  "d": "2003-07-31",
+  "b": "Alpicat",
+  "p": 2025,
+  "t": [
+   [
+    2025,
+    null,
+    "Caja Rural-Seguros RGA"
+   ]
+  ]
+ },
+ "r-pablo-torres": {
+  "q": "Q123740964",
+  "d": "2005-11-10",
+  "b": "Madrid",
+  "p": 2025,
+  "t": [
+   [
+    2025,
+    null,
+    "UAE Team Emirates XRG"
+   ]
+  ]
+ },
+ "r-lennart-jasch": {
+  "q": "Q130613423",
+  "d": "2000-11-14",
+  "b": "Prien am Chiemsee",
+  "p": 2026,
+  "t": [
+   [
+    2026,
+    2026,
+    "Tudor Pro Cycling Team U23"
+   ],
+   [
+    2026,
+    null,
+    "Tudor Pro Cycling Team"
+   ]
+  ]
+ },
+ "r-marius-mayrhofer": {
+  "q": "Q56760276",
+  "d": "2000-09-18",
+  "h": 180,
+  "b": "Tübingen",
+  "p": 2022,
+  "t": [
+   [
+    2022,
+    2023,
+    "Team Picnic PostNL"
+   ],
+   [
+    2024,
+    null,
+    "Tudor Pro Cycling Team"
+   ]
+  ]
+ },
+ "r-joseph-blackmore": {
+  "q": "Q113437901",
+  "d": "2003-02-23",
+  "b": "Sidcup",
+  "p": 2024,
+  "t": [
+   [
+    2024,
+    2024,
+    "NSN Development Team"
+   ],
+   [
+    2024,
+    2026,
+    "NSN Cycling Team"
+   ],
+   [
+    2027,
+    null,
+    "Netcompany INEOS"
+   ]
+  ]
+ },
+ "r-anders-halland-johannessen": {
+  "q": "Q98716252",
+  "d": "1999-08-23",
+  "h": 176,
+  "b": "Drøbak",
+  "p": 2022,
+  "t": [
+   [
+    2022,
+    null,
+    "Uno-X Mobility"
+   ]
+  ]
+ },
+ "r-mathieu-burgaudeau": {
+  "q": "Q35255311",
+  "d": "1998-11-17",
+  "h": 168,
+  "b": "Noirmoutier-en-l'Île",
+  "p": 2019,
+  "t": [
+   [
+    2019,
+    2026,
+    "TotalEnergies"
+   ],
+   [
+    2027,
+    null,
+    "Burgos-Burpellet-BH"
+   ]
+  ]
+ },
+ "r-valentin-madouas": {
+  "q": "Q20670099",
+  "d": "1996-07-12",
+  "h": 178,
+  "b": "Brest",
+  "p": 2018,
+  "t": [
+   [
+    2018,
+    2026,
+    "Groupama–FDJ United"
+   ],
+   [
+    2027,
+    null,
+    "Cofidis"
+   ]
+  ]
+ },
+ "r-pascal-eenkhoorn": {
+  "q": "Q27043871",
+  "d": "1997-02-08",
+  "h": 185,
+  "w": 70,
+  "b": "Zwolle",
+  "p": 2018,
+  "t": [
+   [
+    2018,
+    2022,
+    "Visma–Lease a Bike"
+   ],
+   [
+    2023,
+    2024,
+    "Lotto–Intermarché"
+   ],
+   [
+    2025,
+    null,
+    "Soudal–Safety Jogger"
+   ]
+  ]
+ },
+ "r-dylan-teuns": {
+  "q": "Q16802251",
+  "d": "1992-03-01",
+  "h": 181,
+  "w": 64,
+  "b": "Diest",
+  "p": 2015,
+  "t": [
+   [
+    2015,
+    2018,
+    "CCC Team"
+   ],
+   [
+    2019,
+    2022,
+    "Bahrain Victorious"
+   ],
+   [
+    2022,
+    2024,
+    "NSN Cycling Team"
+   ],
+   [
+    2025,
+    2026,
+    "Cofidis"
+   ]
+  ]
+ },
+ "r-will-barta": {
+  "q": "Q21095955",
+  "d": "1996-01-04",
+  "h": 175,
+  "w": 61,
+  "b": "Boise",
+  "p": 2015,
+  "t": [
+   [
+    2015,
+    2018,
+    "Hagens Berman Jayco"
+   ],
+   [
+    2019,
+    2020,
+    "CCC Team"
+   ],
+   [
+    2021,
+    2021,
+    "EF Education–EasyPost"
+   ],
+   [
+    2022,
+    2025,
+    "Movistar"
+   ],
+   [
+    2026,
+    null,
+    "Tudor Pro Cycling Team"
+   ]
+  ]
+ },
+ "r-rasmus-s-jberg-pedersen": {
+  "q": "Q106366863",
+  "d": "2002-07-09",
+  "h": 180,
+  "b": "Esbjerg",
+  "p": 2025,
+  "t": [
+   [
+    2025,
+    null,
+    "Decathlon CMA CGM"
+   ]
+  ]
+ },
+ "r-jasha-sutterlin": {
+  "q": "Q3162848",
+  "d": "1992-11-04",
+  "h": 184,
+  "w": 78,
+  "b": "Freiburg im Breisgau",
+  "p": 2014,
+  "t": [
+   [
+    2014,
+    2019,
+    "Movistar"
+   ],
+   [
+    2020,
+    2021,
+    "Team Picnic PostNL"
+   ],
+   [
+    2022,
+    2024,
+    "Bahrain Victorious"
+   ],
+   [
+    2025,
+    2026,
+    "Jayco GreenEdge"
+   ],
+   [
+    2027,
+    null,
+    "Netcompany INEOS"
+   ]
+  ]
+ },
+ "r-marcin-budzinski": {
+  "q": "Q66625353",
+  "d": "1998-04-24",
+  "h": 178,
+  "b": "Opoczno",
+  "p": 2026,
+  "t": [
+   [
+    2026,
+    null,
+    "MBH Bank CSB Telecom Fort"
+   ]
+  ]
+ },
+ "r-pier-andre-cote": {
+  "q": "Q29454208",
+  "d": "1997-04-24",
+  "h": 183,
+  "b": "Gaspé",
+  "p": 2019,
+  "t": [
+   [
+    2019,
+    2023,
+    "Human Powered Health"
+   ],
+   [
+    2024,
+    2024,
+    "NSN Development Team"
+   ],
+   [
+    2025,
+    null,
+    "NSN Cycling Team"
+   ]
+  ]
+ },
+ "r-johannes-staune-mittet": {
+  "q": "Q107109107",
+  "d": "2002-01-18",
+  "h": 182,
+  "b": "Lillehammer",
+  "p": 2024,
+  "t": [
+   [
+    2024,
+    2024,
+    "Visma–Lease a Bike"
+   ],
+   [
+    2025,
+    null,
+    "Decathlon CMA CGM"
+   ]
+  ]
+ },
+ "r-marceli-bogus-awski": {
+  "q": "Q56045939",
+  "d": "1997-09-07",
+  "h": 183,
+  "b": "Opoczno",
+  "t": [
+   [
+    2016,
+    2017,
+    "Volkswagen MTB Team"
+   ],
+   [
+    2018,
+    2020,
+    "Run & Race-Solarpur"
+   ],
+   [
+    2021,
+    2022,
+    "Mazowsze Serce Polski"
+   ],
+   [
+    2023,
+    2024,
+    "Alpecin-Premier Tech Development Team"
+   ],
+   [
+    2025,
+    null,
+    "ATT Investments"
+   ]
+  ]
+ },
+ "r-aaron-dockx": {
+  "q": "Q111077092",
+  "d": "2004-06-28",
+  "h": 173,
+  "p": 2026,
+  "t": [
+   [
+    2026,
+    null,
+    "Alpecin–Premier Tech"
+   ]
+  ]
+ },
+ "r-fabio-christen": {
+  "q": "Q103529082",
+  "d": "2002-06-29",
+  "h": 184,
+  "b": "Leuggern",
+  "p": 2023,
+  "t": [
+   [
+    2023,
+    null,
+    "Pinarello-Q36.5 Pro Cycling Team"
+   ]
+  ]
+ },
+ "r-callum-thornley": {
+  "q": "Q116619452",
+  "d": "2003-08-05",
+  "h": 190,
+  "b": "Peebles",
+  "p": 2026,
+  "t": [
+   [
+    2026,
+    null,
+    "Red Bull–Bora–Hansgrohe"
+   ]
+  ]
+ },
+ "r-arthur-kluckers": {
+  "q": "Q76662308",
+  "d": "2000-03-15",
+  "h": 192,
+  "b": "Luxembourg",
+  "p": 2023,
+  "t": [
+   [
+    2023,
+    null,
+    "Tudor Pro Cycling Team"
+   ]
+  ]
+ },
+ "r-milan-menten": {
+  "q": "Q29054114",
+  "d": "1996-10-31",
+  "h": 174,
+  "b": "Bilzen",
+  "p": 2018,
+  "t": [
+   [
+    2018,
+    2020,
+    "Team Flanders-Baloise"
+   ],
+   [
+    2021,
+    2022,
+    "Wagner Bazin WB"
+   ],
+   [
+    2023,
+    null,
+    "Lotto–Intermarché"
+   ]
+  ]
+ },
+ "r-thibault-guernalec": {
+  "q": "Q27055427",
+  "d": "1997-07-31",
+  "h": 185,
+  "b": "Châteaulin",
+  "p": 2018,
+  "t": [
+   [
+    2018,
+    2018,
+    "Pays de Dinan"
+   ],
+   [
+    2018,
+    2025,
+    "Arkéa-B&B Hotels"
+   ],
+   [
+    2026,
+    2026,
+    "TotalEnergies"
+   ]
+  ]
+ },
+ "r-ivo-oliveira": {
+  "q": "Q19628922",
+  "d": "1996-09-05",
+  "h": 185,
+  "w": 68,
+  "b": "Vila Nova de Gaia",
+  "p": 2017,
+  "t": [
+   [
+    2017,
+    2018,
+    "Hagens Berman Jayco"
+   ],
+   [
+    2019,
+    null,
+    "UAE Team Emirates XRG"
+   ]
+  ]
+ },
+ "r-davide-toneatti": {
+  "q": "Q110872500",
+  "d": "2001-04-09",
+  "h": 181,
+  "b": "Tolmezzo",
+  "p": 2025,
+  "t": [
+   [
+    2025,
+    null,
+    "XDS Astana"
+   ]
+  ]
+ },
+ "r-nairo-quintana": {
+  "q": "Q511856",
+  "d": "1990-02-04",
+  "h": 166,
+  "w": 58,
+  "b": "Boyacá",
+  "p": 2010,
+  "t": [
+   [
+    2010,
+    2011,
+    "Manzana Postobón Team"
+   ],
+   [
+    2012,
+    2019,
+    "Movistar"
+   ],
+   [
+    2020,
+    2022,
+    "Arkéa-B&B Hotels"
+   ],
+   [
+    2024,
+    2026,
+    "Movistar"
+   ]
+  ]
+ },
+ "r-jefferson-alexander-cepeda": {
+  "q": "Q62576160",
+  "d": "1998-06-16",
+  "h": 164,
+  "w": 56,
+  "b": "El Playón de San Francisco",
+  "p": 2020,
+  "t": [
+   [
+    2020,
+    2022,
+    "GW Erco Sportfitness"
+   ],
+   [
+    2022,
+    null,
+    "EF Education–EasyPost"
+   ]
+  ]
+ },
+ "r-rainer-kepplinger": {
+  "q": "Q81492059",
+  "d": "1997-08-19",
+  "h": 179,
+  "b": "Walding",
+  "p": 2023,
+  "t": [
+   [
+    2023,
+    null,
+    "Bahrain Victorious"
+   ]
+  ]
+ },
+ "r-george-bennett": {
+  "q": "Q1506978",
+  "d": "1990-04-07",
+  "h": 180,
+  "w": 58,
+  "b": "Nelson",
+  "p": 2011,
+  "t": [
+   [
+    2011,
+    2011,
+    "Hagens Berman Jayco"
+   ],
+   [
+    2012,
+    2013,
+    "Lidl–Trek"
+   ],
+   [
+    2014,
+    2014,
+    "Cannondale Pro Cycling Team"
+   ],
+   [
+    2015,
+    2021,
+    "Visma–Lease a Bike"
+   ],
+   [
+    2022,
+    2023,
+    "UAE Team Emirates XRG"
+   ],
+   [
+    2024,
+    null,
+    "NSN Cycling Team"
+   ]
+  ]
+ },
+ "r-finlay-pickering": {
+  "q": "Q108637001",
+  "d": "2003-01-27",
+  "b": "Cottingham",
+  "p": 2024,
+  "t": [
+   [
+    2024,
+    2025,
+    "Bahrain Victorious"
+   ],
+   [
+    2026,
+    null,
+    "Jayco GreenEdge"
+   ]
+  ]
+ },
+ "r-sander-de-pestel": {
+  "q": "Q71848347",
+  "d": "1998-10-11",
+  "h": 184,
+  "b": "Sint-Niklaas",
+  "p": 2020,
+  "t": [
+   [
+    2020,
+    2023,
+    "Team Flanders-Baloise"
+   ],
+   [
+    2024,
+    null,
+    "Decathlon CMA CGM"
+   ]
+  ]
+ },
+ "r-gianluca-pollefliet": {
+  "q": "Q111133754",
+  "d": "2002-01-28",
+  "h": 180,
+  "b": "Bornem",
+  "p": 2024,
+  "t": [
+   [
+    2024,
+    2026,
+    "Decathlon CMA CGM"
+   ],
+   [
+    2027,
+    null,
+    "Tarteletto-Isorex"
+   ]
+  ]
+ },
+ "r-leandre-lozouet": {
+  "q": "Q113503258",
+  "d": "2004-09-03",
+  "b": "Cherbourg-Octeville",
+  "p": 2025,
+  "t": [
+   [
+    2025,
+    2025,
+    "Arkéa-B&B Hotels"
+   ],
+   [
+    2026,
+    null,
+    "CIC Pro Cycling Academy"
+   ]
+  ]
+ },
+ "r-andrea-pasqualon": {
+  "q": "Q494664",
+  "d": "1988-01-02",
+  "h": 174,
+  "b": "Bassano del Grappa",
+  "p": 2011,
+  "t": [
+   [
+    2011,
+    2013,
+    "Bardiani CSF 7 Saber"
+   ],
+   [
+    2014,
+    2014,
+    "D'Amico UM Tools"
+   ],
+   [
+    2015,
+    2016,
+    "Akros-Excelsior-Thömus"
+   ],
+   [
+    2017,
+    2022,
+    "Intermarché-Wanty"
+   ],
+   [
+    2023,
+    null,
+    "Bahrain Victorious"
+   ]
+  ]
+ },
+ "r-itamar-einhorn": {
+  "q": "Q36112057",
+  "d": "1997-09-20",
+  "h": 172,
+  "b": "Modi'in-Maccabim-Re'ut",
+  "p": 2019,
+  "t": [
+   [
+    2019,
+    2019,
+    "Côtes d'Armor-Marie Morin"
+   ],
+   [
+    2019,
+    2026,
+    "NSN Cycling Team"
+   ],
+   [
+    2027,
+    null,
+    "Solution Tech-NIPPO Rali"
+   ]
+  ]
+ },
+ "r-cyril-barthe": {
+  "q": "Q31271168",
+  "d": "1996-02-14",
+  "h": 184,
+  "b": "Sauveterre-de-Béarn",
+  "p": 2015,
+  "t": [
+   [
+    2015,
+    2017,
+    "Euskaltel-Euskadi"
+   ],
+   [
+    2018,
+    2019,
+    "Euskadi Basque Country-Murias"
+   ],
+   [
+    2020,
+    2022,
+    "B&B Hotels p/b KTM"
+   ],
+   [
+    2023,
+    2023,
+    "Burgos-Burpellet-BH"
+   ],
+   [
+    2024,
+    null,
+    "Groupama–FDJ United"
+   ]
+  ]
+ },
+ "r-sebastian-kolze-changizi": {
+  "q": "Q58841531",
+  "d": "2000-12-29",
+  "h": 181,
+  "b": "Silkeborg",
+  "p": 2023,
+  "t": [
+   [
+    2023,
+    null,
+    "Tudor Pro Cycling Team"
+   ]
+  ]
+ },
+ "r-loe-van-belle": {
+  "q": "Q107109403",
+  "d": "2002-01-24",
+  "h": 184,
+  "b": "Zoetermeer",
+  "p": 2024,
+  "t": [
+   [
+    2024,
+    null,
+    "Visma–Lease a Bike"
+   ]
+  ]
+ },
+ "r-dion-smith": {
+  "q": "Q18123608",
+  "d": "1993-03-03",
+  "h": 179,
+  "w": 67,
+  "b": "Taupaki",
+  "p": 2014,
+  "t": [
+   [
+    2014,
+    2015,
+    "Holowesko-Citadel-Hincapie Sportswear"
+   ],
+   [
+    2016,
+    2016,
+    "ONE"
+   ],
+   [
+    2017,
+    2018,
+    "Intermarché-Wanty"
+   ],
+   [
+    2019,
+    2022,
+    "Jayco GreenEdge"
+   ],
+   [
+    2023,
+    2025,
+    "Intermarché-Wanty"
+   ],
+   [
+    2026,
+    null,
+    "NSN Cycling Team"
+   ]
+  ]
+ },
+ "r-harold-martin-lopez": {
+  "q": "Q84632377",
+  "d": "2000-12-03",
+  "h": 160,
+  "b": "Ibarra",
+  "p": 2024,
+  "t": [
+   [
+    2024,
+    null,
+    "XDS Astana"
+   ]
+  ]
+ },
+ "r-eric-fagundez": {
+  "q": "Q63253061",
+  "d": "1998-08-19",
+  "b": "Vergara",
+  "p": 2023,
+  "t": [
+   [
+    2023,
+    null,
+    "Burgos-Burpellet-BH"
+   ]
+  ]
+ },
+ "r-sylvain-moniquet": {
+  "q": "Q27980542",
+  "d": "1998-01-14",
+  "h": 175,
+  "b": "Namur",
+  "p": 2021,
+  "t": [
+   [
+    2021,
+    2024,
+    "Lotto–Intermarché"
+   ],
+   [
+    2025,
+    null,
+    "Cofidis"
+   ]
+  ]
+ },
+ "r-antoine-l-hote": {
+  "q": "Q123378314",
+  "d": "2005-05-27",
+  "b": "Beuvry",
+  "p": 2026,
+  "t": [
+   [
+    2026,
+    null,
+    "Decathlon CMA CGM"
+   ]
+  ]
+ },
+ "r-noa-isidore": {
+  "q": "Q114342427",
+  "d": "2004-09-17",
+  "h": 180,
+  "b": "Troyes",
+  "p": 2025,
+  "t": [
+   [
+    2025,
+    null,
+    "Decathlon CMA CGM"
+   ]
+  ]
+ },
+ "r-sergi-darder": {
+  "q": "Q124317911",
+  "d": "2003-06-30",
+  "b": "Barcelona",
+  "p": 2022,
+  "t": [
+   [
+    2022,
+    2023,
+    "GW Erco Sportfitness"
+   ],
+   [
+    2024,
+    2024,
+    "Illes Balears Arabay Cycling"
+   ],
+   [
+    2025,
+    null,
+    "Caja Rural-Seguros RGA"
+   ]
+  ]
+ },
+ "r-michel-hessmann": {
+  "q": "Q56739764",
+  "d": "2001-04-06",
+  "h": 190,
+  "b": "Münster",
+  "p": 2022,
+  "t": [
+   [
+    2022,
+    2024,
+    "Visma–Lease a Bike"
+   ],
+   [
+    2025,
+    null,
+    "Movistar"
+   ]
+  ]
+ },
+ "r-mark-stewart": {
+  "q": "Q21899383",
+  "d": "1995-08-25",
+  "h": 180,
+  "b": "Dundee",
+  "p": 2022,
+  "t": [
+   [
+    2022,
+    2023,
+    "Bolton Equities Black Spoke Pro Cycling"
+   ],
+   [
+    2024,
+    2025,
+    "Solution Tech-NIPPO Rali"
+   ],
+   [
+    2026,
+    null,
+    "Modern Adventure Pro Cycling"
+   ]
+  ]
+ },
+ "r-david-gonzalez": {
+  "q": "Q57304485",
+  "d": "1996-02-21",
+  "h": 180,
+  "b": "Fontiveros",
+  "p": 2019,
+  "t": [
+   [
+    2019,
+    2024,
+    "Caja Rural-Seguros RGA"
+   ],
+   [
+    2025,
+    null,
+    "Pinarello-Q36.5 Pro Cycling Team"
+   ]
+  ]
+ },
+ "r-mathieu-kockelmann": {
+  "q": "Q112960070",
+  "d": "2004-01-31",
+  "h": 180,
+  "b": "Schouweiler",
+  "p": 2026,
+  "t": [
+   [
+    2026,
+    null,
+    "Lotto–Intermarché"
+   ]
+  ]
+ },
+ "r-senna-remijn": {
+  "q": "Q132131446",
+  "d": "2006-01-22",
+  "b": "Wolphaartsdijk",
+  "p": 2026,
+  "t": [
+   [
+    2026,
+    null,
+    "Alpecin–Premier Tech"
+   ]
+  ]
+ },
+ "r-elia-viviani": {
+  "q": "Q931556",
+  "d": "1989-02-07",
+  "h": 178,
+  "w": 67,
+  "b": "Isola della Scala",
+  "p": 2008,
+  "t": [
+   [
+    2008,
+    2010,
+    "Akros-Excelsior-Thömus"
+   ],
+   [
+    2010,
+    2014,
+    "Cannondale Pro Cycling Team"
+   ],
+   [
+    2015,
+    2017,
+    "Netcompany INEOS"
+   ],
+   [
+    2018,
+    2019,
+    "Soudal–Safety Jogger"
+   ],
+   [
+    2020,
+    2021,
+    "Cofidis"
+   ],
+   [
+    2022,
+    2024,
+    "Netcompany INEOS"
+   ],
+   [
+    2025,
+    2025,
+    "Lotto–Intermarché"
+   ]
+  ]
+ },
+ "r-archie-ryan": {
+  "q": "Q98931255",
+  "d": "2001-11-16",
+  "h": 173,
+  "b": "Sydney",
+  "p": 2024,
+  "t": [
+   [
+    2024,
+    null,
+    "EF Education–EasyPost"
+   ]
+  ]
+ },
+ "r-damien-howson": {
+  "q": "Q1853619",
+  "d": "1992-08-13",
+  "h": 188,
+  "b": "Adelaide",
+  "p": 2014,
+  "t": [
+   [
+    2014,
+    2022,
+    "Jayco GreenEdge"
+   ],
+   [
+    2023,
+    null,
+    "Pinarello-Q36.5 Pro Cycling Team"
+   ]
+  ]
+ },
+ "r-abel-balderstone": {
+  "q": "Q113497523",
+  "d": "2000-07-07",
+  "h": 180,
+  "b": "Ullastrell",
+  "p": 2023,
+  "t": [
+   [
+    2023,
+    2026,
+    "Caja Rural-Seguros RGA"
+   ],
+   [
+    2027,
+    null,
+    "UAE Team Emirates XRG"
+   ]
+  ]
+ },
+ "r-bob-jungels": {
+  "q": "Q888024",
+  "d": "1992-09-22",
+  "h": 189,
+  "w": 70,
+  "b": "Rollingen",
+  "p": 2013,
+  "t": [
+   [
+    2013,
+    2015,
+    "Lidl–Trek"
+   ],
+   [
+    2016,
+    2020,
+    "Soudal–Safety Jogger"
+   ],
+   [
+    2021,
+    2022,
+    "Decathlon CMA CGM"
+   ],
+   [
+    2023,
+    2024,
+    "Red Bull–Bora–Hansgrohe"
+   ],
+   [
+    2025,
+    null,
+    "Netcompany INEOS"
+   ]
+  ]
+ },
+ "r-jenthe-biermans": {
+  "q": "Q18571962",
+  "d": "1995-10-30",
+  "h": 184,
+  "w": 78,
+  "b": "Geel",
+  "p": 2017,
+  "t": [
+   [
+    2017,
+    2019,
+    "Katusha-Alpecin"
+   ],
+   [
+    2020,
+    2022,
+    "NSN Cycling Team"
+   ],
+   [
+    2023,
+    2025,
+    "Arkéa-B&B Hotels"
+   ],
+   [
+    2026,
+    null,
+    "Cofidis"
+   ]
+  ]
+ },
+ "r-jordan-labrosse": {
+  "q": "Q99901527",
+  "d": "2002-09-15",
+  "h": 178,
+  "b": "Cours-la-Ville",
+  "p": 2023,
+  "t": [
+   [
+    2023,
+    null,
+    "Decathlon CMA CGM"
+   ]
+  ]
+ },
+ "r-bjoern-koerdt": {
+  "q": "Q127699041",
+  "d": "2004-07-20",
+  "b": "Leeds",
+  "p": 2025,
+  "t": [
+   [
+    2025,
+    null,
+    "Team Picnic PostNL"
+   ]
+  ]
+ },
+ "r-eduardo-sepulveda": {
+  "q": "Q3048374",
+  "d": "1991-06-13",
+  "h": 173,
+  "w": 58,
+  "b": "Rawson",
+  "p": 2013,
+  "t": [
+   [
+    2013,
+    2017,
+    "Arkéa-B&B Hotels"
+   ],
+   [
+    2018,
+    2020,
+    "Movistar"
+   ],
+   [
+    2021,
+    2022,
+    "GW Erco Sportfitness"
+   ],
+   [
+    2023,
+    2025,
+    "Lotto–Intermarché"
+   ],
+   [
+    2026,
+    null,
+    "Li Ning Star Cycling Team"
+   ]
+  ]
+ },
+ "r-oscar-chamberlain": {
+  "q": "Q116971559",
+  "d": "2005-01-15",
+  "h": 194,
+  "b": "Canberra",
+  "p": 2025,
+  "t": [
+   [
+    2025,
+    null,
+    "Decathlon CMA CGM"
+   ]
+  ]
+ },
+ "r-alexey-lutsenko": {
+  "q": "Q128239",
+  "d": "1992-09-07",
+  "h": 175,
+  "w": 70,
+  "b": "Bolshaya Malyshka",
+  "p": 2013,
+  "t": [
+   [
+    2013,
+    2024,
+    "XDS Astana"
+   ],
+   [
+    2025,
+    null,
+    "NSN Cycling Team"
+   ]
+  ]
+ },
+ "r-gregor-muhlberger": {
+  "q": "Q16069426",
+  "d": "1994-04-04",
+  "h": 180,
+  "w": 64,
+  "b": "Haidershofen",
+  "p": 2016,
+  "t": [
+   [
+    2016,
+    2020,
+    "Red Bull–Bora–Hansgrohe"
+   ],
+   [
+    2021,
+    2025,
+    "Movistar"
+   ],
+   [
+    2026,
+    2026,
+    "Decathlon CMA CGM"
+   ],
+   [
+    2027,
+    null,
+    "Lidl–Trek"
+   ]
+  ]
+ },
+ "r-simon-dalby": {
+  "q": "Q107473830",
+  "d": "2003-01-29",
+  "b": "Holstebro",
+  "p": 2025,
+  "t": [
+   [
+    2025,
+    null,
+    "Uno-X Mobility"
+   ]
+  ]
+ },
+ "r-ivan-sosa": {
+  "q": "Q28091150",
+  "d": "1997-10-31",
+  "h": 168,
+  "b": "Pasca",
+  "p": 2017,
+  "t": [
+   [
+    2017,
+    2018,
+    "GW Erco Sportfitness"
+   ],
+   [
+    2019,
+    2021,
+    "Netcompany INEOS"
+   ],
+   [
+    2022,
+    2024,
+    "Movistar"
+   ],
+   [
+    2025,
+    2026,
+    "Equipo Kern Pharma"
+   ],
+   [
+    2027,
+    null,
+    "EF Education–EasyPost"
+   ]
+  ]
+ },
+ "r-alessandro-covi": {
+  "q": "Q54877761",
+  "d": "1998-09-28",
+  "h": 176,
+  "w": 66,
+  "b": "Borgomanero",
+  "p": 2017,
+  "t": [
+   [
+    2017,
+    2019,
+    "MBH Bank CSB Telecom Fort"
+   ],
+   [
+    2020,
+    2025,
+    "UAE Team Emirates XRG"
+   ],
+   [
+    2026,
+    null,
+    "Jayco GreenEdge"
+   ]
+  ]
+ },
+ "r-cesar-macias": {
+  "q": "Q124680099",
+  "d": "2003-09-17",
+  "b": "Guadalajara",
+  "p": 2026,
+  "t": [
+   [
+    2026,
+    null,
+    "Burgos-Burpellet-BH"
+   ]
+  ]
+ },
+ "r-guillaume-martin-guyonnet": {
+  "q": "Q17614937",
+  "d": "1993-06-09",
+  "h": 173,
+  "w": 55,
+  "b": "Paris",
+  "p": 2016,
+  "t": [
+   [
+    2016,
+    2019,
+    "Intermarché-Wanty"
+   ],
+   [
+    2020,
+    2024,
+    "Cofidis"
+   ],
+   [
+    2025,
+    2026,
+    "Groupama–FDJ United"
+   ],
+   [
+    2027,
+    null,
+    "Lotto–Intermarché"
+   ]
+  ]
+ },
+ "r-chris-hamilton": {
+  "q": "Q22211434",
+  "d": "1995-05-18",
+  "h": 178,
+  "w": 70,
+  "b": "Bendigo",
+  "p": 2017,
+  "t": [
+   [
+    2017,
+    null,
+    "Team Picnic PostNL"
+   ]
+  ]
+ },
+ "r-sergio-samitier": {
+  "q": "Q36696785",
+  "d": "1995-08-31",
+  "h": 181,
+  "w": 63,
+  "b": "Barbastro",
+  "p": 2018,
+  "t": [
+   [
+    2018,
+    2019,
+    "Euskadi Basque Country-Murias"
+   ],
+   [
+    2020,
+    2024,
+    "Movistar"
+   ],
+   [
+    2025,
+    null,
+    "Cofidis"
+   ]
+  ]
+ },
+ "r-juan-felipe-rodriguez": {
+  "q": "Q126900242",
+  "d": "2003-11-05",
+  "b": "Tenjo",
+  "p": 2026,
+  "t": [
+   [
+    2026,
+    2026,
+    "EF Education-Aevolo"
+   ],
+   [
+    2026,
+    null,
+    "EF Education–EasyPost"
+   ]
+  ]
+ },
+ "r-maurice-ballerstedt": {
+  "q": "Q60438993",
+  "d": "2001-01-16",
+  "h": 185,
+  "b": "Berlin",
+  "p": 2022,
+  "t": [
+   [
+    2022,
+    null,
+    "Alpecin–Premier Tech"
+   ]
+  ]
+ },
+ "r-lennert-belmans": {
+  "q": "Q110832125",
+  "d": "2002-02-15",
+  "h": 189,
+  "b": "Wechelderzande",
+  "p": 2026,
+  "t": [
+   [
+    2026,
+    null,
+    "Alpecin–Premier Tech"
+   ]
+  ]
+ },
+ "r-lindsay-de-vylder": {
+  "q": "Q24045794",
+  "d": "1995-05-30",
+  "h": 183,
+  "b": "Wetteren",
+  "p": 2017,
+  "t": [
+   [
+    2017,
+    2025,
+    "Team Flanders-Baloise"
+   ],
+   [
+    2026,
+    null,
+    "Alpecin–Premier Tech"
+   ]
+  ]
+ },
+ "r-jonas-geens": {
+  "q": "Q115520677",
+  "d": "1999-01-04",
+  "b": "Duffel",
+  "p": 2025,
+  "t": [
+   [
+    2025,
+    2025,
+    "Team Flanders-Baloise"
+   ],
+   [
+    2026,
+    null,
+    "Alpecin–Premier Tech"
+   ]
+  ]
+ },
+ "r-michael-gogl": {
+  "q": "Q18331888",
+  "d": "1993-11-04",
+  "h": 186,
+  "b": "Gmunden",
+  "p": 2016,
+  "t": [
+   [
+    2016,
+    2016,
+    "Tinkoff"
+   ],
+   [
+    2017,
+    2019,
+    "Lidl–Trek"
+   ],
+   [
+    2020,
+    2021,
+    "Qhubeka NextHash"
+   ],
+   [
+    2022,
+    null,
+    "Alpecin–Premier Tech"
+   ]
+  ]
+ },
+ "r-hugo-houle": {
+  "q": "Q555276",
+  "d": "1990-09-27",
+  "h": 182,
+  "w": 71,
+  "b": "Sainte-Perpétue",
+  "p": 2011,
+  "t": [
+   [
+    2011,
+    2012,
+    "SpiderTech-C10"
+   ],
+   [
+    2013,
+    2017,
+    "Decathlon CMA CGM"
+   ],
+   [
+    2018,
+    2021,
+    "XDS Astana"
+   ],
+   [
+    2022,
+    2025,
+    "NSN Cycling Team"
+   ],
+   [
+    2026,
+    null,
+    "Alpecin–Premier Tech"
+   ]
+  ]
+ },
+ "r-tim-marsman": {
+  "q": "Q99232795",
+  "d": "2000-10-04",
+  "h": 190,
+  "b": "Hattem",
+  "p": 2026,
+  "t": [
+   [
+    2026,
+    null,
+    "Alpecin–Premier Tech"
+   ]
+  ]
+ },
+ "r-morten-n-rtoft": {
+  "q": "Q106522775",
+  "d": "2002-09-05",
+  "b": "Kollemorten",
+  "p": 2021,
+  "t": [
+   [
+    2021,
+    2021,
+    "Team Herning CK Elite"
+   ],
+   [
+    2021,
+    2022,
+    "Riwal Cycling Team"
+   ],
+   [
+    2023,
+    2024,
+    "Team Visma | Lease a Bike Development"
+   ],
+   [
+    2025,
+    2026,
+    "Team ColoQuick"
+   ],
+   [
+    2027,
+    null,
+    "Alpecin–Premier Tech"
+   ]
+  ]
+ },
+ "r-noah-ramsay": {
+  "q": "Q135726825",
+  "d": "2002-12-15",
+  "b": "Toronto",
+  "p": 2027,
+  "t": [
+   [
+    2027,
+    null,
+    "Alpecin–Premier Tech"
+   ]
+  ]
+ },
+ "r-jonas-rickaert": {
+  "q": "Q15991765",
+  "d": "1994-02-07",
+  "h": 187,
+  "b": "Sint-Eloois-Vijve",
+  "p": 2014,
+  "t": [
+   [
+    2014,
+    2018,
+    "Team Flanders-Baloise"
+   ],
+   [
+    2019,
+    null,
+    "Alpecin–Premier Tech"
+   ]
+  ]
+ },
+ "r-oscar-riesebeek": {
+  "q": "Q15880359",
+  "d": "1992-12-23",
+  "h": 191,
+  "b": "Ede",
+  "p": 2017,
+  "t": [
+   [
+    2017,
+    2019,
+    "Roompot-Charles"
+   ],
+   [
+    2020,
+    null,
+    "Alpecin–Premier Tech"
+   ]
+  ]
+ },
+ "r-sente-sentjens": {
+  "q": "Q118597031",
+  "d": "2005-09-02",
+  "b": "Lommel",
+  "p": 2026,
+  "t": [
+   [
+    2026,
+    null,
+    "Alpecin–Premier Tech"
+   ]
+  ]
+ },
+ "r-vincent-van-hemelen": {
+  "q": "Q110526900",
+  "d": "2000-11-02",
+  "h": 192,
+  "b": "Herentals",
+  "p": 2023,
+  "t": [
+   [
+    2023,
+    2026,
+    "Team Flanders-Baloise"
+   ],
+   [
+    2027,
+    null,
+    "Alpecin–Premier Tech"
+   ]
+  ]
+ },
+ "r-nikias-arndt": {
+  "q": "Q90403",
+  "d": "1991-11-18",
+  "h": 188,
+  "w": 77,
+  "b": "Buchholz in der Nordheide",
+  "p": 2013,
+  "t": [
+   [
+    2013,
+    2022,
+    "Team Picnic PostNL"
+   ],
+   [
+    2023,
+    null,
+    "Bahrain Victorious"
+   ]
+  ]
+ },
+ "r-kasper-borremans": {
+  "q": "Q130569521",
+  "d": "2006-08-21",
+  "b": "Hyvinkää",
+  "p": 2027,
+  "t": [
+   [
+    2027,
+    null,
+    "Bahrain Victorious"
+   ]
+  ]
+ },
+ "r-alberto-bruttomesso": {
+  "q": "Q112585390",
+  "d": "2003-10-30",
+  "h": 179,
+  "b": "Valdagno",
+  "p": 2024,
+  "t": [
+   [
+    2024,
+    null,
+    "Bahrain Victorious"
+   ]
+  ]
+ },
+ "r-seth-dunwoody": {
+  "q": "Q131696930",
+  "d": "2006-05-26",
+  "b": "Armagh",
+  "t": [
+   [
+    2023,
+    2024,
+    "Cannibal B Victorious U19 Development Team"
+   ],
+   [
+    2025,
+    2026,
+    "Bahrain Victorious Development Team"
+   ],
+   [
+    2027,
+    null,
+    "Bahrain Victorious"
+   ]
+  ]
+ },
+ "r-roman-ermakov": {
+  "q": "Q124388036",
+  "d": "2004-10-06",
+  "b": "Vyborg",
+  "p": 2025,
+  "t": [
+   [
+    2025,
+    null,
+    "Bahrain Victorious"
+   ]
+  ]
+ },
+ "r-kamil-gradek": {
+  "q": "Q17350622",
+  "d": "1990-09-17",
+  "h": 194,
+  "w": 81,
+  "b": "Koziegłowy",
+  "p": 2015,
+  "t": [
+   [
+    2015,
+    2016,
+    "ActiveJet"
+   ],
+   [
+    2017,
+    2017,
+    "ONE"
+   ],
+   [
+    2018,
+    2018,
+    "CCC Development Team"
+   ],
+   [
+    2019,
+    2020,
+    "CCC Team"
+   ],
+   [
+    2021,
+    2021,
+    "Vini Zabù"
+   ],
+   [
+    2022,
+    null,
+    "Bahrain Victorious"
+   ]
+  ]
+ },
+ "r-fran-miholjevic": {
+  "q": "Q108344049",
+  "d": "2002-08-02",
+  "h": 189,
+  "b": "Rijeka",
+  "p": 2023,
+  "t": [
+   [
+    2023,
+    null,
+    "Bahrain Victorious"
+   ]
+  ]
+ },
+ "r-ibon-ruiz": {
+  "q": "Q72197338",
+  "d": "1999-01-30",
+  "h": 178,
+  "b": "Vitoria-Gasteiz",
+  "p": 2020,
+  "t": [
+   [
+    2020,
+    2026,
+    "Equipo Kern Pharma"
+   ],
+   [
+    2027,
+    null,
+    "Bahrain Victorious"
+   ]
+  ]
+ },
+ "r-liam-slock": {
+  "q": "Q111549947",
+  "d": "2000-09-18",
+  "h": 188,
+  "b": "Zeveneken",
+  "p": 2023,
+  "t": [
+   [
+    2023,
+    2026,
+    "Lotto–Intermarché"
+   ],
+   [
+    2027,
+    null,
+    "Bahrain Victorious"
+   ]
+  ]
+ },
+ "r-robert-stannard": {
+  "q": "Q29474877",
+  "d": "1998-09-16",
+  "h": 179,
+  "b": "Sydney",
+  "p": 2018,
+  "t": [
+   [
+    2018,
+    2021,
+    "Jayco GreenEdge"
+   ],
+   [
+    2022,
+    2023,
+    "Alpecin–Premier Tech"
+   ],
+   [
+    2024,
+    null,
+    "Bahrain Victorious"
+   ]
+  ]
+ },
+ "r-oliver-stockwell": {
+  "q": "Q108178897",
+  "d": "2002-06-07",
+  "h": 182,
+  "b": "Welwyn Garden City",
+  "p": 2025,
+  "t": [
+   [
+    2025,
+    null,
+    "Bahrain Victorious"
+   ]
+  ]
+ },
+ "r-attila-valter": {
+  "q": "Q50378458",
+  "d": "1998-06-12",
+  "h": 186,
+  "w": 65,
+  "b": "Csömör",
+  "p": 2019,
+  "t": [
+   [
+    2019,
+    2019,
+    "CCC Development Team"
+   ],
+   [
+    2020,
+    2020,
+    "CCC Team"
+   ],
+   [
+    2021,
+    2022,
+    "Groupama–FDJ United"
+   ],
+   [
+    2023,
+    2025,
+    "Visma–Lease a Bike"
+   ],
+   [
+    2026,
+    null,
+    "Bahrain Victorious"
+   ]
+  ]
+ },
+ "r-max-van-der-meulen": {
+  "q": "Q114349973",
+  "d": "2004-01-13",
+  "b": "Utrecht",
+  "p": 2025,
+  "t": [
+   [
+    2025,
+    null,
+    "Bahrain Victorious"
+   ]
+  ]
+ },
+ "r-nils-eekhoff": {
+  "q": "Q27918472",
+  "d": "1998-01-23",
+  "h": 189,
+  "b": "Rijsenhout",
+  "p": 2020,
+  "t": [
+   [
+    2020,
+    2026,
+    "Team Picnic PostNL"
+   ],
+   [
+    2027,
+    null,
+    "Decathlon CMA CGM"
+   ]
+  ]
+ },
+ "r-robbe-ghys": {
+  "q": "Q26690093",
+  "d": "1997-01-11",
+  "h": 182,
+  "b": "Hasselt",
+  "p": 2018,
+  "t": [
+   [
+    2018,
+    2022,
+    "Team Flanders-Baloise"
+   ],
+   [
+    2023,
+    2025,
+    "Alpecin–Premier Tech"
+   ],
+   [
+    2026,
+    null,
+    "Decathlon CMA CGM"
+   ]
+  ]
+ },
+ "r-kasper-haugland": {
+  "q": "Q130079117",
+  "d": "2005-03-27",
+  "b": "Oslo",
+  "p": 2027,
+  "t": [
+   [
+    2027,
+    null,
+    "Decathlon CMA CGM"
+   ]
+  ]
+ },
+ "r-oliver-naesen": {
+  "q": "Q17476630",
+  "d": "1990-09-16",
+  "h": 184,
+  "w": 71,
+  "b": "Ostend",
+  "p": 2015,
+  "t": [
+   [
+    2015,
+    2015,
+    "Team Flanders-Baloise"
+   ],
+   [
+    2016,
+    2016,
+    "IAM Cycling"
+   ],
+   [
+    2017,
+    null,
+    "Decathlon CMA CGM"
+   ]
+  ]
+ },
+ "r-sam-oomen": {
+  "q": "Q17351438",
+  "d": "1995-08-15",
+  "h": 177,
+  "b": "Tilburg",
+  "p": 2016,
+  "t": [
+   [
+    2016,
+    2020,
+    "Team Picnic PostNL"
+   ],
+   [
+    2021,
+    2023,
+    "Visma–Lease a Bike"
+   ],
+   [
+    2024,
+    2026,
+    "Lidl–Trek"
+   ],
+   [
+    2027,
+    null,
+    "Decathlon CMA CGM"
+   ]
+  ]
+ },
+ "r-callum-scotson": {
+  "q": "Q18402440",
+  "d": "1996-08-10",
+  "h": 184,
+  "w": 77,
+  "b": "Gawler",
+  "p": 2019,
+  "t": [
+   [
+    2019,
+    2024,
+    "Jayco GreenEdge"
+   ],
+   [
+    2025,
+    null,
+    "Decathlon CMA CGM"
+   ]
+  ]
+ },
+ "r-aubin-sparfel": {
+  "q": "Q124332165",
+  "d": "2006-05-03",
+  "h": 176,
+  "b": "Épinal",
+  "p": 2027,
+  "t": [
+   [
+    2027,
+    null,
+    "Decathlon CMA CGM"
+   ]
+  ]
+ },
+ "r-mattia-agostinacchio": {
+  "q": "Q134082418",
+  "d": "2007-09-13",
+  "b": "Aosta",
+  "p": 2026,
+  "t": [
+   [
+    2026,
+    null,
+    "EF Education–EasyPost"
+   ]
+  ]
+ },
+ "r-tobias-bayer": {
+  "q": "Q56705068",
+  "d": "1999-11-17",
+  "h": 187,
+  "b": "Ried im Innkreis",
+  "p": 2021,
+  "t": [
+   [
+    2021,
+    2026,
+    "Alpecin–Premier Tech"
+   ],
+   [
+    2027,
+    null,
+    "EF Education–EasyPost"
+   ]
+  ]
+ },
+ "r-roberto-capello": {
+  "q": "Q138709846",
+  "d": "2007-09-25",
+  "b": "Cossombrato",
+  "t": [
+   [
+    2024,
+    2024,
+    "CPS Professional Team"
+   ],
+   [
+    2025,
+    2025,
+    "Team Grenke-Auto Eder"
+   ],
+   [
+    2026,
+    2026,
+    "EF Education-Aevolo"
+   ],
+   [
+    2027,
+    null,
+    "EF Education–EasyPost"
+   ]
+  ]
+ },
+ "r-gavin-hlady": {
+  "q": "Q128599054",
+  "d": "2003-02-01",
+  "b": "Sunnyvale",
+  "t": [
+   [
+    2024,
+    2026,
+    "EF Education-Aevolo"
+   ],
+   [
+    2027,
+    null,
+    "EF Education–EasyPost"
+   ]
+  ]
+ },
+ "r-nicolas-milesi": {
+  "q": "Q112960191",
+  "d": "2004-07-22",
+  "b": "Clusone",
+  "p": 2023,
+  "t": [
+   [
+    2023,
+    2023,
+    "MBH Bank CSB Telecom Fort"
+   ],
+   [
+    2024,
+    2025,
+    "Arkéa–B&B Hôtels Continentale"
+   ],
+   [
+    2026,
+    2026,
+    "Netcompany INEOS Racing Academy"
+   ],
+   [
+    2027,
+    null,
+    "EF Education–EasyPost"
+   ]
+  ]
+ },
+ "r-tomos-pattinson": {
+  "q": "Q118641147",
+  "d": "2005-10-17",
+  "b": "Dudley",
+  "t": [
+   [
+    2016,
+    2022,
+    "Halesowen Cycling Club"
+   ],
+   [
+    2023,
+    2023,
+    "CAMS Majaco"
+   ],
+   [
+    2024,
+    2025,
+    "Team Visma | Lease a Bike Development"
+   ],
+   [
+    2026,
+    2026,
+    "EF Education-Aevolo"
+   ],
+   [
+    2027,
+    null,
+    "EF Education–EasyPost"
+   ]
+  ]
+ },
+ "r-darren-rafferty": {
+  "q": "Q111233133",
+  "d": "2003-07-01",
+  "h": 176,
+  "b": "Dungannon",
+  "p": 2022,
+  "t": [
+   [
+    2022,
+    2023,
+    "Hagens Berman Jayco"
+   ],
+   [
+    2024,
+    null,
+    "EF Education–EasyPost"
+   ]
+  ]
+ },
+ "r-matthias-schwarzbacher": {
+  "q": "Q125282516",
+  "d": "2005-12-22",
+  "h": 183,
+  "b": "Brezno",
+  "p": 2026,
+  "t": [
+   [
+    2026,
+    null,
+    "EF Education–EasyPost"
+   ]
+  ]
+ },
+ "r-gavin-sherry": {
+  "q": "Q140090224",
+  "d": "2004-05-11",
+  "t": [
+   [
+    2026,
+    2026,
+    "EF Education-Aevolo"
+   ],
+   [
+    2027,
+    null,
+    "EF Education–EasyPost"
+   ]
+  ]
+ },
+ "r-colby-simmons": {
+  "q": "Q109817143",
+  "d": "2003-10-16",
+  "b": "Durango",
+  "p": 2025,
+  "t": [
+   [
+    2025,
+    2025,
+    "EF Education-Aevolo"
+   ],
+   [
+    2025,
+    null,
+    "EF Education–EasyPost"
+   ]
+  ]
+ },
+ "r-jardi-van-der-lee": {
+  "q": "Q121094539",
+  "d": "2001-08-06",
+  "h": 185,
+  "b": "Niort",
+  "p": 2024,
+  "t": [
+   [
+    2024,
+    null,
+    "EF Education–EasyPost"
+   ]
+  ]
+ },
+ "r-max-walker": {
+  "q": "Q107036155",
+  "d": "2001-07-12",
+  "b": "Douglas",
+  "p": 2025,
+  "t": [
+   [
+    2025,
+    null,
+    "EF Education–EasyPost"
+   ]
+  ]
+ },
+ "r-remi-daumas": {
+  "q": "Q132797107",
+  "d": "2006-03-12",
+  "b": "Arles",
+  "p": 2027,
+  "t": [
+   [
+    2027,
+    null,
+    "Groupama–FDJ United"
+   ]
+  ]
+ },
+ "r-maxime-decomble": {
+  "q": "Q124375918",
+  "d": "2005-07-16",
+  "b": "La Ciotat",
+  "p": 2026,
+  "t": [
+   [
+    2026,
+    null,
+    "Groupama–FDJ United"
+   ]
+  ]
+ },
+ "r-tom-donnenwirth": {
+  "q": "Q113486440",
+  "d": "1998-01-19",
+  "b": "Aurillac",
+  "p": 2025,
+  "t": [
+   [
+    2025,
+    null,
+    "Groupama–FDJ United"
+   ]
+  ]
+ },
+ "r-sandy-dujardin": {
+  "q": "Q110484521",
+  "d": "1997-05-29",
+  "h": 178,
+  "b": "Mont-Saint-Aignan",
+  "p": 2022,
+  "t": [
+   [
+    2022,
+    2026,
+    "TotalEnergies"
+   ],
+   [
+    2027,
+    null,
+    "Groupama–FDJ United"
+   ]
+  ]
+ },
+ "r-titouan-fontaine": {
+  "q": "Q124570901",
+  "d": "2005-06-20",
+  "b": "Gleizé",
+  "p": 2026,
+  "t": [
+   [
+    2026,
+    null,
+    "Groupama–FDJ United"
+   ]
+  ]
+ },
+ "r-kevin-geniets": {
+  "q": "Q27103218",
+  "d": "1997-01-09",
+  "h": 193,
+  "w": 70,
+  "b": "Esch-sur-Alzette",
+  "p": 2019,
+  "t": [
+   [
+    2019,
+    2019,
+    "Groupama–FDJ United Continental Team"
+   ],
+   [
+    2019,
+    null,
+    "Groupama–FDJ United"
+   ]
+  ]
+ },
+ "r-lorenzo-germani": {
+  "q": "Q106936933",
+  "d": "2002-03-03",
+  "h": 179,
+  "b": "Sora",
+  "p": 2023,
+  "t": [
+   [
+    2023,
+    null,
+    "Groupama–FDJ United"
+   ]
+  ]
+ },
+ "r-victor-loulergue": {
+  "q": "Q134612570",
+  "d": "2004-10-27",
+  "b": "Guéret",
+  "t": [
+   [
+    2020,
+    2022,
+    "Creuse Oxygène Guéret"
+   ],
+   [
+    2023,
+    2023,
+    "Decathlon CMA CGM Development Team"
+   ],
+   [
+    2024,
+    2025,
+    "Bourg-en-Bresse Ain Cyclisme"
+   ],
+   [
+    2026,
+    2026,
+    "Groupama–FDJ United Continental Team"
+   ],
+   [
+    2027,
+    null,
+    "Groupama–FDJ United"
+   ]
+  ]
+ },
+ "r-niklas-behrens": {
+  "q": "Q122166851",
+  "d": "2003-11-06",
+  "h": 195,
+  "b": "Bremen",
+  "p": 2025,
+  "t": [
+   [
+    2025,
+    null,
+    "Visma–Lease a Bike"
+   ]
+  ]
+ },
+ "r-owain-doull": {
+  "q": "Q15285212",
+  "d": "1993-05-02",
+  "h": 181,
+  "w": 73,
+  "b": "Cardiff",
+  "p": 2017,
+  "t": [
+   [
+    2017,
+    2021,
+    "Netcompany INEOS"
+   ],
+   [
+    2022,
+    2025,
+    "EF Education–EasyPost"
+   ],
+   [
+    2026,
+    null,
+    "Visma–Lease a Bike"
+   ]
+  ]
+ },
+ "r-tijmen-graat": {
+  "q": "Q109817280",
+  "d": "2003-01-10",
+  "b": "Maashees",
+  "p": 2025,
+  "t": [
+   [
+    2025,
+    null,
+    "Visma–Lease a Bike"
+   ]
+  ]
+ },
+ "r-menno-huising": {
+  "q": "Q114260030",
+  "d": "2004-04-08",
+  "h": 185,
+  "b": "Wateringen",
+  "p": 2025,
+  "t": [
+   [
+    2025,
+    null,
+    "Visma–Lease a Bike"
+   ]
+  ]
+ },
+ "r-tim-rex": {
+  "q": "Q117314300",
+  "d": "2004-04-11",
+  "b": "Aachen",
+  "p": 2026,
+  "t": [
+   [
+    2026,
+    null,
+    "Visma–Lease a Bike"
+   ]
+  ]
+ },
+ "r-elliot-rowe": {
+  "q": "Q126285853",
+  "d": "2006-06-01",
+  "b": "Aberdeenshire",
+  "p": 2027,
+  "t": [
+   [
+    2027,
+    null,
+    "Visma–Lease a Bike"
+   ]
+  ]
+ },
+ "r-anton-schiffer": {
+  "q": "Q124286764",
+  "d": "1999-09-01",
+  "b": "Cologne",
+  "p": 2025,
+  "t": [
+   [
+    2025,
+    null,
+    "Visma–Lease a Bike"
+   ]
+  ]
+ },
+ "r-matisse-van-kerckhove": {
+  "q": "Q132885700",
+  "d": "2006-09-11",
+  "b": "Antwerp",
+  "p": 2027,
+  "t": [
+   [
+    2027,
+    null,
+    "Visma–Lease a Bike"
+   ]
+  ]
+ },
+ "r-amanuel-ghebreigzabhier": {
+  "q": "Q15983790",
+  "d": "1994-08-17",
+  "h": 187,
+  "b": "Addis Ababa",
+  "p": 2018,
+  "t": [
+   [
+    2018,
+    2020,
+    "Qhubeka NextHash"
+   ],
+   [
+    2021,
+    null,
+    "Lidl–Trek"
+   ]
+  ]
+ },
+ "r-edward-theuns": {
+  "q": "Q16068749",
+  "d": "1991-04-30",
+  "h": 183,
+  "w": 72,
+  "b": "Ghent",
+  "p": 2014,
+  "t": [
+   [
+    2014,
+    2015,
+    "Team Flanders-Baloise"
+   ],
+   [
+    2016,
+    2017,
+    "Lidl–Trek"
+   ],
+   [
+    2018,
+    2018,
+    "Team Picnic PostNL"
+   ],
+   [
+    2019,
+    null,
+    "Lidl–Trek"
+   ]
+  ]
+ },
+ "r-otto-vergaerde": {
+  "q": "Q15991766",
+  "d": "1994-07-15",
+  "h": 180,
+  "b": "Ghent",
+  "p": 2014,
+  "t": [
+   [
+    2014,
+    2016,
+    "Team Flanders-Baloise"
+   ],
+   [
+    2017,
+    2017,
+    "Verandas Willems-Crelan"
+   ],
+   [
+    2018,
+    2018,
+    "WSA KTM Graz"
+   ],
+   [
+    2019,
+    2021,
+    "Alpecin–Premier Tech"
+   ],
+   [
+    2022,
+    null,
+    "Lidl–Trek"
+   ]
+  ]
+ },
+ "r-halvor-dolven": {
+  "q": "Q118726102",
+  "d": "2004-04-13",
+  "b": "Asker",
+  "t": [
+   [
+    2015,
+    2023,
+    "Asker Cykleklubb"
+   ],
+   [
+    2024,
+    2024,
+    "Uno-X DARE Development Team"
+   ],
+   [
+    2025,
+    2025,
+    "Wanty-Nippo-ReUz"
+   ],
+   [
+    2026,
+    2026,
+    "Lotto-Groupe Wanty"
+   ],
+   [
+    2027,
+    null,
+    "Lotto–Intermarché"
+   ]
+  ]
+ },
+ "r-milan-donie": {
+  "q": "Q124623633",
+  "d": "2005-01-03",
+  "b": "Kortrijk",
+  "t": [
+   [
+    2020,
+    2021,
+    "EFC-L&R-Van Mossel"
+   ],
+   [
+    2022,
+    2022,
+    "EFC-L&R-Vulsteke"
+   ],
+   [
+    2023,
+    2023,
+    "Decathlon CMA CGM U19 Team"
+   ],
+   [
+    2024,
+    2026,
+    "Lotto-Groupe Wanty"
+   ],
+   [
+    2027,
+    null,
+    "Lotto–Intermarché"
+   ]
+  ]
+ },
+ "r-kamiel-eeman": {
+  "q": "Q125145772",
+  "d": "2005-08-10",
+  "b": "Meerhout",
+  "t": [
+   [
+    2023,
+    2023,
+    "Verandas Willems-Crabbé-CC Chevigny"
+   ],
+   [
+    2024,
+    2026,
+    "Lotto-Groupe Wanty"
+   ],
+   [
+    2027,
+    null,
+    "Lotto–Intermarché"
+   ]
+  ]
+ },
+ "r-brandon-fedrizzi": {
+  "q": "Q141419212",
+  "d": "2008-08-01",
+  "b": "Bolzano",
+  "p": 2029,
+  "t": [
+   [
+    2029,
+    null,
+    "Lotto–Intermarché"
+   ]
+  ]
+ },
+ "r-sebastien-grignard": {
+  "q": "Q51290131",
+  "d": "1999-04-29",
+  "h": 179,
+  "b": "Ghlin",
+  "p": 2021,
+  "t": [
+   [
+    2021,
+    null,
+    "Lotto–Intermarché"
+   ]
+  ]
+ },
+ "r-matys-grisel": {
+  "q": "Q123162032",
+  "d": "2005-07-14",
+  "b": "Creil",
+  "p": 2026,
+  "t": [
+   [
+    2026,
+    null,
+    "Lotto–Intermarché"
+   ]
+  ]
+ },
+ "r-roel-van-sintmaartensdijk": {
+  "q": "Q112502799",
+  "d": "2001-05-08",
+  "h": 197,
+  "b": "Zuidland",
+  "p": 2024,
+  "t": [
+   [
+    2024,
+    2025,
+    "Intermarché-Wanty"
+   ],
+   [
+    2026,
+    null,
+    "Lotto–Intermarché"
+   ]
+  ]
+ },
+ "r-victor-vaneeckhoutte": {
+  "q": "Q125145789",
+  "d": "2005-12-28",
+  "t": [
+   [
+    2019,
+    2019,
+    "EFC-L&R-Van Mossel"
+   ],
+   [
+    2020,
+    2021,
+    "Canguru Latexco"
+   ],
+   [
+    2022,
+    2023,
+    "Verandas Willems-Crabbé-CC Chevigny"
+   ],
+   [
+    2024,
+    2026,
+    "Lotto-Groupe Wanty"
+   ],
+   [
+    2027,
+    null,
+    "Lotto–Intermarché"
+   ]
+  ]
+ },
+ "r-matteo-vanhuffel": {
+  "q": "Q131758820",
+  "d": "2006-08-27",
+  "t": [
+   [
+    2025,
+    2026,
+    "Development Team Picnic PostNL"
+   ],
+   [
+    2027,
+    null,
+    "Lotto–Intermarché"
+   ]
+  ]
+ },
+ "r-jorge-arcas": {
+  "q": "Q20977883",
+  "d": "1992-07-08",
+  "h": 187,
+  "b": "Sabiñánigo",
+  "p": 2016,
+  "t": [
+   [
+    2016,
+    null,
+    "Movistar"
+   ]
+  ]
+ },
+ "r-carlos-canal": {
+  "q": "Q79870659",
+  "d": "2001-06-28",
+  "h": 179,
+  "w": 70,
+  "b": "Xinzo de Limia",
+  "p": 2019,
+  "t": [
+   [
+    2019,
+    2021,
+    "Burgos-Burpellet-BH"
+   ],
+   [
+    2022,
+    2023,
+    "Euskaltel-Euskadi"
+   ],
+   [
+    2024,
+    null,
+    "Movistar"
+   ]
+  ]
+ },
+ "r-ivan-cobo": {
+  "q": "Q98098354",
+  "d": "2000-01-02",
+  "b": "El Astillero",
+  "p": 2020,
+  "t": [
+   [
+    2020,
+    2020,
+    "Equipo Finisher"
+   ],
+   [
+    2020,
+    2026,
+    "Equipo Kern Pharma"
+   ],
+   [
+    2027,
+    null,
+    "Movistar"
+   ]
+  ]
+ },
+ "r-javier-cubillas": {
+  "q": "Q138112029",
+  "d": "2007-02-28",
+  "b": "Vila-real",
+  "p": 2027,
+  "t": [
+   [
+    2027,
+    null,
+    "Movistar"
+   ]
+  ]
+ },
+ "r-hugo-de-la-calle": {
+  "q": "Q126907949",
+  "d": "2004-07-12",
+  "b": "Castrillón",
+  "p": 2025,
+  "t": [
+   [
+    2025,
+    2026,
+    "Burgos-Burpellet-BH"
+   ],
+   [
+    2027,
+    null,
+    "Movistar"
+   ]
+  ]
+ },
+ "r-mads-landbo": {
+  "q": "Q111550161",
+  "d": "2004-09-30",
+  "b": "Hørsholm",
+  "p": 2027,
+  "t": [
+   [
+    2027,
+    null,
+    "Movistar"
+   ]
+  ]
+ },
+ "r-filip-maciejuk": {
+  "q": "Q41777039",
+  "d": "1999-09-03",
+  "b": "Puławy",
+  "p": 2022,
+  "t": [
+   [
+    2022,
+    2023,
+    "Bahrain Victorious"
+   ],
+   [
+    2024,
+    2025,
+    "Red Bull–Bora–Hansgrohe"
+   ],
+   [
+    2026,
+    null,
+    "Movistar"
+   ]
+  ]
+ },
+ "r-manlio-moro": {
+  "q": "Q111584847",
+  "d": "2002-03-17",
+  "h": 190,
+  "b": "Pordenone",
+  "p": 2024,
+  "t": [
+   [
+    2024,
+    null,
+    "Movistar"
+   ]
+  ]
+ },
+ "r-pavel-novak": {
+  "q": "Q112960240",
+  "d": "2004-12-03",
+  "h": 181,
+  "b": "Jindřichův Hradec",
+  "p": 2023,
+  "t": [
+   [
+    2023,
+    2025,
+    "MBH Bank CSB Telecom Fort"
+   ],
+   [
+    2026,
+    null,
+    "Movistar"
+   ]
+  ]
+ },
+ "r-nelson-oliveira": {
+  "q": "Q982503",
+  "d": "1989-03-06",
+  "h": 180,
+  "w": 67,
+  "b": "Vilarinho do Bairro",
+  "p": 2010,
+  "t": [
+   [
+    2010,
+    2010,
+    "Xacobeo-Galicia"
+   ],
+   [
+    2011,
+    2011,
+    "RadioShack"
+   ],
+   [
+    2012,
+    2013,
+    "Lidl–Trek"
+   ],
+   [
+    2014,
+    2015,
+    "UAE Team Emirates XRG"
+   ],
+   [
+    2016,
+    null,
+    "Movistar"
+   ]
+  ]
+ },
+ "r-diego-pescador": {
+  "q": "Q117313038",
+  "d": "2004-12-21",
+  "b": "Quimbaya",
+  "p": 2023,
+  "t": [
+   [
+    2023,
+    2023,
+    "GW Erco Sportfitness"
+   ],
+   [
+    2024,
+    2024,
+    "GW-Shimano"
+   ],
+   [
+    2025,
+    null,
+    "Movistar"
+   ]
+  ]
+ },
+ "r-mateo-ramirez": {
+  "q": "Q135432302",
+  "d": "2006-03-09",
+  "b": "Quito",
+  "t": [
+   [
+    2025,
+    2025,
+    "High Level-GSport"
+   ],
+   [
+    2025,
+    2026,
+    "UAE Team Emirates Gen Z"
+   ],
+   [
+    2027,
+    null,
+    "Movistar"
+   ]
+  ]
+ },
+ "r-pelayo-sanchez": {
+  "q": "Q104851337",
+  "d": "2000-03-27",
+  "h": 176,
+  "b": "Teyego",
+  "p": 2019,
+  "t": [
+   [
+    2019,
+    2020,
+    "Equipo Gomur"
+   ],
+   [
+    2021,
+    2023,
+    "Burgos-Burpellet-BH"
+   ],
+   [
+    2024,
+    null,
+    "Movistar"
+   ]
+  ]
+ },
+ "r-diego-uriarte": {
+  "q": "Q121157885",
+  "d": "2001-10-26",
+  "b": "Barañáin",
+  "p": 2024,
+  "t": [
+   [
+    2024,
+    2026,
+    "Equipo Kern Pharma"
+   ],
+   [
+    2027,
+    null,
+    "Movistar"
+   ]
+  ]
+ },
+ "r-jack-haig": {
+  "q": "Q16644277",
+  "d": "1993-09-06",
+  "h": 190,
+  "w": 67,
+  "b": "Southport",
+  "p": 2016,
+  "t": [
+   [
+    2016,
+    2020,
+    "Jayco GreenEdge"
+   ],
+   [
+    2021,
+    2025,
+    "Bahrain Victorious"
+   ],
+   [
+    2026,
+    null,
+    "Netcompany INEOS"
+   ]
+  ]
+ },
+ "r-lucas-hamilton": {
+  "q": "Q22284279",
+  "d": "1996-02-12",
+  "h": 184,
+  "b": "Ararat",
+  "p": 2018,
+  "t": [
+   [
+    2018,
+    2024,
+    "Jayco GreenEdge"
+   ],
+   [
+    2025,
+    null,
+    "Netcompany INEOS"
+   ]
+  ]
+ },
+ "r-micha-kwiatkowski": {
+  "q": "Q956591",
+  "d": "1990-06-02",
+  "h": 176,
+  "w": 65,
+  "b": "Chełmża",
+  "p": 2010,
+  "t": [
+   [
+    2010,
+    2010,
+    "Caja Rural-Seguros RGA"
+   ],
+   [
+    2011,
+    2011,
+    "RadioShack"
+   ],
+   [
+    2012,
+    2015,
+    "Soudal–Safety Jogger"
+   ],
+   [
+    2016,
+    null,
+    "Netcompany INEOS"
+   ]
+  ]
+ },
+ "r-benjamin-noval": {
+  "q": "Q134042281",
+  "d": "2008-10-07",
+  "h": 178,
+  "b": "La Pola Llaviana",
+  "p": 2027,
+  "t": [
+   [
+    2027,
+    null,
+    "Netcompany INEOS"
+   ]
+  ]
+ },
+ "r-oscar-rodriguez": {
+  "q": "Q27916804",
+  "d": "1995-05-06",
+  "h": 179,
+  "b": "Burlada/Burlata",
+  "p": 2017,
+  "t": [
+   [
+    2017,
+    2019,
+    "Euskadi Basque Country-Murias"
+   ],
+   [
+    2020,
+    2021,
+    "XDS Astana"
+   ],
+   [
+    2022,
+    2023,
+    "Movistar"
+   ],
+   [
+    2024,
+    null,
+    "Netcompany INEOS"
+   ]
+  ]
+ },
+ "r-riley-sheehan": {
+  "q": "Q61388675",
+  "d": "2000-06-16",
+  "h": 182,
+  "b": "Boulder",
+  "p": 2024,
+  "t": [
+   [
+    2024,
+    2026,
+    "NSN Cycling Team"
+   ],
+   [
+    2027,
+    null,
+    "Netcompany INEOS"
+   ]
+  ]
+ },
+ "r-embret-svestad-bardseng": {
+  "q": "Q108223400",
+  "d": "2002-09-01",
+  "h": 185,
+  "b": "Oslo",
+  "p": 2023,
+  "t": [
+   [
+    2023,
+    2023,
+    "Human Powered Health"
+   ],
+   [
+    2024,
+    2024,
+    "Arkéa–B&B Hôtels Continentale"
+   ],
+   [
+    2025,
+    2025,
+    "Arkéa-B&B Hotels"
+   ],
+   [
+    2026,
+    null,
+    "Netcompany INEOS"
+   ]
+  ]
+ },
+ "r-connor-swift": {
+  "q": "Q30109855",
+  "d": "1995-10-30",
+  "h": 190,
+  "b": "Thorne",
+  "p": 2019,
+  "t": [
+   [
+    2019,
+    2022,
+    "Arkéa-B&B Hotels"
+   ],
+   [
+    2023,
+    null,
+    "Netcompany INEOS"
+   ]
+  ]
+ },
+ "r-moritz-kretschy": {
+  "q": "Q108806323",
+  "d": "2002-05-12",
+  "h": 183,
+  "b": "Gelenau",
+  "p": 2026,
+  "t": [
+   [
+    2026,
+    null,
+    "NSN Cycling Team"
+   ]
+  ]
+ },
+ "r-ryan-mullen": {
+  "q": "Q16500061",
+  "d": "1994-08-07",
+  "h": 189,
+  "w": 77,
+  "b": "Birkenhead",
+  "p": 2016,
+  "t": [
+   [
+    2016,
+    2017,
+    "EF Education–EasyPost"
+   ],
+   [
+    2018,
+    2021,
+    "Lidl–Trek"
+   ],
+   [
+    2022,
+    2025,
+    "Red Bull–Bora–Hansgrohe"
+   ],
+   [
+    2026,
+    null,
+    "NSN Cycling Team"
+   ]
+  ]
+ },
+ "r-krists-neilands": {
+  "q": "Q18221818",
+  "d": "1994-08-18",
+  "h": 189,
+  "w": 69,
+  "b": "Ventspils",
+  "p": 2016,
+  "t": [
+   [
+    2016,
+    2016,
+    "Hagens Berman Jayco"
+   ],
+   [
+    2017,
+    null,
+    "NSN Cycling Team"
+   ]
+  ]
+ },
+ "r-nick-schultz": {
+  "q": "Q22683156",
+  "d": "1994-09-13",
+  "h": 180,
+  "w": 68,
+  "b": "Brisbane",
+  "p": 2017,
+  "t": [
+   [
+    2017,
+    2018,
+    "Caja Rural-Seguros RGA"
+   ],
+   [
+    2019,
+    2022,
+    "Jayco GreenEdge"
+   ],
+   [
+    2023,
+    null,
+    "NSN Cycling Team"
+   ]
+  ]
+ },
+ "r-rotem-tene": {
+  "q": "Q112206502",
+  "d": "2001-03-30",
+  "h": 180,
+  "b": "Hod HaSharon",
+  "p": 2026,
+  "t": [
+   [
+    2026,
+    null,
+    "NSN Cycling Team"
+   ]
+  ]
+ },
+ "r-floris-van-tricht": {
+  "q": "Q122750952",
+  "d": "2001-06-23",
+  "b": "Leuven",
+  "p": 2025,
+  "t": [
+   [
+    2025,
+    null,
+    "NSN Cycling Team"
+   ]
+  ]
+ },
+ "r-jens-verbrugghe": {
+  "q": "Q112960093",
+  "d": "2004-09-23",
+  "b": "Liège",
+  "p": 2027,
+  "t": [
+   [
+    2027,
+    null,
+    "NSN Cycling Team"
+   ]
+  ]
+ },
+ "r-stephen-williams": {
+  "q": "Q21899385",
+  "d": "1996-06-09",
+  "h": 183,
+  "b": "Aberystwyth",
+  "p": 2019,
+  "t": [
+   [
+    2019,
+    2022,
+    "Bahrain Victorious"
+   ],
+   [
+    2023,
+    null,
+    "NSN Cycling Team"
+   ]
+  ]
+ },
+ "r-giovanni-aleotti": {
+  "q": "Q63302008",
+  "d": "1999-05-25",
+  "h": 180,
+  "b": "Mirandola",
+  "p": 2021,
+  "t": [
+   [
+    2021,
+    null,
+    "Red Bull–Bora–Hansgrohe"
+   ]
+  ]
+ },
+ "r-adrien-boichis": {
+  "q": "Q109425787",
+  "d": "2003-01-02",
+  "b": "Aix-en-Provence",
+  "p": 2026,
+  "t": [
+   [
+    2026,
+    null,
+    "Red Bull–Bora–Hansgrohe"
+   ]
+  ]
+ },
+ "r-davide-donati": {
+  "q": "Q124680091",
+  "d": "2005-04-08",
+  "b": "Brescia",
+  "t": [
+   [
+    2024,
+    2024,
+    "Biesse-Carrera-Premac"
+   ],
+   [
+    2025,
+    2026,
+    "Red Bull-Bora-Hansgrohe Rookies"
+   ],
+   [
+    2027,
+    null,
+    "Red Bull–Bora–Hansgrohe"
+   ]
+  ]
+ },
+ "r-jarrad-drizners": {
+  "q": "Q61009393",
+  "d": "1999-05-31",
+  "h": 186,
+  "b": "Adelaide",
+  "p": 2020,
+  "t": [
+   [
+    2020,
+    2021,
+    "Hagens Berman Jayco"
+   ],
+   [
+    2022,
+    2025,
+    "Lotto–Intermarché"
+   ],
+   [
+    2026,
+    null,
+    "Red Bull–Bora–Hansgrohe"
+   ]
+  ]
+ },
+ "r-haimar-etxeberria": {
+  "q": "Q123984391",
+  "d": "2003-09-08",
+  "b": "Irun",
+  "p": 2025,
+  "t": [
+   [
+    2025,
+    2025,
+    "Equipo Kern Pharma"
+   ],
+   [
+    2026,
+    null,
+    "Red Bull–Bora–Hansgrohe"
+   ]
+  ]
+ },
+ "r-lorenzo-finn": {
+  "q": "Q130395141",
+  "d": "2006-12-19",
+  "h": 181,
+  "b": "Genoa",
+  "p": 2027,
+  "t": [
+   [
+    2027,
+    null,
+    "Red Bull–Bora–Hansgrohe"
+   ]
+  ]
+ },
+ "r-alessio-magagnotti": {
+  "q": "Q136515587",
+  "d": "2007-02-27",
+  "b": "Avio",
+  "t": [
+   [
+    2024,
+    2025,
+    "Autozai Contri Team"
+   ],
+   [
+    2026,
+    2026,
+    "Red Bull-Bora-Hansgrohe Rookies"
+   ],
+   [
+    2027,
+    null,
+    "Red Bull–Bora–Hansgrohe"
+   ]
+  ]
+ },
+ "r-gianni-moscon": {
+  "q": "Q18221758",
+  "d": "1994-04-20",
+  "h": 182,
+  "w": 69,
+  "b": "Trento",
+  "p": 2016,
+  "t": [
+   [
+    2016,
+    2021,
+    "Netcompany INEOS"
+   ],
+   [
+    2022,
+    2023,
+    "XDS Astana"
+   ],
+   [
+    2024,
+    2024,
+    "Soudal–Safety Jogger"
+   ],
+   [
+    2025,
+    null,
+    "Red Bull–Bora–Hansgrohe"
+   ]
+  ]
+ },
+ "r-sebastian-putz": {
+  "q": "Q114259132",
+  "d": "2003-08-26",
+  "b": "Wiener Neustadt",
+  "p": 2027,
+  "t": [
+   [
+    2027,
+    null,
+    "Red Bull–Bora–Hansgrohe"
+   ]
+  ]
+ },
+ "r-jan-tratnik": {
+  "q": "Q959264",
+  "d": "1990-02-23",
+  "h": 173,
+  "w": 67,
+  "b": "Ljubljana",
+  "p": 2011,
+  "t": [
+   [
+    2011,
+    2011,
+    "Soudal–Safety Jogger"
+   ],
+   [
+    2012,
+    2012,
+    "Pogi Team Gusto Ljubljana"
+   ],
+   [
+    2013,
+    2013,
+    "Tirol-KTM Cycling Team"
+   ],
+   [
+    2014,
+    2016,
+    "My Bike-Stevens"
+   ],
+   [
+    2017,
+    2018,
+    "CCC Development Team"
+   ],
+   [
+    2019,
+    2022,
+    "Bahrain Victorious"
+   ],
+   [
+    2023,
+    2024,
+    "Visma–Lease a Bike"
+   ],
+   [
+    2025,
+    null,
+    "Red Bull–Bora–Hansgrohe"
+   ]
+  ]
+ },
+ "r-filippo-conca": {
+  "q": "Q61466235",
+  "d": "1998-09-22",
+  "h": 188,
+  "b": "Lecco",
+  "p": 2021,
+  "t": [
+   [
+    2021,
+    2022,
+    "Lotto–Intermarché"
+   ],
+   [
+    2023,
+    2024,
+    "Pinarello-Q36.5 Pro Cycling Team"
+   ],
+   [
+    2025,
+    2025,
+    "Swatt Club"
+   ],
+   [
+    2025,
+    null,
+    "Jayco GreenEdge"
+   ]
+  ]
+ },
+ "r-dries-de-pooter": {
+  "q": "Q108283891",
+  "d": "2002-11-08",
+  "h": 181,
+  "b": "Geel",
+  "p": 2022,
+  "t": [
+   [
+    2022,
+    2022,
+    "Hagens Berman Jayco"
+   ],
+   [
+    2023,
+    2025,
+    "Intermarché-Wanty"
+   ],
+   [
+    2026,
+    null,
+    "Jayco GreenEdge"
+   ]
+  ]
+ },
+ "r-luke-durbridge": {
+  "q": "Q932148",
+  "d": "1991-04-09",
+  "h": 187,
+  "w": 78,
+  "b": "Greenmount",
+  "p": 2012,
+  "t": [
+   [
+    2012,
+    null,
+    "Jayco GreenEdge"
+   ]
+  ]
+ },
+ "r-ugo-fabries": {
+  "q": "Q125168896",
+  "d": "2005-08-03",
+  "b": "Toulouse",
+  "p": 2027,
+  "t": [
+   [
+    2027,
+    null,
+    "Jayco GreenEdge"
+   ]
+  ]
+ },
+ "r-alessandro-fancellu": {
+  "r": [
+   72,
+   1125.0
+  ],
+  "q": "Q56760282",
+  "d": "2000-04-24",
+  "h": 172,
+  "b": "Como",
+  "p": 2019,
+  "t": [
+   [
+    2019,
+    2023,
+    "Team Polti VisitMalta"
+   ],
+   [
+    2024,
+    2024,
+    "Pinarello-Q36.5 Pro Cycling Team"
+   ],
+   [
+    2025,
+    2025,
+    "Team Ukyo"
+   ],
+   [
+    2026,
+    2026,
+    "MBH Bank CSB Telecom Fort"
+   ],
+   [
+    2027,
+    null,
+    "Jayco GreenEdge"
+   ]
+  ]
+ },
+ "r-wil-holmes": {
+  "q": "Q124215521",
+  "d": "2006-02-20",
+  "b": "Adelaide",
+  "p": 2025,
+  "t": [
+   [
+    2025,
+    2026,
+    "Hagens Berman Jayco"
+   ],
+   [
+    2027,
+    null,
+    "Jayco GreenEdge"
+   ]
+  ]
+ },
+ "r-christopher-juul-jensen": {
+  "q": "Q733963",
+  "d": "1989-07-06",
+  "h": 183,
+  "b": "Kilmacanogue",
+  "p": 2008,
+  "t": [
+   [
+    2008,
+    2011,
+    "Cult Energy"
+   ],
+   [
+    2012,
+    2015,
+    "Tinkoff"
+   ],
+   [
+    2016,
+    null,
+    "Jayco GreenEdge"
+   ]
+  ]
+ },
+ "r-hamish-mckenzie": {
+  "q": "Q114056490",
+  "d": "2004-09-13",
+  "h": 174,
+  "b": "Launceston",
+  "p": 2024,
+  "t": [
+   [
+    2024,
+    2025,
+    "Hagens Berman Jayco"
+   ],
+   [
+    2026,
+    null,
+    "Jayco GreenEdge"
+   ]
+  ]
+ },
+ "r-adam-rafferty": {
+  "q": "Q124686073",
+  "d": "2005-10-04",
+  "b": "Dungannon",
+  "p": 2024,
+  "t": [
+   [
+    2024,
+    2026,
+    "Hagens Berman Jayco"
+   ],
+   [
+    2027,
+    null,
+    "Jayco GreenEdge"
+   ]
+  ]
+ },
+ "r-jed-smithson": {
+  "q": "Q124128433",
+  "d": "2005-08-19",
+  "b": "Oxford",
+  "p": 2026,
+  "t": [
+   [
+    2026,
+    2026,
+    "Hagens Berman Jayco"
+   ],
+   [
+    2027,
+    null,
+    "Jayco GreenEdge"
+   ]
+  ]
+ },
+ "r-ben-wiggins": {
+  "q": "Q114567678",
+  "d": "2005-03-26",
+  "b": "Ormskirk",
+  "p": 2024,
+  "t": [
+   [
+    2024,
+    2026,
+    "Hagens Berman Jayco"
+   ],
+   [
+    2027,
+    null,
+    "Jayco GreenEdge"
+   ]
+  ]
+ },
+ "r-ayco-bastiaens": {
+  "q": "Q110624187",
+  "d": "1996-06-03",
+  "h": 191,
+  "b": "Aalst",
+  "p": 2024,
+  "t": [
+   [
+    2024,
+    null,
+    "Soudal–Safety Jogger"
+   ]
+  ]
+ },
+ "r-ceriel-desal": {
+  "q": "Q107956720",
+  "d": "1999-10-20",
+  "h": 189,
+  "b": "Roeselare",
+  "p": 2022,
+  "t": [
+   [
+    2022,
+    2025,
+    "Wagner Bazin WB"
+   ],
+   [
+    2026,
+    2026,
+    "Soudal Quick-Step Devo Team"
+   ],
+   [
+    2027,
+    null,
+    "Soudal–Safety Jogger"
+   ]
+  ]
+ },
+ "r-yves-lampaert": {
+  "q": "Q3573749",
+  "d": "1991-04-10",
+  "h": 180,
+  "w": 75,
+  "b": "Izegem",
+  "p": 2013,
+  "t": [
+   [
+    2013,
+    2014,
+    "Team Flanders-Baloise"
+   ],
+   [
+    2015,
+    null,
+    "Soudal–Safety Jogger"
+   ]
+  ]
+ },
+ "r-federico-savino": {
+  "q": "Q116854673",
+  "d": "2004-07-10",
+  "b": "Pisa",
+  "t": [
+   [
+    2023,
+    2026,
+    "Soudal Quick-Step Devo Team"
+   ],
+   [
+    2027,
+    null,
+    "Soudal–Safety Jogger"
+   ]
+  ]
+ },
+ "r-jasper-schoofs": {
+  "q": "Q132732556",
+  "d": "2006-03-30",
+  "b": "Balen",
+  "t": [
+   [
+    2023,
+    2024,
+    "Acrog-Tormans"
+   ],
+   [
+    2025,
+    2026,
+    "Soudal Quick-Step Devo Team"
+   ],
+   [
+    2027,
+    null,
+    "Soudal–Safety Jogger"
+   ]
+  ]
+ },
+ "r-viktor-soenens": {
+  "q": "Q124654264",
+  "d": "2005-10-05",
+  "b": "Aalter",
+  "t": [
+   [
+    2019,
+    2021,
+    "KVC Meetjesland"
+   ],
+   [
+    2022,
+    2023,
+    "Onder Ons Parike"
+   ],
+   [
+    2024,
+    2026,
+    "Soudal Quick-Step Devo Team"
+   ],
+   [
+    2027,
+    null,
+    "Soudal–Safety Jogger"
+   ]
+  ]
+ },
+ "r-bert-van-lerberghe": {
+  "q": "Q18052157",
+  "d": "1992-09-29",
+  "h": 190,
+  "w": 83,
+  "b": "Kortrijk",
+  "p": 2015,
+  "t": [
+   [
+    2015,
+    2017,
+    "Team Flanders-Baloise"
+   ],
+   [
+    2018,
+    2019,
+    "Cofidis"
+   ],
+   [
+    2020,
+    null,
+    "Soudal–Safety Jogger"
+   ]
+  ]
+ },
+ "r-warre-vangheluwe": {
+  "q": "Q116183962",
+  "d": "2001-07-23",
+  "h": 189,
+  "w": 79,
+  "b": "Tielt",
+  "p": 2024,
+  "t": [
+   [
+    2024,
+    null,
+    "Soudal–Safety Jogger"
+   ]
+  ]
+ },
+ "r-jonathan-vervenne": {
+  "q": "Q116854681",
+  "d": "2003-05-27",
+  "h": 187,
+  "b": "Riemst",
+  "p": 2026,
+  "t": [
+   [
+    2026,
+    null,
+    "Soudal–Safety Jogger"
+   ]
+  ]
+ },
+ "r-julius-johansen": {
+  "q": "Q28934535",
+  "d": "1999-09-13",
+  "h": 188,
+  "b": "Blovstrød",
+  "p": 2020,
+  "t": [
+   [
+    2020,
+    2021,
+    "Uno-X Mobility"
+   ],
+   [
+    2022,
+    2023,
+    "Intermarché-Wanty"
+   ],
+   [
+    2024,
+    2024,
+    "Anicolor/Campicarn"
+   ],
+   [
+    2025,
+    null,
+    "UAE Team Emirates XRG"
+   ]
+  ]
+ },
+ "r-luca-giaimi": {
+  "q": "Q123695679",
+  "d": "2005-01-12",
+  "b": "Alassio",
+  "p": 2026,
+  "t": [
+   [
+    2026,
+    null,
+    "UAE Team Emirates XRG"
+   ]
+  ]
+ },
+ "r-vegard-stake-laengen": {
+  "q": "Q174528",
+  "d": "1989-02-07",
+  "h": 193,
+  "w": 79,
+  "b": "Fredrikstad Municipality",
+  "p": 2012,
+  "t": [
+   [
+    2012,
+    2012,
+    "Team Novo"
+   ],
+   [
+    2013,
+    2014,
+    "Arkéa-B&B Hotels"
+   ],
+   [
+    2015,
+    2015,
+    "Joker Fuel of Norway"
+   ],
+   [
+    2016,
+    2016,
+    "IAM Cycling"
+   ],
+   [
+    2017,
+    null,
+    "UAE Team Emirates XRG"
+   ]
+  ]
+ },
+ "r-domen-novak": {
+  "q": "Q21153573",
+  "d": "1995-07-12",
+  "h": 181,
+  "w": 70,
+  "b": "Novo Mesto",
+  "p": 2017,
+  "t": [
+   [
+    2017,
+    2022,
+    "Bahrain Victorious"
+   ],
+   [
+    2023,
+    null,
+    "UAE Team Emirates XRG"
+   ]
+  ]
+ },
+ "r-davide-stella": {
+  "q": "Q130078917",
+  "d": "2006-04-14",
+  "b": "Monfalcone",
+  "p": 2027,
+  "t": [
+   [
+    2027,
+    null,
+    "UAE Team Emirates XRG"
+   ]
+  ]
+ },
+ "r-kristian-egholm": {
+  "q": "Q105747072",
+  "d": "2004-03-16",
+  "b": "Holbæk",
+  "p": 2027,
+  "t": [
+   [
+    2027,
+    null,
+    "Uno-X Mobility"
+   ]
+  ]
+ },
+ "r-adne-holter": {
+  "q": "Q64214359",
+  "d": "2000-07-08",
+  "b": "Lillehammer",
+  "p": 2022,
+  "t": [
+   [
+    2022,
+    null,
+    "Uno-X Mobility"
+   ]
+  ]
+ },
+ "r-storm-ingebrigtsen": {
+  "q": "Q124624007",
+  "d": "2005-02-17",
+  "b": "Fredrikstad Municipality",
+  "p": 2026,
+  "t": [
+   [
+    2026,
+    null,
+    "Uno-X Mobility"
+   ]
+  ]
+ },
+ "r-william-blume-levy": {
+  "q": "Q54165692",
+  "d": "2001-01-14",
+  "h": 192,
+  "b": "Horsens",
+  "p": 2022,
+  "t": [
+   [
+    2022,
+    null,
+    "Uno-X Mobility"
+   ]
+  ]
+ },
+ "r-felix-rn-kristoff": {
+  "q": "Q121218472",
+  "d": "2006-03-15",
+  "b": "Stavanger",
+  "p": 2026,
+  "t": [
+   [
+    2026,
+    2026,
+    "Lotto–Intermarché"
+   ],
+   [
+    2027,
+    null,
+    "Uno-X Mobility"
+   ]
+  ]
+ },
+ "r-henrik-pedersen": {
+  "q": "Q101951317",
+  "d": "2004-12-03",
+  "h": 181,
+  "b": "Sønder Felding",
+  "p": 2025,
+  "t": [
+   [
+    2025,
+    null,
+    "Uno-X Mobility"
+   ]
+  ]
+ },
+ "r-erik-nords-ter-resell": {
+  "q": "Q29877936",
+  "d": "1996-09-28",
+  "h": 192,
+  "b": "Trondheim",
+  "p": 2017,
+  "t": [
+   [
+    2017,
+    null,
+    "Uno-X Mobility"
+   ]
+  ]
+ },
+ "r-anders-skaarseth": {
+  "q": "Q21903423",
+  "d": "1995-05-07",
+  "b": "Lillehammer",
+  "p": 2018,
+  "t": [
+   [
+    2018,
+    null,
+    "Uno-X Mobility"
+   ]
+  ]
+ },
+ "r-tobias-svarre": {
+  "q": "Q109550353",
+  "d": "2004-07-19",
+  "h": 178,
+  "b": "Faxe",
+  "p": 2026,
+  "t": [
+   [
+    2026,
+    null,
+    "Uno-X Mobility"
+   ]
+  ]
+ },
+ "r-rasmus-tiller": {
+  "q": "Q28961767",
+  "d": "1996-07-28",
+  "h": 174,
+  "b": "Trondheim",
+  "p": 2019,
+  "t": [
+   [
+    2019,
+    2020,
+    "Qhubeka NextHash"
+   ],
+   [
+    2021,
+    null,
+    "Uno-X Mobility"
+   ]
+  ]
+ },
+ "r-tommaso-dati": {
+  "q": "Q124680113",
+  "d": "2002-07-13",
+  "b": "Camaiore",
+  "t": [
+   [
+    2024,
+    2025,
+    "Biesse-Carrera-Premac"
+   ],
+   [
+    2026,
+    2026,
+    "Team Ukyo"
+   ],
+   [
+    2027,
+    null,
+    "XDS Astana"
+   ]
+  ]
+ },
+ "r-lev-gonov": {
+  "q": "Q42849429",
+  "d": "2000-01-06",
+  "h": 186,
+  "b": "Sysert",
+  "p": 2026,
+  "t": [
+   [
+    2026,
+    null,
+    "XDS Astana"
+   ]
+  ]
+ },
+ "r-matteo-scalco": {
+  "q": "Q114294088",
+  "d": "2004-06-25",
+  "b": "Thiene",
+  "p": 2023,
+  "t": [
+   [
+    2023,
+    2025,
+    "Bardiani CSF 7 Saber"
+   ],
+   [
+    2026,
+    2026,
+    "XDS Astana Development Team"
+   ],
+   [
+    2027,
+    null,
+    "XDS Astana"
+   ]
+  ]
+ },
+ "r-marco-schrettl": {
+  "q": "Q113574355",
+  "d": "2003-09-11",
+  "h": 181,
+  "b": "Münster",
+  "p": 2026,
+  "t": [
+   [
+    2026,
+    null,
+    "XDS Astana"
+   ]
+  ]
+ },
+ "r-haoyu-su": {
+  "q": "Q120491955",
+  "d": "2000-10-26",
+  "p": 2025,
+  "t": [
+   [
+    2025,
+    null,
+    "XDS Astana"
+   ]
+  ]
+ }
+}

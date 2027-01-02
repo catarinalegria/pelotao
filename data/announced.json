@@ -1,0 +1,677 @@
+{
+ "checked": "2027-01-02",
+ "sources": {
+  "cls": [
+   "Domestique, Classics plans",
+   "https://www.domestiquecycling.com/en/features/sanremo-flanders-or-roubaix-the-2027-classics-plans-of-pogacar-van-aert-and-evenepoel/"
+  ],
+  "stg": [
+   "Domestique, stage race plans",
+   "https://www.domestiquecycling.com/en/features/paris-nice-tirreno-or-catalunya-the-2027-stage-race-plans-of-vingegaard-pogacar-and-the-gc-stars/"
+  ],
+  "gc": [
+   "Domestique, Grand Tour plans",
+   "https://www.domestiquecycling.com/en/news/giro-tour-or-vuelta-the-early-grand-tour-plans-for-2027s-gc-contenders/"
+  ],
+  "spr": [
+   "Domestique, sprinters’ plans",
+   "https://www.domestiquecycling.com/en/features/giro-tour-or-vuelta-the-2027-grand-tour-plans-of-milan-kooij-brennan-and-the-top-sprinters/"
+  ],
+  "vis": [
+   "CyclingUpToDate, Visma plans",
+   "https://cyclinguptodate.com/cycling/visma-confirm-2027-plans-for-jonas-vingegaard-wout-van-aert-matthew-brennan-and-more-as-new-grand-tour-leaders-emerge"
+  ],
+  "uae": [
+   "CyclingUpToDate, UAE plans",
+   "https://cyclinguptodate.com/cycling/uae-confirm-2027-plans-for-tadej-pogacar-isaac-del-toro-joao-almeida-and-more-as-grand-tour-leadership-takes-shape"
+  ],
+  "alm": [
+   "CyclingUpToDate, Almeida schedule",
+   "https://cyclinguptodate.com/cycling/joao-almeidas-2027-schedule-revealed-as-uae-confirm-return-to-former-winning-races-before-tour-de-france-with-tadej-pogacar"
+  ],
+  "evp": [
+   "CyclingUpToDate, Evenepoel",
+   "https://cyclinguptodate.com/cycling/remco-evenepoel-makes-2027-schedule-decision-red-bull-leader-avoids-clash-with-vingegaard-and-seixas-in-stage-race"
+  ],
+  "wva": [
+   "Red Bull, Van Aert calendar",
+   "https://www.redbull.com/us-en/wout-van-aert-race-calendar"
+  ],
+  "fig": [
+   "Jornal TVS",
+   "https://jornaltvs.pt/12/2026/igueira-champions-classic-2027-portugueses-equipas-espanholas/"
+  ],
+  "alg": [
+   "Volta ao Algarve",
+   "https://voltaaoalgarve.com/en/"
+  ]
+ },
+ "other": {
+  "Tom Pidcock": [
+   "Pinarello–Q36.5",
+   "GBR"
+  ],
+  "Kaden Groves": [
+   "Tudor",
+   "AUS"
+  ],
+  "Arnaud De Lie": [
+   "Tudor",
+   "BEL"
+  ],
+  "Iúri Leitão": [
+   "Caja Rural–Seguros RGA",
+   "POR"
+  ],
+  "Rafael Barbas": [
+   "Caja Rural–Seguros RGA",
+   "POR"
+  ],
+  "Nelson Oliveira": [
+   "Movistar",
+   "POR"
+  ],
+  "Thibau Nys": [
+   "Lidl–Trek",
+   "BEL"
+  ]
+ },
+ "races": {
+  "c-uae-tour": {
+   "Tadej Pogačar": [
+    "uae",
+    0
+   ],
+   "Isaac del Toro": [
+    "uae",
+    0
+   ]
+  },
+  "c-tour-de-france": {
+   "Tadej Pogačar": [
+    "uae",
+    0
+   ],
+   "Adam Yates": [
+    "uae",
+    0
+   ],
+   "Brandon McNulty": [
+    "uae",
+    0
+   ],
+   "João Almeida": [
+    "uae",
+    0
+   ],
+   "Remco Evenepoel": [
+    "gc",
+    0
+   ],
+   "Paul Seixas": [
+    "gc",
+    0
+   ],
+   "Jonas Vingegaard": [
+    "gc",
+    0
+   ],
+   "Giulio Pellizzari": [
+    "gc",
+    0
+   ],
+   "Juan Ayuso": [
+    "gc",
+    0
+   ],
+   "Derek Gee-West": [
+    "gc",
+    0
+   ],
+   "Cian Uijtdebroeks": [
+    "gc",
+    1
+   ],
+   "Primož Roglič": [
+    "gc",
+    1
+   ],
+   "Lenny Martinez": [
+    "gc",
+    1
+   ],
+   "Afonso Eulálio": [
+    "gc",
+    1
+   ],
+   "Oscar Onley": [
+    "gc",
+    1
+   ],
+   "Tom Pidcock": [
+    "gc",
+    0
+   ],
+   "Tobias Halland Johannessen": [
+    "gc",
+    1
+   ],
+   "Jonathan Milan": [
+    "spr",
+    0
+   ],
+   "Mads Pedersen": [
+    "spr",
+    0
+   ],
+   "Olav Kooij": [
+    "spr",
+    0
+   ],
+   "Matthew Brennan": [
+    "spr",
+    0
+   ],
+   "Wout van Aert": [
+    "spr",
+    0
+   ],
+   "Kaden Groves": [
+    "spr",
+    1
+   ],
+   "Tim Merlier": [
+    "spr",
+    1
+   ],
+   "Jasper Philipsen": [
+    "spr",
+    1
+   ]
+  },
+  "c-giro-d-italia": {
+   "Isaac del Toro": [
+    "uae",
+    0
+   ],
+   "Florian Lipowitz": [
+    "gc",
+    0
+   ],
+   "Giulio Pellizzari": [
+    "gc",
+    0
+   ],
+   "Jai Hindley": [
+    "gc",
+    0
+   ],
+   "Matteo Jorgenson": [
+    "gc",
+    0
+   ],
+   "Mattias Skjelmose": [
+    "gc",
+    0
+   ],
+   "Felix Gall": [
+    "gc",
+    0
+   ],
+   "Enric Mas": [
+    "gc",
+    1
+   ],
+   "Santiago Buitrago": [
+    "gc",
+    0
+   ],
+   "Richard Carapaz": [
+    "gc",
+    0
+   ],
+   "Antonio Tiberi": [
+    "gc",
+    1
+   ],
+   "Mads Pedersen": [
+    "spr",
+    1
+   ],
+   "Tobias Lund Andresen": [
+    "spr",
+    1
+   ],
+   "Paul Magnier": [
+    "spr",
+    1
+   ]
+  },
+  "c-vuelta-a-espana": {
+   "Adam Yates": [
+    "uae",
+    1
+   ],
+   "João Almeida": [
+    "uae",
+    0
+   ],
+   "Matteo Jorgenson": [
+    "gc",
+    0
+   ],
+   "Davide Piganzoli": [
+    "gc",
+    0
+   ],
+   "Juan Ayuso": [
+    "gc",
+    0
+   ],
+   "Felix Gall": [
+    "gc",
+    0
+   ],
+   "Enric Mas": [
+    "gc",
+    0
+   ],
+   "Cian Uijtdebroeks": [
+    "gc",
+    1
+   ],
+   "Afonso Eulálio": [
+    "gc",
+    1
+   ],
+   "Arnaud De Lie": [
+    "spr",
+    1
+   ],
+   "Wout van Aert": [
+    "wva",
+    1
+   ]
+  },
+  "c-tirreno-adriatico": {
+   "Brandon McNulty": [
+    "uae",
+    0
+   ],
+   "Wout van Aert": [
+    "cls",
+    0
+   ],
+   "Paul Seixas": [
+    "cls",
+    0
+   ],
+   "Jonas Vingegaard": [
+    "stg",
+    0
+   ],
+   "Isaac del Toro": [
+    "stg",
+    0
+   ],
+   "Giulio Pellizzari": [
+    "stg",
+    1
+   ],
+   "Mattias Skjelmose": [
+    "stg",
+    1
+   ],
+   "Kaden Groves": [
+    "spr",
+    0
+   ]
+  },
+  "c-itzulia-basque-country": {
+   "Brandon McNulty": [
+    "uae",
+    0
+   ],
+   "João Almeida": [
+    "stg",
+    0
+   ],
+   "Jonas Vingegaard": [
+    "stg",
+    0
+   ],
+   "Juan Ayuso": [
+    "stg",
+    0
+   ]
+  },
+  "c-tour-down-under": {
+   "Jay Vine": [
+    "uae",
+    0
+   ],
+   "Arnaud De Lie": [
+    "spr",
+    0
+   ],
+   "Paul Magnier": [
+    "spr",
+    0
+   ]
+  },
+  "c-strade-bianche": {
+   "Tadej Pogačar": [
+    "cls",
+    0
+   ],
+   "Wout van Aert": [
+    "cls",
+    0
+   ],
+   "Paul Seixas": [
+    "cls",
+    0
+   ],
+   "Tom Pidcock": [
+    "cls",
+    0
+   ],
+   "Brandon McNulty": [
+    "cls",
+    0
+   ]
+  },
+  "c-tour-of-flanders": {
+   "Tadej Pogačar": [
+    "cls",
+    0
+   ],
+   "Wout van Aert": [
+    "cls",
+    0
+   ],
+   "Remco Evenepoel": [
+    "cls",
+    0
+   ],
+   "Mads Pedersen": [
+    "cls",
+    0
+   ],
+   "Mathieu van der Poel": [
+    "cls",
+    1
+   ],
+   "Filippo Ganna": [
+    "cls",
+    1
+   ]
+  },
+  "c-paris-roubaix": {
+   "Tadej Pogačar": [
+    "cls",
+    0
+   ],
+   "Wout van Aert": [
+    "cls",
+    0
+   ],
+   "Mads Pedersen": [
+    "cls",
+    0
+   ],
+   "Olav Kooij": [
+    "cls",
+    0
+   ],
+   "Matthew Brennan": [
+    "cls",
+    0
+   ]
+  },
+  "c-amstel-gold-race": {
+   "Tadej Pogačar": [
+    "cls",
+    0
+   ],
+   "Remco Evenepoel": [
+    "cls",
+    0
+   ],
+   "Paul Seixas": [
+    "cls",
+    0
+   ],
+   "Tom Pidcock": [
+    "cls",
+    0
+   ],
+   "Brandon McNulty": [
+    "cls",
+    0
+   ],
+   "Thibau Nys": [
+    "cls",
+    0
+   ]
+  },
+  "c-la-fleche-wallonne": {
+   "Tadej Pogačar": [
+    "cls",
+    0
+   ],
+   "Remco Evenepoel": [
+    "cls",
+    1
+   ],
+   "Paul Seixas": [
+    "cls",
+    0
+   ],
+   "Tom Pidcock": [
+    "cls",
+    0
+   ],
+   "Brandon McNulty": [
+    "cls",
+    0
+   ],
+   "Thibau Nys": [
+    "cls",
+    0
+   ]
+  },
+  "c-liege-bastogne-liege": {
+   "Tadej Pogačar": [
+    "cls",
+    0
+   ],
+   "Remco Evenepoel": [
+    "cls",
+    0
+   ],
+   "Paul Seixas": [
+    "cls",
+    0
+   ],
+   "Tom Pidcock": [
+    "cls",
+    0
+   ],
+   "Brandon McNulty": [
+    "cls",
+    0
+   ],
+   "Thibau Nys": [
+    "cls",
+    0
+   ]
+  },
+  "c-milan-san-remo": {
+   "Wout van Aert": [
+    "cls",
+    0
+   ],
+   "Remco Evenepoel": [
+    "cls",
+    0
+   ],
+   "Mads Pedersen": [
+    "cls",
+    0
+   ],
+   "Tom Pidcock": [
+    "cls",
+    0
+   ],
+   "Olav Kooij": [
+    "cls",
+    0
+   ],
+   "Matthew Brennan": [
+    "cls",
+    0
+   ],
+   "Matteo Jorgenson": [
+    "cls",
+    0
+   ]
+  },
+  "c-gent-wevelgem": {
+   "Wout van Aert": [
+    "cls",
+    1
+   ],
+   "Olav Kooij": [
+    "cls",
+    0
+   ],
+   "Matthew Brennan": [
+    "cls",
+    0
+   ]
+  },
+  "c-omloop-het-nieuwsblad": {
+   "Remco Evenepoel": [
+    "cls",
+    0
+   ],
+   "Matthew Brennan": [
+    "cls",
+    0
+   ],
+   "Arnaud De Lie": [
+    "cls",
+    0
+   ]
+  },
+  "c-dwars-door-vlaanderen": {
+   "Matthew Brennan": [
+    "cls",
+    1
+   ],
+   "Thibau Nys": [
+    "cls",
+    0
+   ]
+  },
+  "c-e3-saxo-classic": {
+   "Thibau Nys": [
+    "cls",
+    0
+   ]
+  },
+  "c-paris-nice": {
+   "Matteo Jorgenson": [
+    "stg",
+    0
+   ],
+   "João Almeida": [
+    "stg",
+    0
+   ],
+   "Remco Evenepoel": [
+    "evp",
+    1
+   ],
+   "Derek Gee-West": [
+    "evp",
+    0
+   ]
+  },
+  "c-tour-de-romandie": {
+   "João Almeida": [
+    "stg",
+    0
+   ],
+   "Jonas Vingegaard": [
+    "stg",
+    0
+   ],
+   "Juan Ayuso": [
+    "stg",
+    0
+   ]
+  },
+  "c-volta-a-catalunya": {
+   "Isaac del Toro": [
+    "stg",
+    1
+   ],
+   "Giulio Pellizzari": [
+    "stg",
+    0
+   ],
+   "Juan Ayuso": [
+    "stg",
+    0
+   ],
+   "Florian Lipowitz": [
+    "stg",
+    0
+   ],
+   "Jai Hindley": [
+    "stg",
+    0
+   ],
+   "Tom Pidcock": [
+    "stg",
+    1
+   ]
+  },
+  "c-tour-de-suisse": {
+   "Wout van Aert": [
+    "wva",
+    0
+   ]
+  },
+  "c-figueira-champions-classic": {
+   "João Almeida": [
+    "alm",
+    0
+   ],
+   "Nelson Oliveira": [
+    "fig",
+    0
+   ],
+   "Iúri Leitão": [
+    "fig",
+    0
+   ],
+   "Rafael Barbas": [
+    "fig",
+    0
+   ]
+  },
+  "algarve": {
+   "João Almeida": [
+    "alm",
+    0
+   ],
+   "Paul Seixas": [
+    "alg",
+    0
+   ]
+  }
+ }
+}

@@ -1,5 +1,6 @@
 <title>Pelotão</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap">
+<meta name="claude:search" content="Pelotão is a road cycling website with the 2027 race calendar, stage profiles, results, riders and teams. People browse races, preview stage routes and search for riders.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Schibsted+Grotesk:wght@400..900&display=swap">
 <style>
 /* layout: site header, race masthead, sticky section tabs, open two-column content; tables instead of cards */
 :root{--fg:#2D3142;--accent:#B9481F;--data:#EF8354;--c2:#4F5D75;--c3:#A9ABAC;--page:#F7F7F6;--bg:#fff;--on:#fff;--muted:color-mix(in srgb,#2D3142 68%,#fff);--line:color-mix(in srgb,#2D3142 11%,#fff);--alt:#F7F7F6;--hi:color-mix(in srgb,#B9481F 10%,#fff)}
@@ -16,7 +17,7 @@
 :root[data-mode="dark"]{color-scheme:dark}
 html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{background:var(--bg);color:var(--fg);font:15px/1.5 Archivo,system-ui,sans-serif}
+body{background:var(--bg);color:var(--fg);font:15px/1.5 'Plus Jakarta Sans',system-ui,sans-serif}
 *{box-sizing:border-box}
 a{color:inherit;text-decoration:none}
 a:hover{color:var(--accent)}
@@ -149,7 +150,7 @@ td a{font-weight:600}
 table:has(>#rows){border-collapse:separate;border-spacing:0;overflow:hidden}table:has(>#rows) th,#rows td{padding-inline:16px}
 .tag{background:var(--hi);color:var(--accent);border-radius:99px;font-weight:600}.tag.maybe{background:none;color:var(--muted);border:1px solid var(--line)}
 mark{background:var(--accent);color:var(--on);border-radius:6px;padding:6px 14px;display:inline-block;margin-left:6px;font-weight:600;font-size:14px}mark:hover{filter:brightness(1.1)}
-select{background:var(--bg);font-size:14px}article{background:var(--bg);border:1px solid var(--line)!important;border-radius:12px;padding:16px 18px!important;margin-bottom:10px}
+select{background:var(--bg);font-size:14px}
 .wd{background:var(--page)}.day{background:var(--bg)}.day.empty{background:var(--page)}
 .ev{border-left:3px solid var(--h);background:color-mix(in srgb,var(--h) 12%,var(--bg))}.ev,.ev:hover{color:var(--fg)!important}
 @media (max-width:640px){.ev{background:var(--h)!important}}
@@ -276,6 +277,386 @@ footer.wrap{max-width:none;background:var(--k1);color:var(--t1);border:0!importa
 .rcols>div>h2{margin-top:0}
 .rsum{display:flex;flex-wrap:wrap;gap:16px 56px}.rgroup h2{margin:0 0 10px;font-size:15px}.rgroup h2 small{display:block;font-family:inherit;font-weight:400;font-size:12px;color:var(--muted)}.side tr.grp th{text-align:left;padding-top:12px;color:inherit;font-weight:650;background:none}
 @media(max-width:600px){.rsum{width:100%;gap:18px}.rgroup{width:100%}}
+
+/* design round 1 */
+.hero{background:var(--k1)}.hero .wrap{display:block;padding-block:32px 24px}
+.nexthead{display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;align-items:flex-end}
+.hero h1{font-size:clamp(34px,5.4vw,64px);max-width:none;margin:0}.hero h1 a:hover{color:inherit;text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}.hero p{margin:6px 0 0;max-width:none;opacity:.8}
+.alsolink{display:block;font-size:13px;padding-left:16px;border-left:3px solid var(--k2)}.alsolink b,.alsolink span{display:block}.alsolink span{opacity:.75}.hero .alsolink:hover{color:#fff}
+.strip{display:flex;gap:2px;list-style:none;margin:28px 0 0;padding:0}.strip li{flex-basis:0;min-width:0}
+.strip a{display:block;font-size:12px;line-height:1.4}.hero .strip a:hover{color:#fff}.strip b{display:block;font-size:13px;margin-top:8px}.strip span{opacity:.75}
+.strip svg,.nsnone{display:block;width:100%;height:120px;border-bottom:1px solid #fff5}.nsnone{display:flex;align-items:center;justify-content:center}
+.strip .fill{fill:#ffffff17}.strip .ln{fill:none;stroke:var(--k2);stroke-width:1.75;vector-effect:non-scaling-stroke}.strip a:hover .fill{fill:#ffffff30}
+.mhead{margin:28px 0 4px;font-size:18px}
+.race{grid-template-columns:52px minmax(0,1.3fr) 150px minmax(0,2fr) 88px;gap:4px 20px;padding:12px 0;margin:0;border:0;border-bottom:1px solid var(--line);border-radius:0;background:none}.race:hover{border-color:var(--muted)}
+.rdate{text-align:center;line-height:1.1}.rdate b{display:block;font-size:24px;font-stretch:75%}.rdate span{font-size:12px;color:var(--muted)}
+.rname .sub{display:block}.race .ract{text-align:right}
+.race .rfavs .favs{display:flex;flex-wrap:wrap;gap:6px 16px;margin:0}.race .rfavs .fav{gap:8px}.race .rfavs .face{width:32px;height:32px;font-size:11px;margin:0}.race .rfavs .fav b{font-size:13px}.race .rfavs>.sub{font-size:11px}
+@media (max-width:760px){
+ .top .wrap{gap:4px 16px}.top .search{order:3;flex-basis:100%;max-width:none;margin:0}.top #mode{margin-left:auto}
+ .strip{overflow-x:auto;padding-bottom:6px}.strip li{flex:0 0 112px}
+ .race{grid-template-columns:44px minmax(0,1fr) auto;align-items:start}.race .rdate{grid-row:span 3}.race .rtagc{grid-column:3;grid-row:1;text-align:right}.race .rfavs{grid-column:2/-1}.race .ract{grid-column:2/-1;text-align:left}
+}
+/* design round 2 */
+.nextlabel{margin:0 0 6px;font-size:15px;font-weight:700;color:#EF8354}
+.hero .nextlabel{color:#EF8354;opacity:1}
+.badge{text-transform:none}
+.nfavs:empty{border-top:0;padding:0}
+.duo .newsbox article{padding:14px 0;border:0;border-bottom:1px solid var(--line);border-radius:0;background:none;margin:0}.duo .newsbox article:first-child{padding-top:0}.duo .newsbox article:last-child{border-bottom:0}.newsbox h3{margin:2px 0;font-size:16px;line-height:1.35}
+.lead{font-size:14px;color:var(--muted)}.lead b{color:var(--fg)}
+.pnote{margin:14px 0 0;max-width:80ch}
+.tbd{height:72px}
+#stages>.pvstats{display:flex;flex-wrap:wrap;gap:12px 40px;margin:0 0 16px;padding:0 0 16px;border-bottom:1px solid var(--line)}
+#stages>.pvstats div{border:0;border-radius:0;padding:0}#stages>.pvstats dd{font-size:24px}
+.pvstats dt{text-transform:none;font-size:12px}
+.pvin a.pvgo{display:inline-block;background:var(--accent);border-color:var(--accent);color:var(--on)!important}
+.sub .flag{width:15px;height:10px;margin-right:6px;vertical-align:baseline}
+#fQ{font:inherit;font-size:14px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--fg);min-width:220px}
+.filters{align-items:center}
+.rtable .rcell{display:flex;align-items:center;gap:10px}.rtable .face{width:32px;height:32px;font-size:11px;margin:0;flex:none}.rtable td{vertical-align:middle;padding-block:6px}
+.rmeta{display:flex;flex-wrap:wrap;gap:4px 16px}.rmeta .flag{width:18px;height:12px;vertical-align:-1px}
+.squad .face{box-shadow:0 0 0 1px var(--line)}
+.team .proftop h2{margin:0}
+@media(max-width:600px){.filters:has(#fQ) select{width:100%}.rtable th:nth-child(2),.rtable td:nth-child(2){display:none}#fQ{width:100%}}
+/* design round 4: modern */
+:root{--ui:'Geist',system-ui,sans-serif}
+body,button,input,select{font-family:var(--ui)}
+h1,h2,h3,.facts b,.rdate b,.count b,#stages>.pvstats dd,.rgroup b,.strip b{font-family:var(--ui);font-style:normal;font-stretch:normal}
+h1,.band h1,.hero h1{font-weight:800;letter-spacing:-.03em;line-height:1.05}
+h2{font-weight:700;font-size:22px;letter-spacing:-.02em}
+h3{letter-spacing:-.01em}
+.band h1{font-size:clamp(34px,5vw,56px)}.hero h1{font-size:clamp(38px,5.6vw,68px)}
+.facts b{font-size:28px;font-weight:700;letter-spacing:-.02em}
+.top nav a{font-size:14px;font-weight:600}
+.badge,.pos{font-weight:700}
+.hero .wrap{padding-top:36px}.heroside{display:flex;gap:28px;align-items:center;flex-wrap:wrap}
+.hero .count{display:flex;align-items:baseline;gap:8px;margin:0;opacity:1}.count b{font-size:40px;font-weight:700;letter-spacing:-.03em;color:#EF8354}.count span{font-size:14px;opacity:.75}.pos{font-variant-numeric:normal}
+.nextlabel{font-size:14px;font-weight:600}
+/* race and rider headers */
+.band{background:var(--k1);color:#fff;position:relative;overflow:hidden}
+:root[data-mode="dark"] .band{background:color-mix(in srgb,var(--k1) 55%,#0c0d10)}
+.band .wrap{position:relative;z-index:1}
+.band:has(.bandpic) .wrap{padding-bottom:96px}
+.bandpic{position:absolute;left:0;bottom:0;width:100%;height:76px!important}
+.bandpic .fill{fill:#ffffff10}.bandpic .ln{fill:none;stroke:var(--k2);stroke-width:1.25;vector-effect:non-scaling-stroke}
+.band .crumb,.band h1+p,.band .wrap>div>p:not(.crumb),.band .rtag,.band .rid p,.band .note,.band .rgroup h2 small,.band .rmeta{color:#ffffffc4}
+.band .facts>div,.band .rsum div{color:#ffffffc4;border-color:#ffffff26}.band .facts b,.band .rsum b,.band .rgroup h2{color:#fff}.band .facts>div+div b{color:#EF8354}
+.band .badge{background:#ffffff1f;color:#fff}
+/* calendar */
+.race{grid-template-columns:52px minmax(0,1.3fr) 150px 140px minmax(0,2fr) 88px}.rpic{height:30px}.rdate b{font-size:22px;font-weight:700}.mhead{font-size:17px}
+.rname b{font-size:15px;font-weight:700}
+.spark{display:block;width:100%;height:100%}.spark .fill{fill:color-mix(in srgb,var(--data) 16%,transparent)}.spark .ln{fill:none;stroke:var(--data);stroke-width:1.1;vector-effect:non-scaling-stroke}
+/* stages */
+.stages button>.spark{flex:none;height:32px;margin-top:10px}
+.stages button[aria-pressed="true"] .spark .ln{stroke:var(--accent)}
+/* classification jerseys */
+.jerseys>div{display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto auto;align-content:center;column-gap:14px;align-items:center}
+.jerseys>div:nth-child(n){border-left:1px solid var(--line)!important}
+.jerseys .jsy{grid-row:span 2;width:38px;height:38px;stroke:color-mix(in srgb,var(--fg) 45%,transparent);stroke-width:.800;stroke-linejoin:round}
+.jerseys strong{font-size:16px}
+@media(max-width:760px){.race{grid-template-columns:44px minmax(0,1fr) auto}.rpic{display:none}}
+/* design round 5: the season on a time axis, stages you can pick */
+.strip button{display:block;width:100%;padding:0;border:0;background:none;color:inherit;font:inherit;font-size:12px;line-height:1.4;text-align:left;cursor:pointer}
+.strip b{display:block;font-size:13px;margin-top:8px}
+.strip button:hover .fill{fill:#ffffff30}.strip button[aria-pressed="true"] .fill{fill:color-mix(in srgb,var(--k2) 42%,transparent)}.strip button[aria-pressed="true"] svg{border-bottom:3px solid var(--k2)}
+.strip button[aria-pressed="false"] b{opacity:.72}
+.hsinfo{display:flex;flex-wrap:wrap;gap:14px 32px;align-items:center;margin-top:22px;padding:16px 20px;border-radius:14px;background:#ffffff12}
+.hsname{flex:1 1 240px;min-width:0}.hsname b{display:block;font-size:18px;letter-spacing:-.01em}.hsname span{display:block;font-size:13px;opacity:.75}
+.hsfavs{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;font-size:13px}.hsfavs>span{opacity:.7}.hsfavs a{display:flex;align-items:center;gap:8px}.hsfavs .face{width:32px;height:32px;font-size:11px;margin:0;background:#fff;color:#2D3142}.hero .hsfavs a:hover{color:#EF8354}
+.hsgo{padding:8px 16px;border-radius:99px;background:#fff;color:#2D3142;font-size:13px;font-weight:700}.hero .hsgo:hover{color:#2D3142;background:#EF8354}
+.sboard{background:var(--bg);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.sscroll{overflow-x:auto;padding:14px 20px 6px}.saxis{position:relative;min-width:900px;--lab:96px}
+.smonths{position:relative;height:22px;margin-left:var(--lab);font-size:12px;color:var(--muted)}.smonths span{position:absolute;padding-left:6px;border-left:1px solid var(--line);height:18px}
+.slane{display:flex;align-items:flex-start;padding:8px 0;border-top:1px solid var(--line)}.slab{flex:none;width:var(--lab);font-size:12px;color:var(--muted);line-height:22px}
+.strack{position:relative;flex:1;height:calc(var(--n)*24px)}
+.mk{position:absolute;top:calc(var(--l)*24px + 3px);height:18px;min-width:12px;padding:0;border:0;border-radius:5px;background:color-mix(in srgb,var(--data) 55%,var(--bg));color:#fff;font-family:inherit;font-size:11px;font-weight:700;line-height:18px;cursor:pointer;white-space:nowrap;overflow:hidden}
+.slane.one .mk{overflow:visible}.slane.one .mk::after{content:'';position:absolute;inset:-6px}.slane.one .mk{width:12px;height:12px;top:calc(var(--l)*24px + 6px);margin-left:-6px;border-radius:50%}
+.mk.gt{background:var(--k1)}.slane .mk.mon{background:var(--k2);width:16px;height:16px;top:calc(var(--l)*24px + 4px);margin-left:-8px}
+.mk:hover{filter:brightness(1.15)}.mk[aria-pressed="true"]{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent);z-index:1}
+.stoday{position:absolute;left:var(--lab);right:0;top:18px;bottom:0;pointer-events:none}.stoday i{position:absolute;top:0;bottom:0;width:2px;background:var(--accent)}
+:root[data-mode="dark"] .mk.gt{background:#ececf0;color:#16171d}
+.sread{display:flex;flex-wrap:wrap;gap:12px 32px;align-items:center;padding:14px 20px;border-top:1px solid var(--line);background:var(--page);min-height:72px}.sread .hsname{flex:0 1 300px}.sread .hsname span{color:var(--muted);opacity:1}
+.sfavs{flex:1 1 260px;font-size:13px}.sfavs .favs{gap:6px 16px;margin:0}.sfavs .face{width:28px;height:28px;font-size:11px;margin:0}.sfavs>.favs+.sub{font-size:11px}.sacts{display:flex;gap:14px;align-items:center;margin-left:auto}.sacts .nlink{align-self:center}
+/* one lead story, then the rest */
+.duo .newsbox article:first-child h3{font-size:24px;line-height:1.25;letter-spacing:-.02em}
+@media(max-width:600px){.hsinfo{padding:14px}.hsfavs>span{width:100%}}
+.mktip{position:fixed;z-index:60;pointer-events:none;padding:7px 11px;border-radius:8px;background:#2D3142;color:#fff;font-size:12px;line-height:1.45;white-space:nowrap;box-shadow:0 6px 18px #0003}.mktip b{display:block;font-size:13px}
+:root[data-mode="dark"] .mktip{background:#ececf0;color:#16171d}
+.sleg{display:flex;flex-wrap:wrap;gap:8px 20px;margin:0;padding:12px 20px;list-style:none;border-bottom:1px solid var(--line);font-size:12px;color:var(--muted)}.sleg li{display:flex;align-items:center;gap:7px}
+.sleg i{display:block;width:12px;height:12px;border-radius:50%;background:color-mix(in srgb,var(--data) 55%,var(--bg))}
+.sleg .k-gt{width:26px;border-radius:4px;background:var(--k1)}.sleg .k-st{width:18px;border-radius:4px}.sleg .k-mon{width:14px;height:14px;background:var(--k2)}.sleg .k-now{width:2px;height:16px;border-radius:0;background:var(--accent)}
+:root[data-mode="dark"] .sleg .k-gt{background:#ececf0}
+/* design round 7: quiet neutrals, one family, flat backgrounds */
+:root{--sky:#2D3142}
+:root[data-mode="dark"]{--sky:#1D202B}
+h1,.band h1,.hero h1{font-weight:600;letter-spacing:-.04em}
+.hero h1{font-size:clamp(40px,6vw,76px);line-height:1}.band h1{font-size:clamp(34px,4.8vw,56px)}
+h2{font-weight:600;font-size:24px;letter-spacing:-.025em}h3{letter-spacing:-.015em}
+.shead{align-items:flex-end;margin-bottom:18px}.shead h2{margin:0;font-size:clamp(24px,2.6vw,30px);line-height:1.15}.shead>.note{order:3;flex-basis:100%;margin:0;font-size:14px}
+.hero,.band,:root[data-mode="dark"] .hero,:root[data-mode="dark"] .band{background:var(--sky)}
+body,:root[data-mode="dark"] body{background:var(--page)}
+
+/* design round 9: type, controls and motion */
+:root{--ui:'Schibsted Grotesk',system-ui,sans-serif;--ease-out:cubic-bezier(0.23,1,0.32,1);--ease-drawer:cubic-bezier(0.32,0.72,0,1);--lift:0 1px 2px rgb(20 22 34/.05),0 10px 28px -14px rgb(20 22 34/.22);interpolate-size:allow-keywords}
+body{font-size:15.5px}
+td.r,.cols td:first-child,.side td{font-variant-numeric:tabular-nums}
+.facts b,.rdate b,.pvstats dd,.strip,.ele,.rider,.tip{font-variant-numeric:normal}
+p{text-wrap:pretty}
+::selection{background:color-mix(in srgb,var(--data) 35%,transparent)}
+input,select{caret-color:var(--accent)}
+h1,.band h1,.hero h1{font-weight:800;letter-spacing:-.032em}
+h2,.shead h2{font-weight:800;letter-spacing:-.022em}
+h3{font-weight:700;letter-spacing:-.01em}
+.count b,.facts b,#stages>.pvstats dd{font-weight:800;letter-spacing:-.025em}
+.nextlabel{font-weight:700}
+.duo .newsbox article:first-child h3{font-size:21px;line-height:1.28;letter-spacing:-.015em;font-weight:800;text-wrap:pretty}
+.moves th:first-child,.moves td:first-child{white-space:nowrap}
+
+/* cards and rows respond without moving */
+.ncard,.stages button,.hl a,.tcard,.race,.day,.hbtn,.hsgo,.pvbtn,.pvx,.pvtabs button,.hlmore,.tabs button,.pill{transition:border-color .16s ease,background-color .16s ease,color .16s ease,box-shadow .2s ease,transform .16s var(--ease-out),filter .16s ease}
+.race{padding-inline:10px;margin-inline:-10px}
+.nlink,.shead>a{display:inline-flex;align-items:center;gap:6px}
+.nlink::after,.shead>a::after{content:"";width:6px;height:6px;border:solid currentColor;border-width:1.6px 1.6px 0 0;transform:rotate(45deg);transition:transform .16s var(--ease-out)}
+@media (hover:hover) and (pointer:fine){
+ .ncard:hover,.hl a:hover,.stages button[aria-pressed="false"]:hover{box-shadow:var(--lift)}
+ .race:hover{background:var(--bg);border-color:var(--line)}
+ :root[data-mode="dark"] .race:hover{background:var(--alt);filter:brightness(1.2)}
+ .race .rdate b{transition:color .16s ease}.race:hover .rdate b{color:var(--accent)}
+ .nlink:hover::after,.shead>a:hover::after{transform:translateX(3px) rotate(45deg)}
+}
+button:active:not(:disabled),.hbtn:active,.hsgo:active{transform:scale(.97)}
+.stages button:active{transform:scale(.985)}
+.mk:active,.strip button:active{transform:none}
+
+/* taller silhouettes on stage cards */
+.stages button>.spark{height:44px;margin-top:12px}
+
+/* selects and the list/calendar switch */
+select{appearance:none;-webkit-appearance:none;cursor:pointer;padding:9px 36px 9px 16px;border-radius:99px;font-weight:600;background:var(--bg) linear-gradient(45deg,transparent 50%,var(--muted) 50%) calc(100% - 19px) 55%/5px 5px no-repeat;background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%);background-position:calc(100% - 20px) 55%,calc(100% - 15px) 55%;background-size:5px 5px,5px 5px;background-repeat:no-repeat;background-color:var(--bg)}
+.search input,#fQ{border-radius:99px;padding-inline:16px}
+.search input{transition:border-color .16s ease,background-color .16s ease}.search input:focus{background:var(--bg);border-color:var(--muted)}
+.filters[aria-label="View"]{display:inline-flex;gap:2px;padding:3px;border-radius:99px;background:color-mix(in srgb,var(--fg) 7%,transparent);margin-right:12px}
+.filters[aria-label="View"] .pill,.filters[aria-label="View"] .pill[aria-pressed="true"]{border:0;border-radius:99px;padding:6px 18px}
+.filters[aria-label="View"] .pill[aria-pressed="true"]{background:var(--bg);box-shadow:0 1px 3px rgb(20 22 34/.16)}
+
+.filters[aria-label="View"] .pill{color:var(--muted)}.filters[aria-label="View"] .pill[aria-pressed="true"]{color:var(--fg)}
+:root[data-mode="dark"] .filters[aria-label="View"] .pill[aria-pressed="true"]{background:color-mix(in srgb,#fff 14%,var(--bg))}
+
+/* nav underline grows from the middle */
+.top nav a,.top nav a[aria-current]{position:relative;border-color:transparent}
+.top nav a::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:2px;border-radius:2px;background:var(--accent);transform:scaleX(0);transition:transform .22s var(--ease-out)}
+.top nav a[aria-current]::after{transform:scaleX(1)}
+
+/* preview window */
+#pv{box-shadow:0 30px 70px -20px rgb(10 12 20/.45);opacity:0;transform:translateY(8px) scale(.97);transition:opacity .16s var(--ease-out),transform .16s var(--ease-out),overlay .16s allow-discrete,display .16s allow-discrete}
+#pv[open]{opacity:1;transform:none;transition-duration:.24s}
+#pv::backdrop{opacity:0;transition:opacity .16s ease,overlay .16s allow-discrete,display .16s allow-discrete}
+#pv[open]::backdrop{opacity:1;transition-duration:.24s}
+@starting-style{#pv[open]{opacity:0;transform:translateY(8px) scale(.97)}#pv[open]::backdrop{opacity:0}}
+
+/* rider results open and close */
+details.rr::details-content{height:0;overflow:clip;transition:height .24s var(--ease-drawer),content-visibility .24s allow-discrete}
+details.rr[open]::details-content{height:auto}
+summary.rrow::after{transition:transform .2s var(--ease-out)}
+summary.rrow{transition:background-color .16s ease}
+@media (hover:hover) and (pointer:fine){summary.rrow:hover{background:var(--page)}}
+
+.mktip,.tip{transition:opacity .12s var(--ease-out)}
+@starting-style{.mktip,#toast{opacity:0}}
+#toast{transition:opacity .2s ease,transform .25s var(--ease-out)}
+@starting-style{#toast{transform:translate(-50%,8px)}}
+
+/* phone header: logo and theme on one row, then sections, then search */
+@media (max-width:760px){
+ .top .wrap{gap:2px 16px;padding-block:8px}
+ .brand .logo{height:40px}
+ .top #mode{order:1;margin-left:auto}
+ .top nav{order:2;flex-basis:100%;gap:26px}
+ .search input{font-size:16px}
+ #fQ,select{font-size:16px}
+}
+button,a,summary{-webkit-tap-highlight-color:transparent}
+
+@media (prefers-reduced-motion:reduce){
+ *,*::before,*::after,::backdrop,details::details-content{transition-property:opacity,color,background-color,border-color!important}
+ #pv,#pv[open]{transform:none}
+ button:active,.hbtn:active,.hsgo:active{transform:none!important}
+}
+</style>
+<style>
+/* design round 10: immersive, dark first, choreographed */
+:root{--ui:'Schibsted Grotesk',system-ui,sans-serif;--disp:'Bricolage Grotesque','Schibsted Grotesk',sans-serif;--r:20px;--hh:73px}
+:root[data-mode="dark"]{--bg:#1b1e2b;--page:#11131c;--alt:#232738;--line:rgb(255 255 255/.09);--fg:#f1f1f5;--muted:#a6a9b8;--accent:#F5976D;--data:#EF8354;--sky:#11131c}
+h1,.band h1,.hero h1,h2,.shead h2,.ncard h3,.feat h3,.count b,.tk b{font-family:var(--disp);font-optical-sizing:auto}
+h2,.shead h2{font-size:clamp(30px,4.2vw,52px);letter-spacing:-.035em;line-height:1}
+.shead{margin-bottom:28px}section{padding-block:clamp(40px,6vw,80px)}
+/* header floats over the page */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:color-mix(in srgb,var(--bg) 78%,transparent);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);transition:transform .3s var(--ease-out),box-shadow .2s ease}
+.top.scrolled{box-shadow:0 10px 30px -18px rgb(0 0 0/.6)}.top.away{transform:translateY(-105%)}
+.tabs{top:calc(var(--hh) + env(safe-area-inset-top,0px));transition:top .3s var(--ease-out)}
+:root.navaway .tabs{top:env(safe-area-inset-top,0px)}
+section{scroll-margin-top:130px}
+/* hero: one full stage */
+.hero,:root[data-mode="dark"] .hero{background:#11131c;position:relative;overflow:hidden}
+.hero .wrap{min-height:calc(100svh - var(--hh) - 64px);display:flex;flex-direction:column;justify-content:center;padding-block:40px;position:relative}
+.hero h1{font-size:clamp(56px,11.5vw,172px);line-height:.9;letter-spacing:-.055em;font-weight:800;margin:6px 0 10px}
+.hero h1 .w{display:inline-block;overflow:hidden;vertical-align:bottom;padding:0 .04em .06em 0;margin-bottom:-.06em}.hero h1 .w>i{display:inline-block;font-style:normal}
+.hero .nexthead{align-items:flex-end}.hero .nexthead>div:first-child{flex:1 1 600px;min-width:0}
+.hero .nextlabel{display:flex;align-items:center;gap:10px;font-size:16px}.nextlabel::before{content:"";width:9px;height:9px;border-radius:50%;background:#EF8354;animation:beat 2s ease-in-out infinite}
+@keyframes beat{50%{opacity:.35;transform:scale(.65)}}
+.clock{display:flex;gap:8px}.clock>div{min-width:78px;padding:12px 8px 10px;text-align:center;border-radius:14px;background:#ffffff0f;border:1px solid #ffffff1c}
+.clock b{display:block;height:38px;overflow:hidden;font:800 34px/38px var(--disp);font-variant-numeric:tabular-nums;color:#fff}.clock b i{display:block;font-style:normal}.clock span{font-size:12px;opacity:.65}
+.clock>div:first-child{background:#EF8354;border-color:#EF8354;color:#15161c}.clock>div:first-child b{color:#15161c}.clock>div:first-child span{opacity:.8}
+.strip{margin-top:clamp(28px,5vh,56px)}.strip svg,.nsnone{height:clamp(140px,24vh,260px)}
+.strip li{position:relative}.strip button{position:relative}.strip .ln{stroke-width:2.2}
+.rdot{position:absolute;left:0;top:0;width:14px;height:14px;margin:-7px;border-radius:50%;background:#fff;box-shadow:0 0 0 5px rgb(239 131 84/.45);pointer-events:none}
+.hsinfo{border-radius:var(--r);background:#ffffff0d;border:1px solid #ffffff17}
+/* moving calendar ticker */
+.tick{overflow:hidden;background:#EF8354;color:#15161c;height:64px;display:flex;align-items:center}
+.tick ul{display:flex;list-style:none;margin:0;padding:0;width:max-content;animation:roll 60s linear infinite}
+.tick:hover ul,.tick:focus-within ul{animation-play-state:paused}
+.tick a{display:flex;gap:10px;align-items:baseline;white-space:nowrap;padding:0 28px;font-size:14px}.tick a:hover{color:#15161c;text-decoration:underline}.tick b{font:800 20px var(--disp);letter-spacing:-.02em}
+@keyframes roll{to{transform:translateX(-50%)}}
+/* coming up: one big card and five around it */
+.ngrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;grid-auto-flow:dense}
+.ncard{position:relative;isolation:isolate;overflow:hidden;border-radius:var(--r);padding:22px;gap:16px}
+.ncard h3{font-size:24px;letter-spacing:-.03em;line-height:1.1}
+.ncard:first-child{grid-column:span 2;grid-row:span 2;background:#EF8354;color:#15161c;border-color:#EF8354;padding:32px}
+.ncard:first-child h3{font-size:clamp(34px,4.4vw,62px)}
+.ncard:first-child :is(.note,.sub,.nlink,a,.pvbtn){color:#15161c}.ncard:first-child .nfavs,.ncard:first-child .pvbtn{border-color:#15161c40}.ncard:first-child .badge{background:#15161c;color:#fff}.ncard:first-child .face{background:#fff;color:#15161c}
+.art{height:64px;margin:0 -22px;flex:none}.art .spark .ln{stroke:var(--data);stroke-width:1.6}
+.ncard:first-child .art{height:auto;flex:1;min-height:170px;margin:0 -32px}.ncard:first-child .art .spark .ln{stroke:#15161c;stroke-width:2}.ncard:first-child .art .spark .fill{fill:#15161c1f}.ncard:first-child .nfavs{flex:none}
+.artnote{display:block;font-size:11px;opacity:.65;margin-top:-12px}
+.ncard::after{content:"";position:absolute;z-index:-1;left:0;top:0;width:360px;height:360px;margin:-180px;border-radius:50%;background:radial-gradient(closest-side,color-mix(in srgb,var(--data) 20%,transparent),transparent);opacity:0;transform:translate(var(--mx,0),var(--my,0));transition:opacity .25s ease;pointer-events:none}
+/* news as a front page, transfers as moves */
+.cols.duo{grid-template-columns:minmax(0,1fr);border-top:0!important;gap:64px}
+.duo .newsbox{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;background:none;border:0;padding:0}
+.duo .newsbox article,.duo .newsbox article:first-child,.duo .newsbox article:last-child{display:flex;flex-direction:column;justify-content:space-between;gap:12px;background:var(--bg);border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.duo .newsbox article:first-child{grid-column:1/-1;padding:clamp(24px,4vw,48px);background:#2D3142;color:#fff;border-color:#2D3142}
+.duo .newsbox article:first-child .note{color:#ffffffb0}.duo .newsbox article:first-child h3{font:800 clamp(26px,3.4vw,46px)/1.08 var(--disp);letter-spacing:-.03em;max-width:24ch}
+.newsbox h3{font-size:19px}
+.duo .tcard{background:none;border:0;padding:0}
+.moves,.moves tbody{display:block;border:0}.moves thead{display:none}
+.moves tbody{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.cols table.moves tr{display:flex;flex-direction:column;gap:6px;background:var(--bg);border:1px solid var(--line);border-radius:var(--r);padding:18px}
+.cols table.moves td,.cols table.moves tbody tr:first-child td:first-child{display:block;border:0;padding:0;width:auto;box-shadow:none;white-space:normal}
+.moves td:first-child a,.moves td:first-child{font:800 20px/1.15 var(--disp);letter-spacing:-.02em}
+.moves td:last-child b{color:var(--accent);font-size:15px}.moves td:last-child b::before{content:"→ ";font-weight:400}
+/* inner pages get a masthead, not a document heading */
+.mast{background:#11131c;color:#fff;overflow:hidden;position:relative}.mast .wrap{padding-block:clamp(40px,7vw,90px) clamp(28px,4vw,48px)}
+.mast h1{font-size:clamp(52px,9vw,128px);line-height:.92;letter-spacing:-.05em;font-weight:800}
+.mast+.wrap>section:first-child{padding-top:32px}.mast+.wrap>section:first-child>h2{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.band .wrap{padding-top:clamp(40px,7vw,88px)}.band h1{font-size:clamp(46px,8vw,112px);letter-spacing:-.05em;line-height:.94}
+.bandpic{height:130px!important}.band:has(.bandpic) .wrap{padding-bottom:150px}
+.band,:root[data-mode="dark"] .band{background:#11131c}
+.facts b{font-family:var(--disp);font-size:40px}
+/* rounder, deeper surfaces */
+.sboard,.prof,.tcard,.race,.hl a,.side,.rlist,.lineup,.team,.jerseys>div,.stages button{border-radius:var(--r)}
+.race{background:var(--bg);border:1px solid var(--line);margin:0 0 10px;padding:18px 20px}
+.mhead{font:800 clamp(28px,4vw,44px) var(--disp);letter-spacing:-.035em;margin:44px 0 16px}
+.rdate b{font:800 30px var(--disp)}
+.squad>div{background:var(--bg);border:1px solid var(--line);border-radius:var(--r);padding:16px;text-align:center}.squad .face{margin-inline:auto}
+.team{background:none;border:0;padding:32px 0}
+.stages button{padding:18px}.stages button>.spark{height:58px}
+footer.wrap{padding-block:56px!important;margin-top:0}
+/* touch of life on pointer devices */
+@media (hover:hover) and (pointer:fine){
+ .ncard:hover::after{opacity:1}
+ .art,.face{transition:transform .35s var(--ease-out)}
+ .ncard:hover .art{transform:scaleY(1.18);transform-origin:bottom}
+ .squad>div:hover .face,.hl a:hover .pos,.fav:hover .face{transform:scale(1.08)}
+ .hl a .pos{transition:transform .25s var(--ease-out)}
+ .squad>div,.duo .newsbox article,.cols table.moves tr{transition:border-color .2s ease}
+ .squad>div:hover,.duo .newsbox article:hover,.cols table.moves tr:hover{border-color:var(--accent)}
+}
+@media (max-width:900px){.ngrid{grid-template-columns:repeat(2,minmax(0,1fr))}.ncard:first-child{grid-row:auto}.duo .newsbox{grid-template-columns:minmax(0,1fr)}.moves tbody{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){.ngrid,.moves tbody{grid-template-columns:minmax(0,1fr)}.ncard:first-child{grid-column:auto;padding:24px}.ncard:first-child .art{margin:0 -24px;min-height:110px}
+ .hero .wrap{min-height:0}.clock{width:100%}.clock>div{flex:1;min-width:0}.heroside{width:100%}.strip svg,.nsnone{height:150px}}
+@media (prefers-reduced-motion:reduce){.tick ul{animation:none}.tick{overflow-x:auto}.nextlabel::before{animation:none}.rdot{display:none}.top{transition:none}}
+</style>
+<style>
+.w>i{font-style:normal;display:inline-block}.w{display:inline-block}
+.hero p.clock{opacity:1;max-width:none;margin:0}
+.hero h1{font-size:clamp(52px,9vw,138px)}
+.hero .wrap{min-height:0;padding-block:clamp(28px,5vh,56px) 32px}
+.strip{margin-top:28px}.strip svg,.nsnone{height:clamp(130px,21vh,230px)}
+.mast .wrap{padding-block:clamp(32px,4vw,56px) clamp(20px,3vw,32px)}
+.mast h1{font-size:clamp(46px,7vw,96px)}
+.mast+.wrap>section:first-child{padding-top:28px}
+.band .wrap{padding-top:clamp(32px,4vw,56px)}
+@media (max-width:600px){.strip svg,.nsnone{height:140px}}
+</style>
+<style>
+body{margin:0}
+.hero .wrap{align-items:stretch}
+.moves td,.moves td b{font-variant-numeric:normal}
+.squad .face{width:88px;height:88px;font-size:24px;background:color-mix(in srgb,var(--data) 16%,var(--bg))!important;color:var(--fg)!important}
+</style>
+
+<style>
+/* round 11: team-pickable palettes */
+:root[data-palette="ice"]{--ink:#101720;--pop:var(--d-sky);--pop-ink:#FFFFFF;--two:#929DAD;--fg:#101720;--muted:color-mix(in srgb,#101720 68%,#fff);--line:color-mix(in srgb,#101720 12%,#fff);--page:color-mix(in srgb,#101720 4%,#fff);--bg:#fff;--alt:color-mix(in srgb,#101720 5%,#fff);--accent:var(--d-sky);--on:#fff;--data:var(--d-sky);--hi:color-mix(in srgb,var(--d-sky) 10%,#fff);
+ --k1:#101720;--t1:#fff;--k2:var(--d-sky);--t2:#FFFFFF;--k3:#4C5869;--t3:#fff;--k4:color-mix(in srgb,#929DAD 30%,#fff);--t4:#101720;--k5:#fff;--t5:#101720;--lg-w:#101720;--lg-r:var(--d-sky);--lg-d1:#4C5869;--lg-d2:color-mix(in srgb,#4C5869 65%,#fff);--lg-d3:color-mix(in srgb,#4C5869 40%,#fff);--lg-l:var(--d-sky)}
+:root[data-palette="ice"][data-mode="dark"]{--fg:#F4F4F8;--muted:color-mix(in srgb,#F4F4F8 66%,#FFFFFF);--line:rgb(255 255 255/.1);--page:#F2F5F9;--bg:#FFFFFF;--alt:#E9EFF5;--accent:var(--d-sky);--on:#FFFFFF;--data:var(--d-sky);--hi:color-mix(in srgb,var(--d-sky) 16%,#FFFFFF);
+ --k1:#E9EFF5;--k3:#929DAD;--t3:#101720;--k4:color-mix(in srgb,#929DAD 28%,#FFFFFF);--t4:#F4F4F8;--lg-w:#fff;--lg-r:var(--d-sky);--lg-d1:#929DAD;--lg-d2:color-mix(in srgb,#929DAD 70%,#101720);--lg-d3:color-mix(in srgb,#929DAD 45%,#101720);--lg-l:#fff}
+:root[data-palette="steel"]{--ink:#263D57;--pop:#CFE0F0;--pop-ink:#14253A;--two:#C3CFDD;--fg:#263D57;--muted:color-mix(in srgb,#263D57 68%,#fff);--line:color-mix(in srgb,#263D57 12%,#fff);--page:color-mix(in srgb,#263D57 4%,#fff);--bg:#fff;--alt:color-mix(in srgb,#263D57 5%,#fff);--accent:#2F5D85;--on:#fff;--data:#2F5D85;--hi:color-mix(in srgb,#2F5D85 10%,#fff);
+ --k1:#263D57;--t1:#fff;--k2:#CFE0F0;--t2:#14253A;--k3:#4C5869;--t3:#fff;--k4:color-mix(in srgb,#C3CFDD 30%,#fff);--t4:#263D57;--k5:#fff;--t5:#263D57;--lg-w:#263D57;--lg-r:#2F5D85;--lg-d1:#4C5869;--lg-d2:color-mix(in srgb,#4C5869 65%,#fff);--lg-d3:color-mix(in srgb,#4C5869 40%,#fff);--lg-l:#2F5D85}
+:root[data-palette="steel"][data-mode="dark"]{--fg:#F4F4F8;--muted:color-mix(in srgb,#F4F4F8 66%,#304C6A);--line:rgb(255 255 255/.1);--page:#2B4460;--bg:#304C6A;--alt:#3A5877;--accent:#CFE0F0;--on:#14253A;--data:#CFE0F0;--hi:color-mix(in srgb,#CFE0F0 16%,#304C6A);
+ --k1:#3A5877;--k3:#C3CFDD;--t3:#263D57;--k4:color-mix(in srgb,#C3CFDD 28%,#304C6A);--t4:#F4F4F8;--lg-w:#fff;--lg-r:#CFE0F0;--lg-d1:#C3CFDD;--lg-d2:color-mix(in srgb,#C3CFDD 70%,#263D57);--lg-d3:color-mix(in srgb,#C3CFDD 45%,#263D57);--lg-l:#fff}
+:root[data-palette="sky"]{--ink:#101720;--pop:#9DBBD6;--pop-ink:#0C1620;--two:#929DAD;--fg:#101720;--muted:color-mix(in srgb,#101720 68%,#fff);--line:color-mix(in srgb,#101720 12%,#fff);--page:color-mix(in srgb,#101720 4%,#fff);--bg:#fff;--alt:color-mix(in srgb,#101720 5%,#fff);--accent:#2F5D85;--on:#fff;--data:#2F5D85;--hi:color-mix(in srgb,#2F5D85 10%,#fff);
+ --k1:#101720;--t1:#fff;--k2:#9DBBD6;--t2:#0C1620;--k3:#4C5869;--t3:#fff;--k4:color-mix(in srgb,#929DAD 30%,#fff);--t4:#101720;--k5:#fff;--t5:#101720;--lg-w:#101720;--lg-r:#2F5D85;--lg-d1:#4C5869;--lg-d2:color-mix(in srgb,#4C5869 65%,#fff);--lg-d3:color-mix(in srgb,#4C5869 40%,#fff);--lg-l:#2F5D85}
+:root[data-palette="sky"][data-mode="dark"]{--fg:#F4F4F8;--muted:color-mix(in srgb,#F4F4F8 66%,#1B2634);--line:rgb(255 255 255/.1);--page:#131C27;--bg:#1B2634;--alt:#243142;--accent:#9DBBD6;--on:#0C1620;--data:#9DBBD6;--hi:color-mix(in srgb,#9DBBD6 16%,#1B2634);
+ --k1:#243142;--k3:#929DAD;--t3:#101720;--k4:color-mix(in srgb,#929DAD 28%,#1B2634);--t4:#F4F4F8;--lg-w:#fff;--lg-r:#9DBBD6;--lg-d1:#929DAD;--lg-d2:color-mix(in srgb,#929DAD 70%,#101720);--lg-d3:color-mix(in srgb,#929DAD 45%,#101720);--lg-l:#fff}
+/* colour by role: pop leads, second supports, ink holds */
+:root[data-palette] :is(.hero,.band,.mast){background:var(--ink)}
+:root[data-palette] .clock>div:first-child{background:var(--pop);border-color:var(--pop);color:var(--pop-ink)}
+:root[data-palette] .tick{background:color-mix(in srgb,#fff 5%,var(--ink));border-color:rgb(255 255 255/.1);color:#C9CCD6}
+:root[data-palette] .ncard:first-child{background:color-mix(in srgb,var(--pop) 13%,var(--ink));border-color:color-mix(in srgb,var(--pop) 35%,var(--ink));color:#F4F4F8}
+:root[data-palette] .clock>div:first-child b{color:var(--pop-ink)}
+:root[data-palette] .tick a{color:#E8E9EF}:root[data-palette] .tick a:hover{color:var(--pop)}
+:root[data-palette] .ncard:first-child :is(.sub,.note,a,.pvbtn,h3){color:#F4F4F8}:root[data-palette] .ncard:first-child .nlink{color:var(--pop)}
+:root[data-palette] .ncard:first-child :is(.nfavs,.pvbtn){border-color:rgb(255 255 255/.18)}
+:root[data-palette] .ncard:first-child .badge{background:var(--pop);color:var(--pop-ink)}
+:root[data-palette] .ncard:first-child .face{background:#fff!important;color:#15161c!important}
+:root[data-palette] .ncard:first-child .art .spark .ln{stroke:var(--pop)}:root[data-palette] .ncard:first-child .art .spark .fill{fill:color-mix(in srgb,var(--pop) 16%,transparent)}
+:root[data-palette] :is(.hero .nextlabel,.count b,.band .facts>div+div b){color:var(--pop)}
+:root[data-palette] .nextlabel::before{background:var(--pop)}
+:root[data-palette] .strip .ln,:root[data-palette] .bandpic .ln{stroke:var(--pop)}
+:root[data-palette] .strip button[aria-pressed="true"] .fill{fill:color-mix(in srgb,var(--pop) 38%,transparent)}
+:root[data-palette] .strip button[aria-pressed="true"] svg{border-bottom-color:var(--pop)}
+:root[data-palette] .rdot{box-shadow:0 0 0 5px color-mix(in srgb,var(--pop) 50%,transparent)}
+:root[data-palette] :is(.hero .hsfavs a:hover){color:var(--pop)}
+:root[data-palette] .hero .hsgo:hover{background:var(--pop);color:var(--pop-ink)}
+:root[data-palette] .alsolink{border-left-color:var(--two)}
+:root[data-palette] .duo .newsbox article:first-child{background:color-mix(in srgb,var(--two) 24%,var(--ink));border-color:transparent;color:#fff}
+:root[data-palette] .mk{background:color-mix(in srgb,var(--two) 75%,var(--bg))}
+:root[data-palette] .mk.gt{background:var(--fg);color:var(--bg)}
+:root[data-palette] .slane .mk.mon{background:var(--accent)}
+:root[data-palette] .sleg i{background:color-mix(in srgb,var(--two) 75%,var(--bg))}:root[data-palette] .sleg .k-gt{background:var(--fg)}:root[data-palette] .sleg .k-mon{background:var(--accent)}:root[data-palette] .sleg .k-now{background:var(--accent)}
+:root[data-palette] footer.wrap{background:var(--ink);color:#fff}
+:root[data-palette] .top{background:color-mix(in srgb,var(--bg) 80%,transparent)}
+:root[data-palette="ice"] :is(.hero,.band,.mast){background:var(--c-sky);color:#101720}
+:root[data-palette="ice"] :is(.hero,.band,.mast) :is(h1,h2,h3,b,p,a,span,li,small,summary,.crumb,.note,.sub,.rtag,.rmeta,.stagelbl){color:#101720}
+:root[data-palette="ice"] .hero :is(.nextlabel,.count b),:root[data-palette="ice"] .band .facts>div+div b{color:var(--d-sky)}
+:root[data-palette="ice"] .nextlabel::before{background:var(--d-sky)}
+:root[data-palette="ice"] :is(.clock>div,.hsinfo){background:#fff;border-color:#10172014}
+:root[data-palette="ice"] .clock>div:first-child{background:var(--d-sky)}:root[data-palette="ice"] .hero .clock>div:first-child :is(b,span,small){color:#fff}
+:root[data-palette="ice"] .hero .hsgo{background:#101720;color:#fff}:root[data-palette="ice"] .hsfavs .face{background:var(--c-sky);color:#101720}
+:root[data-palette="ice"] .strip .ln,:root[data-palette="ice"] .bandpic .ln{stroke:var(--d-sky)}:root[data-palette="ice"] .strip .fill,:root[data-palette="ice"] .bandpic .fill{fill:color-mix(in srgb,var(--d-sky) 9%,transparent)}
+:root[data-palette="ice"] .strip svg{border-bottom-color:#10172030}:root[data-palette="ice"] .rdot{background:#101720}
+:root[data-palette="ice"] .band .badge{background:#10172012;color:#101720}:root[data-palette="ice"] .band :is(.facts>div,.rsum div){border-color:#10172022;color:#4C5869}
+:root[data-palette="ice"] .tick{background:#fff;border-color:#10172014;color:#4C5869}:root[data-palette="ice"] .tick a{color:#101720}
+:root[data-palette="ice"] .ncard:first-child{background:var(--c-sky);border-color:color-mix(in srgb,var(--d-sky) 25%,transparent);color:#101720}
+:root[data-palette="ice"] .ncard:first-child :is(.sub,.note,a,.pvbtn,h3){color:#101720}:root[data-palette="ice"] .ncard:first-child :is(.nfavs,.pvbtn){border-color:#10172026}
+:root[data-palette="ice"] .duo .newsbox article:first-child{background:var(--c-sky);color:#101720}:root[data-palette="ice"] .duo .newsbox article:first-child *{color:#101720}
+:root[data-palette="ice"] footer.wrap{background:var(--c-sky);color:#101720}
+/* the picker, for choosing; to be removed once the team decides */
+.pick{position:fixed;right:max(12px,env(safe-area-inset-right,0px));bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:40;display:flex;align-items:center;gap:8px;padding:8px 10px 8px 14px;border-radius:99px;background:#fff;color:#15161c;box-shadow:0 10px 30px -8px rgb(0 0 0/.5);font-size:13px;font-weight:700}
+.pick button{width:32px;height:32px;padding:0;border-radius:50%;border:0;cursor:pointer;background:linear-gradient(135deg,var(--a) 0 50%,var(--b) 50% 100%);transition:transform .16s var(--ease-out),box-shadow .16s ease}
+.pick button[aria-pressed="true"]{box-shadow:0 0 0 2px #fff,0 0 0 4px #15161c}
+.pick output{min-width:8.5em}
+@media (min-width:900px){.pick{flex-direction:column;top:50%;bottom:auto;transform:translateY(-50%);padding:10px 8px}.pick output{display:none}}
+@media (max-width:600px){.pick output{display:none}.pick{padding-left:10px}}
 </style>
 
 <svg width="0" height="0" style="position:absolute;width:0;height:0;overflow:hidden;pointer-events:none" aria-hidden="true"><defs><linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--data);stop-opacity:.3"/><stop offset="1" style="stop-color:var(--data);stop-opacity:.02"/></linearGradient></defs></svg>
@@ -284,13 +665,6 @@ footer.wrap{max-width:none;background:var(--k1);color:var(--t1);border:0!importa
   <nav><a href="#home" id="nHome">Home</a><a href="#races" id="nRaces">Races</a><a href="#riders" id="nRiders">Riders</a><a href="#teams" id="nTeams">Teams</a></nav>
   <div class="search"><input id="q" type="search" placeholder="Search races and riders" aria-label="Search races and riders" autocomplete="off"><div class="hits" id="hits" hidden></div></div>
   <button id="mode" role="switch" aria-checked="false" aria-label="Dark theme"><span class="knob" aria-hidden="true"></span><span id="modeText" aria-hidden="true">Dark</span></button>
-  <div class="sw" role="group" aria-label="Colour palette">
-    <button data-p="p1" style="background:conic-gradient(#2D3142 0% 20%,#EF8354 20% 40%,#4F5D75 40% 60%,#BFC0C0 60% 80%,#FFFFFF 80% 100%)" aria-label="Paleta 1: Azul e laranja" title="1. Azul e laranja"></button>
-    <button data-p="p2" style="background:conic-gradient(#4E5340 0% 20%,#697268 20% 40%,#95A3A4 40% 60%,#B7D1DA 60% 80%,#E2E8DD 80% 100%)" aria-label="Paleta 2: Azul esverdeado" title="2. Azul esverdeado"></button>
-    <button data-p="p3" style="background:conic-gradient(#4C4B63 0% 20%,#5386E4 20% 40%,#949396 40% 60%,#ABA8B2 60% 80%,#C3C3C3 80% 100%)" aria-label="Paleta 3: Azul" title="3. Azul"></button>
-    <button data-p="p4" style="background:conic-gradient(#4C4B63 0% 20%,#5386E4 20% 40%,#9AE19D 40% 60%,#DBBADD 60% 80%,#ABA8B2 80% 100%)" aria-label="Paleta 4: Azul, verde e lilás" title="4. Azul, verde e lilás"></button>
-    <button data-p="p5" style="background:conic-gradient(#4C4B63 0% 20%,#E26D5A 20% 40%,#5386E4 40% 60%,#9AE19D 60% 80%,#ABA8B2 80% 100%)" aria-label="Paleta 5: Azul, verde e coral" title="5. Azul, verde e coral"></button>
-  </div>
 </div></header>
 <main id="app"></main>
 <footer class="wrap note" style="padding-block:24px 40px;border-top:1px solid var(--line)">Updated nightly. Data mainly from Wikipedia, headlines from Cyclingnews; other sources are named on race pages. Partial data, top 10 results only.</footer>
@@ -347,6 +721,14 @@ function hydrate(db){
  // an official startlist replaces the announced riders
  OFFICIAL=Object.fromEntries(Object.entries(db.races).filter(([,c])=>c.editions[2027]?.startlist_full).map(([k])=>[k,true]));
  if(OFFICIAL['c-tour-de-france'])SURE=TDF_ENTRIES.flatMap(([,l])=>l.map(r=>r[0]));
+ Object.entries(db.riders).forEach(([id,r])=>(r.programme2027||[]).forEach(title=>{
+  const key=(Object.entries(db.races).find(([,c])=>c.name===title)||[])[0];if(!key||OFFICIAL[key])return;
+  const list=key==='algarve'?ENTRIES:key==='c-tour-de-france'?TDF_ENTRIES:PAST[key]?.start,t=Object.values(db.teams).find(t=>(t.squad2027||[]).includes(id));
+  if(!list||!t||list.some(([,l])=>l.some(v=>v[0]===r.name)))return;
+  const team=t.squadName2027||t.name;let entry=list.find(e=>e[0]===team);if(!entry)list.push(entry=[team,[]]);
+  entry[1].push([r.name,r.nat,'plan']);
+ }));
+ mergeAnnounced(db,OFFICIAL);
  ALGNEXT={y:{},start:ENTRIES,sources:[],next:stages('algarve',2027).map(nextStage)};
  // 2027 results, as the daily update adds them (a race can be part-way through)
  LIVE={};
@@ -364,6 +746,26 @@ function hydrate(db){
  const esc=v=>String(v||'').replace(/[&<>"']/g,ch=>'&#'+ch.charCodeAt(0)+';');
  NEWS=by(db.news,n=>n.order).map(n=>[n.date+' '+(n.year||2026),esc(n.title),esc(n.text),esc(n.source),/^https:/.test(n.sourceUrl)?esc(n.sourceUrl):'#']);
  MOVES=by(db.transfers,m=>m.order).map(m=>[name(m.rider),m.from,m.to]);
+}
+var ANNOUNCED;
+function mergeAnnounced(db,official){
+ ANNOUNCED=__ANNOUNCED__;
+ const known={};SQUADS.forEach(([t,l])=>l.forEach(([n,c])=>known[slug(n)]=[n,t,c]));
+ Object.entries(ANNOUNCED.races).forEach(([key,riders])=>{if(official[key]||!db.races[key])return;
+  const list=key==='algarve'?ENTRIES:key==='c-tour-de-france'?TDF_ENTRIES:PAST[key]?.start;if(!list)return;
+  Object.entries(riders).forEach(([name,[,maybe]])=>{
+   const o=ANNOUNCED.other[name],[n,team,nat]=known[slug(name)]||[name,o?o[0]:'Team to be confirmed',o?o[1]:''];
+   if(list.some(([,l])=>l.some(v=>slug(v[0])===slug(n))))return;
+   let e=list.find(x=>x[0]===team);if(!e)list.push(e=[team,[]]);e[1].push([n,nat,maybe?true:'plan']);
+  });
+ });
+}
+const isMaybe=(c,n)=>{const l=c.key==='algarve'?ENTRIES:c.key==='c-tour-de-france'?TDF_ENTRIES:PAST[c.key]?.start;return(l||[]).some(([,r])=>r.some(v=>v[0]===n&&v[2]===true))};
+function sourceNote(key){
+ const box=document.querySelector('#app #start')||document.querySelector('#app .lineups')?.parentElement,a=ANNOUNCED.races[key];
+ if(!box||!a||box.querySelector('.addsrc'))return;
+ const used=[...new Set(Object.values(a).map(v=>v[0]))].map(k=>ANNOUNCED.sources[k]);
+ box.insertAdjacentHTML('beforeend','<p class="note addsrc">Riders checked 2 January 2027: '+used.map(([t,u])=>`<a href="${u}" target="_blank" rel="noopener"><u>${t}</u></a>`).join(', ')+'.</p>');
 }
 function buildRiders(){
 R={};
@@ -404,7 +806,7 @@ function race(){
  if(year===2027&&(LIVE.algarve||ALGNEXT.next.length))return raced(CAL.find(c=>c.key==='algarve'));
  const days=Math.ceil((Date.UTC(2027,1,17)-Date.now())/864e5);
  return `<div class="band"><div class="wrap"><div><p class="crumb"><a href="#races">Races</a> / Volta ao Algarve</p><p class="rtag">${raceTag(CAL.find(c=>c.name==='Volta ao Algarve'))}<span>UCI ProSeries, Portugal</span></p><h1>Volta ao Algarve</h1></div>
- <div class="facts"><div><b>17–21 Feb</b>2027, 53rd edition</div><div><b>${days>0?days:'—'}</b>${days>0?'days to go':'race dates reached'}</div></div></div></div>
+ <div class="facts"><div><b>17–21 Feb</b>2027, 53rd edition</div><div><b>${days>0?days:'—'}</b>${days>0?'days to go':'race dates reached'}</div></div></div>${bandArt(CAL.find(c=>c.name==='Volta ao Algarve'))}</div>
  <div class="tabs"><div class="wrap">${[2027,2026,2025].map(y=>`<button class="pill" data-y="${y}" aria-pressed="${y===year}">${y}</button>`).join('')}<span style="margin-left:auto"></span>
  ${(year===2027?[['stages','Stages'],['start','Startlist']]:[['stages','Stages'],['results','Results']]).map(([i,l])=>`<button data-go="${i}">${l}</button>`).join('')}</div></div>
  <div class="wrap">${year===2027?next():past()}</div>`;
@@ -426,7 +828,7 @@ function realProfile(pts,key=pk()){
 // profile keys: '2027-1' Algarve, 't2027-1' Tour de France (2025 is keyed like other races), '<race>2027-1' the rest
 const profKey=(key,y)=>key==='algarve'?'':key==='c-tour-de-france'&&y!==2025?'t':key;
 const pk=()=>(CAL.some(c=>c.key===route)?profKey(route,year):'')+year+'-'+stage;
-const profile2=(path,note)=>`<div class="prof"><div class="proftop"><h3>Stage ${stage} profile</h3><span class="note">${note}</span></div>${ELE[pk()]?realProfile(ELE[pk()]):path?`<svg viewBox="0 0 600 140" preserveAspectRatio="none" role="img" aria-label="Illustrative profile"><path d="${path} L600 140 L0 140Z" style="fill:var(--alt)"/><path d="${path}" vector-effect="non-scaling-stroke" style="fill:none;stroke:var(--accent);stroke-width:3"/></svg>`:'<div class="tbd">Profile TBD</div>'}</div>`;
+const profile2=(path,note,lead='')=>`<div class="prof"><div class="proftop"><h3>Stage ${stage} profile</h3>${lead?`<span class="lead">${lead}</span>`:''}</div>${ELE[pk()]?realProfile(ELE[pk()]):path?`<svg viewBox="0 0 600 140" preserveAspectRatio="none" role="img" aria-label="Illustrative profile"><path d="${path} L600 140 L0 140Z" style="fill:var(--alt)"/><path d="${path}" vector-effect="non-scaling-stroke" style="fill:none;stroke:var(--accent);stroke-width:3"/></svg>`:'<div class="tbd">Profile TBD</div>'}${note?`<p class="note pnote">${note}</p>`:''}</div>`;
 // hover or touch: distance, altitude and climbing accumulated along the traced line
 function readout(e){
  const mark=e.target.closest('.marks span'),el=mark?mark.closest('.ele').querySelector('.plot'):e.target.closest('.plot');
@@ -452,12 +854,12 @@ ICONS.win='<path d="M8 4h8v5a4 4 0 0 1-8 0zM8 6H4.5v1.5A3.5 3.5 0 0 0 8 11M16 6h
 const icon=k=>`<svg viewBox="0 0 24 24" aria-hidden="true">${ICONS[k]}</svg>`;
 // length, type and metres climbed, one icon per line inside each stage button
 const stats=list=>`<span class="st">${list.map(([i,l,v])=>`<span title="${({len:'Stage length',up:'Total climbing (elevation gain)'})[i]||(l==='Type'?'Stage type':l)}"${v==='TBD'?'':` data-t="${i}"`}>${icon(i)}<span class="vh">${l}: </span>${v}</span>`).join('')}</span>`;
-const lineup=(t,l)=>`<div class="lineup"><h3>${t}</h3>${l.map(([n,c,rumour])=>`<div class="ent">${flag(c)}<span>${link(n)}${rumour?' <span class="tag maybe">Rumoured</span>':''}</span><span class="note">${c}</span></div>`).join('')}${l.length<7?`<div class="ent note">${l.length?'Rest of line-up TBD':t==='Other teams'?'Teams and riders TBD':'Team confirmed, line-up TBD'}</div>`:''}</div>`;
+const lineup=(t,l)=>`<div class="lineup"><h3>${t}</h3>${l.map(([n,c,rumour])=>`<div class="ent">${flag(c)}<span>${link(n)}${rumour===true?' <span class="tag maybe">Rumoured</span>':''}</span><span class="note">${c}</span></div>`).join('')}${l.length<7?`<div class="ent note">${l.length?'Rest of line-up TBD':t==='Other teams'?'Teams and riders TBD':'Team confirmed, line-up TBD'}</div>`:''}</div>`;
 function next(){
  const n=ENTRIES.reduce((a,[,l])=>a+l.length,0);
  return `<section id="stages"><h2>Stages</h2><div class="stages">${[17,18,19,20,21].map((d,i)=>`<button data-s="${i+1}" aria-pressed="${i+1===stage}"><small>Stage ${i+1}, ${d} Feb</small><b>Route TBD</b>${stats([['len','Length','TBD'],['Hilly','Type','TBD'],['up','Climbing','TBD']])}</button>`).join('')}</div>
  ${profile2('','The organiser has not announced the 2027 route yet.')}</section>
- <section id="start"><div class="proftop"><h2>Startlist</h2><span class="note">${ENTRIES.length} teams and ${n} riders confirmed so far</span></div>
+ <section id="start"><div class="proftop"><h2>Startlist</h2><span class="note">${ENTRIES.length} teams and ${n} riders listed so far</span></div>
  <div class="lineups">${[...ENTRIES,['Other teams',[]]].map(([t,l])=>lineup(t,l)).join('')}</div>
  <p class="note" style="margin-top:20px">Source: <a href="https://voltaaoalgarve.com/en/home-2/" target="_blank" rel="noopener"><u>race organiser</u></a>, checked 27 December 2026.</p></section>`;
 }
@@ -465,11 +867,17 @@ function next(){
 const JICONS={trophy:'<path d="M8 4h8v5a4 4 0 0 1-8 0zM8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8.5 20h7M10 20v-3h4v3"/>',
  points:'<path d="M13 3 5 13.5h5.5L10 21l8-10.5h-5.500z"/>',mountain:'<path d="m3 19 6.500-12 4 7 2.500-4 5 9z"/>',young:'<path d="M12 20v-8M12 12C12 8 9 6 5 6c0 4 3 6 7 6M12 14c0-3 2.500-5 7-5 0 3.500-3 5-7 5"/>'};
 const jicon=k=>`<svg viewBox="0 0 24 24" aria-hidden="true">${JICONS[/point/i.test(k)?'points':/mountain|climb/i.test(k)?'mountain':/young|youth/i.test(k)?'young':'trophy']}</svg>`;
-const leaders=(gc,jer)=>`<div class="jerseys">${[...(gc?[['General classification',gc]]:[]),...jer].map(([k,n])=>`<div><span class="note">${jicon(k)}${k}</span><strong>${link(n)}</strong></div>`).join('')}</div>`;
+const GTJ={'tour-de-france':['#f2c200','#1e9a55','dots:#d0212e','#fff'],'giro-d':['#ee7fa8','#8a3f9e','#2a6fc9','#fff'],'vuelta-a-esp':['#d0212e','#1e9a55','dots:#2a6fc9','#fff']};
+function jersey(k){
+ const i=/point|sprint/i.test(k)?1:/mountain|climb/i.test(k)?2:/young|youth/i.test(k)?3:0;
+ const set=Object.entries(GTJ).find(([n])=>route.includes(n)),v=(set?set[1]:['var(--k2)','var(--k3)','var(--k1)','#fff'])[i],dots=v.startsWith('dots:');
+ return `<svg class="jsy" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3 3 5.500 1 11l4 1.500 1-2V21h12V10.500l1 2 4-1.500-2-5.500L16 3c-.500 2-2 3-4 3S8.500 5 8 3Z" fill="${dots?'#fff':v}"/>${dots?[[9,9],[15,9],[12,12.500],[9,16],[15,16],[4,8.500],[20,8.500],[12,19]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="1.300" fill="${v.slice(5)}" stroke="none"/>`).join(''):''}</svg>`;
+}
+const leaders=(gc,jer)=>`<div class="jerseys">${[...(gc?[['General classification',gc]]:[]),...jer].map(([k,n])=>`<div>${jersey(k)}<span class="note">${k}</span><strong>${link(n)}</strong></div>`).join('')}</div>`;
 function past(){
  const d=Y[year],s=d.stages[stage-1];
- return `<section id="stages">${leaders(L(d.gc)[0]?.[0],d.jer)}<h2>Stages</h2><div class="stages">${d.stages.map((x,i)=>`<button data-s="${i+1}" aria-pressed="${i+1===stage}"><small>Stage ${i+1}, ${x[3]}</small><b>${x[0]}</b>${stats([['len','Length',x[2]+' km'],[x[1],'Type',x[1]],...(GAIN[year]?[['up','Climbing',GAIN[year][i].toLocaleString('en-GB')+' m D+']]:[])])}${winTag(x[5]?sur(x[5].split(',')[0]):'No winner','Stage winner')}</button>`).join('')}</div>
- ${profile2(shapes[s[1]],(GAIN[year]?`<b>${GAIN[year][stage-1].toLocaleString('en-GB')} m of climbing</b> (race organiser). `:'')+(ELE[year+'-'+stage]?(TRACED.includes(year+'-'+stage)?'Profile traced from the organiser’s stage graphic. Climbing shown on the chart is estimated from that trace and can be well below the organiser’s total.'+(CLIMBS[year+'-'+stage]?' Climb length and gradient: <a href="https://www.cyclingstage.com/volta-ao-algarve-2026/route-vaa-2026/" target="_blank" rel="noopener"><u>cyclingstage.com</u></a>.':''):'Profile from GPX track.'):'Illustrative shape only, not the real profile.'))}</section>
+ return `<section id="stages">${leaders(L(d.gc)[0]?.[0],d.jer)}<h2>Stages</h2><div class="stages">${d.stages.map((x,i)=>`<button data-s="${i+1}" aria-pressed="${i+1===stage}"><small>Stage ${i+1}, ${x[3]}</small><b>${x[0]}</b>${spark([year+'-'+(i+1)],topOf(d.stages.map((_,j)=>year+'-'+(j+1))))}${stats([['len','Length',x[2]+' km'],[x[1],'Type',x[1]],...(GAIN[year]?[['up','Climbing',GAIN[year][i].toLocaleString('en-GB')+' m D+']]:[])])}${winTag(x[5]?sur(x[5].split(',')[0]):'No winner','Stage winner')}</button>`).join('')}</div>
+ ${profile2(shapes[s[1]],ELE[year+'-'+stage]?(TRACED.includes(year+'-'+stage)?'Profile: organiser’s stage graphic.':'Profile: GPX track.'):'Illustrative shape only, not the real profile.')}</section>
  <section id="results" style="padding-top:0"><div class="cols"><div><h2>Stage ${stage} result</h2>${s[5]?table(L(s[5]),s[4]):'<p>No winner. The peloton was misdirected in the final kilometre.</p>'}</div>
  <div><h2>Final overall</h2>${table(L(d.gc))}</div></div>
 </section>`;
@@ -480,10 +888,21 @@ const day=d=>+d.slice(3)+' '+MON[+d.slice(0,2)-1];
 const when=c=>c.from===c.to?day(c.from):day(c.from)+' – '+day(c.to);
 const IDL=['IDL ProCycling','https://www.idlprocycling.com/cycling/netcompany-ineoss-oscar-onley-returns-to-the-2027-tour-down-under'];
 const TOPC=['TopCycling','https://www.topcycling.pt/keep-calm-joao-almeida-esta-de-volta-ao-tour-de-france/'];
-const favs=c=>{const f=FAVS[c.name];if(!f)return'<span class="sub">No favourites confirmed on record yet</span>';
- const src=[...new Map(f.map(x=>[x[1][1],x[1][0]]))].map(([u,n])=>`<a href="${u}" target="_blank" rel="noopener"><u>${n}</u></a>`).join(', ');
- return`<div class="favs">${f.map(x=>`<div class="fav">${face(x[0])}<b>${link(x[0])}</b></div>`).join('')}</div><span class="sub">Confirmed. Source: ${src}</span>`};
-const raceRow=c=>`<div class="race"><div><a href="#${c.key}"><b>${c.name}</b></a><span class="sub" style="margin-bottom:6px">${when(c)} 2027, ${c.country}</span>${raceTag(c)} ${pvBtn(c)}</div><div>${favs(c)}</div></div>`;
+const startOf=c=>(c.key==='algarve'?ENTRIES:c.key==='c-tour-de-france'?TDF_ENTRIES:PAST[c.key]?.start)||[];
+// past results decide the order: this race counts triple, whole-race results far more than stages
+const strength=(n,c)=>(R[slug(n)]?.res||[]).reduce((a,x)=>a+(x.st?(x.pos===1?2:x.pos<=3?1:.3):(x.pos===1?12:x.pos<=3?7:2))*((x.race||(x.tdf?'c-tour-de-france':'algarve'))===c.key?3:1),0);
+function pickFavs(c){
+ const names=new Map();
+ (FAVS[c.name]||[]).forEach(([n,src])=>names.set(slug(n),[n,src]));
+ startOf(c).forEach(([,l])=>l.forEach(([n,,maybe])=>{if(maybe===true||names.has(slug(n)))return;
+  const hit=Object.entries(ANNOUNCED.races[c.key]||{}).find(([k])=>slug(k)===slug(n));names.set(slug(n),[n,hit?ANNOUNCED.sources[hit[1][0]]:null])}));
+ return[...names.values()].sort((a,b)=>strength(b[0],c)-strength(a[0],c)).slice(0,4);
+}
+const favs=c=>{const f=pickFavs(c);if(!f.length)return'<span class="sub">No favourites confirmed on record yet</span>';
+ const src=[...new Map(f.filter(x=>x[1]).map(x=>[x[1][1],x[1][0]]))].map(([u,n])=>`<a href="${u}" target="_blank" rel="noopener"><u>${n}</u></a>`).join(', ');
+ return`<div class="favs">${f.map(x=>`<div class="fav">${face(x[0])}<b>${link(x[0])}</b></div>`).join('')}</div>${src?`<span class="sub">Announced riders. Source: ${src}</span>`:''}`};
+const quietFavs=c=>pickFavs(c).length?favs(c):'';
+const raceRow=c=>`<div class="race"><div class="rdate"><b>${+c.from.slice(3)}</b><span>${MON[+c.from.slice(0,2)-1]}</span></div><div class="rname"><a href="#${c.key}"><b>${c.name}</b></a><span class="sub">${c.from===c.to?'One-day race':'Until '+day(c.to)}, ${c.country}</span></div><div class="rpic">${spark(routeKeys(c))}</div><div class="rtagc">${raceTag(c)}</div><div class="rfavs">${quietFavs(c)}</div><div class="ract">${pvBtn(c)}</div></div>`;
 const upcoming=()=>{const n=new Date(),md=n.getFullYear()<2027?'00-00':n.getFullYear()>2027?'99-99':String(n.getMonth()+1).padStart(2,'0')+'-'+String(n.getDate()).padStart(2,'0');return CAL.filter(c=>c.to>=md)};
 const MONUMENTS=['Milan-San Remo','Tour of Flanders','Paris-Roubaix','Liège-Bastogne-Liège','Il Lombardia'];
 const uci=c=>{const n=c.from===c.to?1:2,level=c.wt?'UWT':['Volta ao Algarve','Figueira Champions Classic'].includes(c.name)?'Pro':'';return level?n+'.'+level:''};
@@ -491,23 +910,91 @@ const uciTip=c=>(c.from===c.to?'One-day race':'Stage race')+(c.wt?', UCI WorldTo
 const raceTag=c=>{const u=uci(c);return u?`<span class="badge" title="${uciTip(c)}">${u}${MONUMENTS.includes(c.name)?' • Monument':''}</span>`:''};
 const nextCard=c=>{
  return `<div class="ncard"><div class="ntop">${raceTag(c)||'<span></span>'}<span class="note">${when(c)} 2027</span></div>
- <div><h3><a href="#${c.key}">${c.name}</a></h3><span class="note">${c.country} · ${c.from===c.to?'One-day race':'Stage race'}</span></div>
- <div class="nfavs">${favs(c)}</div>
- <div class="nacts"><button type="button" class="pvbtn" data-preview="${c.key}" aria-label="Preview ${c.name}">Preview</button><a class="nlink" href="#${c.key}">View race →</a></div></div>`};
+ <div><h3><a href="#${c.key}">${c.name}</a></h3><span class="note">${c.from===c.to?'One-day race':'Stage race'} in ${c.country}</span></div>
+ <div class="nfavs">${quietFavs(c)}</div>
+ <div class="nacts"><button type="button" class="pvbtn" data-preview="${c.key}" aria-label="Preview ${c.name}">Preview</button><a class="nlink" href="#${c.key}">View race</a></div></div>`};
+// the week's route: one profile per stage, widths by distance, all on the same height scale
+function routeStrip(c){
+ const st=(PAST[c.key]?.next||[]).map((x,i)=>({...x,pts:ELE[c.key+'2027-'+(i+1)],gain:PROF[c.key+'2027-'+(i+1)]?.gain}));
+ if(!st.length||!st.some(x=>x.pts))return'';
+ const all=st.flatMap(x=>x.pts?x.pts.map(q=>q[1]):[]),lo=Math.min(0,...all),hi=Math.max(400,...all);
+ const svg=x=>{if(!x.pts)return'<span class="nsnone">Profile TBD</span>';const end=x.pts[x.pts.length-1][0]||1,d=x.pts.map(([k,m])=>(k/end*100).toFixed(2)+' '+(100-(m-lo)/(hi-lo)*96).toFixed(2)).join('L');
+  return`<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path class="fill" d="M0 100L${d}L100 100Z"/><path class="ln" d="M${d}"/></svg>`};
+ const many=st.length>1,on=Math.min(pick,st.length-1);
+ return`<ol class="strip">${st.map((x,i)=>`<li style="flex-grow:${x.km||150}"><button type="button" data-hs="${i}" aria-pressed="${many&&i===on}">${svg(x)}<b>${st.length>1?(x.n?'Stage '+x.n:x.label||'Prologue'):'Route'}</b><span>${x.km!=null?num(x.km)+' km':'Distance TBD'}${x.gain!=null?`<br>${num(x.gain)} m climbing`:''}</span></button></li>`).join('')}</ol><div class="hsinfo" id="hsinfo" aria-live="polite">${stageInfo(c,st[on],on)}</div>`;
+}
+let pick=0,seasonPick='';
+function stageInfo(c,x,i){
+ const many=(PAST[c.key]?.next||[]).length>1,label=many?(x.n?'Stage '+x.n:x.label||'Prologue'):'Route';
+ return `<div class="hsname"><b>${x.name||'Route TBD'}</b><span>${[label,x.date,x.type].filter(Boolean).join(', ')}</span></div>
+ ${x.picks?`<div class="hsfavs"><span>Our picks</span>${x.picks.slice(0,3).map(n=>`<a href="#${slug(n)}">${face(n)}<b>${n}</b></a>`).join('')}</div>`:''}<a class="hsgo" href="#${c.key}">View race</a>`;
+}
+function pickStage(i){
+ const c=upcoming()[0],x=PAST[c.key].next[i],key=c.key+'2027-'+(i+1);pick=i;
+ document.querySelectorAll('[data-hs]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.hs===i));
+ document.getElementById('hsinfo').innerHTML=stageInfo(c,{...x,pts:ELE[key]},i);
+ settle(document.getElementById('hsinfo'));
+}
+// name and dates of the race under the pointer or keyboard focus on the season line
+const mkTip=Object.assign(document.createElement('div'),{className:'mktip',hidden:true});mkTip.setAttribute('aria-hidden','true');document.body.append(mkTip);
+function showMk(m){
+ const c=CAL.find(c=>c.key===m.dataset.sr);mkTip.innerHTML=`<b>${c.name}</b><span>${when(c)} 2027</span>`;mkTip.hidden=false;
+ const r=m.getBoundingClientRect(),w=mkTip.offsetWidth;
+ mkTip.style.left=Math.max(8,Math.min(document.documentElement.clientWidth-w-8,r.left+r.width/2-w/2))+'px';
+ mkTip.style.top=r.top-mkTip.offsetHeight-8+'px';
+}
+const hideMk=()=>{mkTip.hidden=true};
+document.addEventListener('pointerover',e=>{if(e.pointerType==='touch')return;const m=e.target.closest('.mk');m?showMk(m):hideMk()});
+document.addEventListener('focusin',e=>{const m=e.target.closest('.mk');if(m&&m.matches(':focus-visible'))showMk(m)});
+document.addEventListener('focusout',hideMk);document.addEventListener('scroll',hideMk,true);addEventListener('hashchange',hideMk);
+document.addEventListener('keydown',e=>{if(e.key==='Escape')hideMk()});
+// the whole season on one time axis
+function season27(){
+ const doy=v=>(Date.UTC(2027,+v.slice(0,2)-1,+v.slice(3))-Date.UTC(2027,0,1))/864e5;
+ const lastM=Math.max(...CAL.map(c=>+c.to.slice(0,2))),total=(Date.UTC(2027,lastM,1)-Date.UTC(2027,0,1))/864e5,at=d=>(d/total*100).toFixed(3)+'%';
+ const next=upcoming()[0],cur=CAL.find(c=>c.key===seasonPick)||next||CAL[0];
+ const lanes=list=>{const end=[];return list.map(c=>{const a=doy(c.from),w=Math.max(doy(c.to)-a+1,c.from===c.to?3:1);let l=end.findIndex(e=>e<=a);if(l<0)l=end.length;end[l]=a+w+.6;return[c,l]}).concat([[null,end.length]])};
+ const row=(list,cls,title)=>{const r=lanes([...list].sort((a,b)=>a.from.localeCompare(b.from))),n=r.pop()[1];
+  return `<div class="slane ${cls}" style="--n:${n}"><span class="slab">${title}</span><div class="strack">${r.map(([c,l])=>{const gt=/Tour de France|Giro|Vuelta a Es/.test(c.name),mon=MONUMENTS.includes(c.name);
+   return `<button type="button" class="mk${gt?' gt':''}${mon?' mon':''}" data-sr="${c.key}" aria-pressed="${c===cur}" aria-label="${c.name}, ${when(c)}" style="--l:${l};left:${at(doy(c.from))}${c.from===c.to?'':';width:'+at(doy(c.to)-doy(c.from)+1)}">${gt?(c.name.includes('France')?'Tour':c.name.includes('Giro')?'Giro':'Vuelta'):''}</button>`}).join('')}</div></div>`};
+ const now=(Date.now()-Date.UTC(2027,0,1))/864e5;
+ return `<section class="seasonsec"><div class="shead"><h2>The 2027 season</h2><span class="note">Pick a race to see it.</span></div>
+ <div class="sboard"><ul class="sleg" aria-label="Legend"><li><i class="k-gt"></i>Grand Tour</li><li><i class="k-st"></i>Stage race</li><li><i class="k-one"></i>One-day race</li><li><i class="k-mon"></i>Monument</li>${now>=0&&now<total?'<li><i class="k-now"></i>Today</li>':''}</ul><div class="sscroll"><div class="saxis"><div class="smonths">${MON.slice(0,lastM).map((m,i)=>`<span style="left:${at(doy(String(i+1).padStart(2,'0')+'-01'))}">${m}</span>`).join('')}</div>
+ ${row(CAL.filter(c=>c.from!==c.to),'stage','Stage races')}${row(CAL.filter(c=>c.from===c.to),'one','One-day')}
+ ${now>=0&&now<total?`<div class="stoday"><i style="left:${at(now)}"></i></div>`:''}</div></div>
+ <div class="sread" id="sread" aria-live="polite">${seasonInfo(cur)}</div></div></section>`;
+}
+function seasonInfo(c){
+ return `<div class="hsname"><b>${c.name}</b><span>${when(c)} 2027, ${c.country}${MONUMENTS.includes(c.name)?', Monument':''}</span></div><div class="sfavs">${quietFavs(c)}</div><div class="sacts">${pvBtn(c)}<a class="nlink" href="#${c.key}">View race</a></div>`;
+}
+// small profile silhouettes: the real route of a stage, or of a whole race laid end to end
+// banner art: the 2027 route only
+function bandArt(c){return spark(routeKeys(c),0,'bandpic')}
+function routeKeys(c){
+ const pre=(c.key==='c-tour-de-france'?'t':c.key==='algarve'?'none':c.key)+'2027-',out=[];
+ for(let i=1;i<=23;i++)if(ELE[pre+i])out.push(pre+i);
+ return out;
+}
+function spark(keys,hi,cls='spark'){
+ const parts=keys.map(k=>ELE[k]).filter(Boolean);if(!parts.length)return'';
+ const top=hi||Math.max(900,...parts.flatMap(q=>q.map(x=>x[1]))),total=parts.reduce((a,q)=>a+(q[q.length-1][0]||1),0);
+ let at=0;const d=parts.flatMap(q=>{const pts=q.map(([k,m])=>((at+k)/total*300).toFixed(1)+' '+(40-Math.max(0,m)/top*37).toFixed(1));at+=q[q.length-1][0]||1;return pts}).join('L');
+ return `<svg class="${cls}" viewBox="0 0 300 40" preserveAspectRatio="none" aria-hidden="true"><path class="fill" d="M0 40L${d}L300 40Z"/><path class="ln" d="M${d}"/></svg>`;
+}
+const topOf=keys=>Math.max(900,...keys.flatMap(k=>(ELE[k]||[]).map(x=>x[1])));
 function hero(){
- const c=upcoming().find(x=>x.key==='algarve'),days=Math.ceil((Date.UTC(2027,1,17)-Date.now())/864e5);
- return `<div class="hero"><div class="wrap"><div><span class="kicker">2027 season · Pro cycling</span><h1>Follow the peloton, stage by stage.</h1>
- <p>Past results, stage profiles, confirmed favourites and transfers, all in one place.</p>
- <div class="hbtns">${c?'<a class="hbtn main" href="#algarve">Open Volta ao Algarve →</a>':''}<a class="hbtn" href="#races">2027 calendar</a></div></div>
- ${c?`<a class="feature" href="#algarve"><span class="kicker">Featured race</span><h2>Volta ao Algarve</h2><span>17–21 February · 53rd edition · Portugal</span>
- <div class="fnums"><div><b>${days>0?days:'—'}</b>${days>0?'days to go':'race dates reached'}</div><div><b>5</b>stages</div></div></a>`:''}</div></div>`;
+ const c=upcoming()[0];if(!c)return'';
+ const days=Math.ceil((Date.UTC(2027,+c.from.slice(0,2)-1,+c.from.slice(3))-Date.now())/864e5),alg=c.key!=='algarve'&&upcoming().find(x=>x.key==='algarve');
+ return `<div class="hero"><div class="wrap"><div class="nexthead"><div><p class="nextlabel">Next race</p><h1><a href="#${c.key}">${c.name}</a></h1><p>${when(c)} 2027, ${c.country}</p></div>
+ <div class="heroside"><p class="count">${days>1?`<b>${days}</b><span>days to go</span>`:days===1?'<b>1</b><span>day to go</span>':'<span>Racing now</span>'}</p>${alg?`<a class="alsolink" href="#algarve"><b>Volta ao Algarve</b><span>${when(alg)}</span></a>`:''}</div></div>${routeStrip(c)}</div></div>`;
 }
 function home(){
- return `${hero()}<div class="wrap"><section><div class="shead"><h2>Coming up</h2><a href="#races">Full calendar →</a></div><div class="ngrid">${upcoming().slice(0,6).map(nextCard).join('')}</div></section>
- <section class="cols duo" style="border-top:1px solid var(--line)"><div><h2>News</h2>${NEWS.map(([d,h,t,src,u])=>`<article style="padding:14px 0;border-bottom:1px solid var(--line)"><span class="note">${d}</span><h3><a href="${u}" target="_blank" rel="noopener">${h}</a></h3>${t?`<p style="margin:4px 0">${t}</p>`:''}<span class="note">Source: ${src}</span></article>`).join('')}</div>
+ return `${hero()}<div class="wrap">${season27()}<section><div class="shead"><h2>Coming up</h2><a href="#races">Full calendar</a></div><div class="ngrid">${upcoming().slice(0,6).map(nextCard).join('')}</div></section>
+ <section class="cols duo" style="border-top:1px solid var(--line)"><div><h2>News</h2><div class="tcard newsbox">${NEWS.map(([d,h,t,src,u])=>`<article><span class="note">${d}</span><h3><a href="${u}" target="_blank" rel="noopener">${h}</a></h3>${t?`<p style="margin:4px 0">${t}</p>`:''}<span class="note">Source: ${src}</span></article>`).join('')}</div></div>
  <div><h2>Transfers for 2027</h2><div class="tcard"><table class="moves"><thead><tr><th>Rider</th><th>From</th><th>To</th></tr></thead><tbody>${MOVES.map(([n,a,b])=>`<tr><td>${link(n)}</td><td class="note">${a}</td><td><b>${b}</b></td></tr>`).join('')}</tbody></table><p class="note">A selection of men's moves from <a href="https://www.cyclingweekly.com/racing/all-the-pro-cycling-transfers-for-2027" target="_blank" rel="noopener"><u>Cycling Weekly</u></a>, as listed in October 2026.</p></div></div></section></div>`;
 }
-let month='all',mode='list',calM=1;
+let month='all',kind='all',mode='list',calM=1;
+const KINDS={all:['All races',()=>true],stage:['Stage races',c=>c.from!==c.to],one:['One-day races',c=>c.from===c.to],mon:['Monuments',c=>MONUMENTS.includes(c.name)]};
 const FULL=['January','February','March','April','May','June','July','August','September','October','November','December'];
 const viewSwitch=()=>`<div class="filters" role="group" aria-label="View">${[['list','List'],['cal','Calendar']].map(([v,l])=>`<button class="pill" data-mode="${v}" aria-pressed="${mode===v}">${l}</button>`).join('')}</div>`;
 const HUES=['#1f5fbf','#b4232a','#1d7a46','#7a3db8','#a8510a','#0f6f78','#b02a78','#5a5f16','#2f3a8f','#7a4a2b','#44515e','#1a1a1a'];
@@ -521,21 +1008,22 @@ function monthView(){
  while(cells.length%7)cells.push('<div class="day empty"></div>');
  return `<div class="monthbar"><button class="pill" data-month="-1" aria-label="Previous month"${calM===1?' disabled':''}>←</button><h3 aria-live="polite">${FULL[calM-1]} 2027</h3><button class="pill" data-month="1" aria-label="Next month"${calM===12?' disabled':''}>→</button></div>
  <div class="grid">${['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].map(d=>`<div class="wd">${d}</div>`).join('')}${cells.join('')}</div>
- <h3 style="margin-top:24px">Races this month</h3>${inMonth.length?inMonth.map(c=>raceRow(c).replace('<b>',`<i class="dot" style="background:${hue(c)}"></i><b>`)).join(''):'<p class="note">No races loaded for this month.</p>'}`;
+ <h3 style="margin-top:24px">Races this month</h3>${inMonth.length?inMonth.map(c=>raceRow(c).replace(`<b>${c.name}`,`<i class="dot" style="background:${hue(c)}"></i><b>${c.name}`)).join(''):'<p class="note">No races loaded for this month.</p>'}`;
 }
 function calendar(){
  if(mode==='cal')return `<div class="wrap"><section><h2>2027 race calendar</h2>${viewSwitch()}${monthView()}</section></div>`;
- const list=CAL.filter(c=>month==='all'||c.from.slice(0,2)===month);
- return `<div class="wrap"><section><h2>2027 race calendar</h2>${viewSwitch()}<div class="filters"><select id="fMonth" aria-label="Month"><option value="all">All months</option>${MON.slice(0,10).map((m,i)=>{const v=String(i+1).padStart(2,'0');return`<option value="${v}"${v===month?' selected':''}>${m}</option>`}).join('')}</select></div>${list.map(raceRow).join('')}<p class="note">Men's WorldTour plus the two Portuguese races used in this prototype. Dates can change.</p></section></div>`;
+ const list=CAL.filter(c=>(month==='all'||c.from.slice(0,2)===month)&&KINDS[kind][1](c));
+ return `<div class="wrap"><section><h2>2027 race calendar</h2>${viewSwitch()}<div class="filters"><select id="fMonth" aria-label="Month"><option value="all">All months</option>${MON.slice(0,10).map((m,i)=>{const v=String(i+1).padStart(2,'0');return`<option value="${v}"${v===month?' selected':''}>${m}</option>`}).join('')}</select><select id="fKind" aria-label="Type of race">${Object.entries(KINDS).map(([v,[l]])=>`<option value="${v}"${v===kind?' selected':''}>${l}</option>`).join('')}</select></div>${list.length?'':'<p>No race of this type in this month.</p>'}${list.map((c,i)=>(i&&list[i-1].from.slice(0,2)===c.from.slice(0,2)?'':`<h3 class="mhead">${FULL[+c.from.slice(0,2)-1]}</h3>`)+raceRow(c)).join('')}<p class="note">Men's WorldTour plus the two Portuguese races used in this prototype. Dates can change.</p></section></div>`;
 }
 const tdfName=x=>x[1]===x[2]?x[1]:x[1]+' – '+x[2];
 function tdf(){
  if(year===2025&&PAST['c-tour-de-france']||year===2027&&LIVE['c-tour-de-france'])return raced(CAL.find(c=>c.key==='c-tour-de-france'));
  const d=TDF[year],x=d[stage-1],days=Math.ceil((Date.UTC(2027,6,2)-Date.now())/864e5),past=year===2026;
  const src=(u,n)=>`<a href="${u}" target="_blank" rel="noopener"><u>${n}</u></a>`;
- const cards=d.map((x,i)=>`<button data-s="${i+1}" aria-pressed="${i+1===stage}"><small>Stage ${i+1}, ${x[0]} Jul</small><b>${tdfName(x)}</b>${stats([['len','Length',x[3]+' km'],[x[4]==='Team time trial'?'Time trial':x[4],'Type',x[4]],['up','Climbing',TGAIN[year][i].toLocaleString('en-GB')+' m D+']])}${past?winTag(x[4]==='Team time trial'?x[5]:sur(x[5]),'Stage winner'):`<span class="cfav" title="Stage favourites"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z"/></svg><span class="vh">Favourites: </span><span>${TFAV[i][1].slice(0,2).map(sur).join(', ')}</span></span>`}</button>`).join('');
- const note=`<b>${TGAIN[year][stage-1].toLocaleString('en-GB')} m of climbing</b>, ${x[3]} km, ${x[4].toLowerCase()}. ${past?`Winner: <b>${link(x[5])}</b>. `:''}Profile and climbing calculated from the ${src('https://www.cyclingstage.com/tour-de-france-'+year+'-gpx/','cyclingstage.com GPX track')}, so they can differ slightly from official figures.${CLIMBS[pk()]?' Named climbs: cyclingstage.com and Wikipedia; positions estimated from the track.':''}`;
- const info=profile2('',note);
+ const cards=d.map((x,i)=>`<button data-s="${i+1}" aria-pressed="${i+1===stage}"><small>Stage ${i+1}, ${x[0]} Jul</small><b>${tdfName(x)}</b>${spark(['t'+year+'-'+(i+1)],topOf(d.map((_,j)=>'t'+year+'-'+(j+1))))}${stats([['len','Length',x[3]+' km'],[x[4]==='Team time trial'?'Time trial':x[4],'Type',x[4]],['up','Climbing',TGAIN[year][i].toLocaleString('en-GB')+' m D+']])}${past?winTag(x[4]==='Team time trial'?x[5]:sur(x[5]),'Stage winner'):`<span class="cfav" title="Stage favourites"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z"/></svg><span class="vh">Favourites: </span><span>${TFAV[i][1].slice(0,2).map(sur).join(', ')}</span></span>`}</button>`).join('');
+ const lead=`${x[3]} km, ${x[4].toLowerCase()}, ${TGAIN[year][stage-1].toLocaleString('en-GB')} m of climbing${past?`. Winner: <b>${link(x[5])}</b>`:''}`;
+ const note=`Profile: ${src('https://www.cyclingstage.com/tour-de-france-'+year+'-gpx/','cyclingstage.com GPX track')}.`;
+ const info=profile2('',note,lead);
  const ttt=past&&stage===1,rows=past?TRES[stage]:[];
  const results=past&&`<section id="results" style="padding-top:0"><div class="cols"><div><h2>Stage ${stage} result</h2><table><thead><tr><th>Pos</th><th>${ttt?'Team':'Rider'}</th><th class="r">Time</th></tr></thead><tbody>${rows.map(([n,t,g],i)=>`<tr><td>${i+1}</td><td>${ttt?`<b>${t}</b>`:`${link(n)}<span class="sub">${t}</span>`}</td><td class="r">${g}</td></tr>`).join('')}</tbody></table></div>
  <div><h2>Final overall</h2><table><thead><tr><th>Pos</th><th>Rider</th><th class="r">Time</th></tr></thead><tbody>${TDF.gc.map(([n,t,g],i)=>`<tr><td>${i+1}</td><td>${link(n)}<span class="sub">${t}</span></td><td class="r">${g}</td></tr>`).join('')}</tbody></table></div></div>
@@ -544,7 +1032,7 @@ function tdf(){
  <div class="lineups">${TDF_ENTRIES.map(([t,l])=>lineup(t,l)).join('')}</div>
  <p class="note" style="margin-top:20px">Sources: ${OFFICIAL['c-tour-de-france']?src('https://en.wikipedia.org/wiki/List_of_teams_and_cyclists_in_the_2027_Tour_de_France','Wikipedia, riders'):`${src('https://www.domestiquecycling.com/en/news/giro-tour-or-vuelta-the-early-grand-tour-plans-for-2027s-gc-contenders/','Domestique')}, ${src(TOPC[1],'TopCycling')}`}. Route: ${src('https://en.wikipedia.org/wiki/2027_Tour_de_France','Wikipedia, 2027 Tour de France')}.</p></section>`;
  return `<div class="band"><div class="wrap"><div><p class="crumb"><a href="#races">Races</a> / Tour de France</p><p class="rtag">${raceTag(CAL.find(c=>c.name==='Tour de France'))}<span>UCI WorldTour, Grand Tour</span></p><h1>Tour de France</h1></div>
- <div class="facts"><div><b>2–25 Jul</b>2027, from Edinburgh to Paris</div><div><b>${days>0?days:'—'}</b>${days>0?'days to go':'race dates reached'}</div></div></div></div>
+ <div class="facts"><div><b>2–25 Jul</b>2027, from Edinburgh to Paris</div><div><b>${days>0?days:'—'}</b>${days>0?'days to go':'race dates reached'}</div></div></div>${bandArt(CAL.find(c=>c.name==='Tour de France'))}</div>
  <div class="tabs"><div class="wrap">${[2027,2026,2025].map(y=>`<button class="pill" data-y="${y}" aria-pressed="${y===year}">${y}</button>`).join('')}<span style="margin-left:auto"></span>${[['stages','Stages'],past?['results','Results']:['start',OFFICIAL['c-tour-de-france']?'Startlist':'Contenders']].map(([i,l])=>`<button data-go="${i}">${l}</button>`).join('')}</div></div>
  <div class="wrap"><section id="stages">${past?leaders(TDF.gc[0]?.[0],TDF.jer):''}<h2>Stages</h2><div class="stages">${cards}</div>${past?'':stageFavs()}${info}</section>${past?results:starters}</div>`;
 }
@@ -553,7 +1041,7 @@ const winTag=(label,title)=>`<span class="cfav" title="${title}"><svg viewBox="0
 function stageFavs(){
  const [kind,l]=TFAV[stage-1];
  return `<div class="prof sfav"><div class="proftop"><h2>Stage ${stage} favourites</h2><span class="note">Suits: ${kind.toLowerCase()}</span></div>
- <div class="favs">${l.map(n=>`<div class="fav">${face(n)}<span><b>${link(n)}</b><span class="sub">${R[slug(n)]?.nat||''}${SURE.includes(n)?' · Confirmed':' · Not yet confirmed'}</span></span></div>`).join('')}</div>
+ <div class="favs">${l.map(n=>`<div class="fav">${face(n)}<span><b>${link(n)}</b><span class="sub">${natLine(R[slug(n)]?.nat,', ')}${SURE.includes(n)?'Confirmed':'Not yet confirmed'}</span></span></div>`).join('')}</div>
  <p class="note">Our picks from the kind of stage, not an official list. “Confirmed” means the rider or team has announced they are riding the Tour, not that there is an official startlist. Rider types follow <a href="https://www.cyclingstage.com/tour-de-france-2027-route/stage-${stage}-tdf-2027/" target="_blank" rel="noopener"><u>cyclingstage.com</u></a> or the stage type.</p></div>`;
 }
 function raced(c){
@@ -565,11 +1053,11 @@ function raced(c){
  const star=l=>`<span class="cfav" title="Stage favourites"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z"/></svg><span class="vh">Favourites: </span><span>${l.slice(0,2).map(sur).join(', ')}</span></span>`;
  const pid=i=>profKey(c.key,y)+y+'-'+(i+1),up=i=>PROF[pid(i)]?.gain!=null?num(PROF[pid(i)].gain)+' m D+':'TBD';
  const meta=(i,km,type)=>stats([['len','Length',km?km+' km':'TBD'],[type||'Hilly','Type',type||'TBD'],['up','Climbing',up(i)]].filter(r=>(y===2027&&!e)||r[2]!=='TBD'));
- const about=()=>{const p=PROF[pid(stage-1)],read=y<2027&&e.stages[stage-1]?.type?'Stage type is our reading of the route. ':'';if(!p)return'The profile is not loaded yet.';
-  return read+(one?(p.traced?'Traced from a published graphic, so altitudes are approximate. ':'')+`Profile${p.gain!=null?' and climbing':''}: ${ext(p.sourceUrl,p.source)}.`+(p.note?' '+p.note:''):p.traced?`Profile traced from the organiser’s graphic (${ext(p.sourceUrl,'cyclingstage.com')}), so altitudes are approximate.`:`${p.gain!=null?`<b>${num(p.gain)} m of climbing</b>, calculated from the route. `:''}Profile: ${ext(p.sourceUrl,p.source)}.`+(p.note?' '+p.note:''))};
- const card=(i,label,date,name,km,type,foot)=>`<button data-s="${i+1}" aria-pressed="${i+1===stage}"><small>${label}${date?', '+date:''}</small><b>${name}</b>${meta(i,km,type)}${foot}</button>`;
+ const about=()=>{const p=PROF[pid(stage-1)];if(!p)return'';
+  return (y<2027&&e.stages[stage-1]?.type?'Type is our reading of the route. ':'')+`Profile: ${ext(p.sourceUrl,p.source.replace(/^Traced from (the )?/i,""))}.`};
+ const card=(i,label,date,name,km,type,foot)=>`<button data-s="${i+1}" aria-pressed="${i+1===stage}"><small>${label}${date?', '+date:''}</small><b>${name}</b>${spark([pid(i)],topOf(dates.concat(0,0).map((_,j)=>pid(j))))}${meta(i,km,type)}${foot}</button>`;
  const stageName=i=>one?'Race':'Stage '+(i+1),profTitle=one?'Race profile':'Stage '+stage+' profile';
- const prof=note=>profile2('',note).replace('Stage '+stage+' profile',profTitle);
+ const prof=(note,lead)=>profile2('',note,lead).replace('Stage '+stage+' profile',profTitle);
  // one-day races: a row of figures instead of a single stage card
  const figures=rows=>`<dl class="pvstats">${rows.filter(r=>r[1]).map(([k,v])=>`<div><dt>${icon({Distance:'len',Climbing:'up',Winner:'win','Winning time':'Time trial'}[k])}${k}</dt><dd>${v}</dd></div>`).join('')}</dl>`;
  const climb=PROF[pid(0)]?.gain!=null?num(PROF[pid(0)].gain)+' m D+':'';
@@ -579,44 +1067,55 @@ function raced(c){
   const list=d.next.length?d.next:dates.map(date=>({date})),x=d.next[stage-1];
   const cards=list.map((v,i)=>card(i,stageName(i),v.date,v.name||'Route TBD',v.km,v.type,v.picks?star(v.picks):'')).join('');
   const fav=x?.picks?`<div class="prof sfav"><div class="proftop"><h2>${one?'Race':'Stage '+stage} favourites</h2><span class="note">Suits: ${x.suits.toLowerCase()}</span></div>
-  <div class="favs">${x.picks.map(n=>`<div class="fav">${face(n)}<span><b>${link(n)}</b><span class="sub">${R[slug(n)]?.nat||''}${d.start.some(([,l])=>l.some(r=>r[0]===n))?' · Confirmed':' · Not yet confirmed'}</span></span></div>`).join('')}</div>
+  <div class="favs">${x.picks.map(n=>`<div class="fav">${face(n)}<span><b>${link(n)}</b><span class="sub">${natLine(R[slug(n)]?.nat,', ')}${d.start.some(([,l])=>l.some(r=>r[0]===n&&r[2]!==true))?'Confirmed':'Not yet confirmed'}</span></span></div>`).join('')}</div>
   <p class="note">Our picks from the kind of ${one?'race':'stage'}, not an official list. “Confirmed” means the rider or team has announced they are riding, not that there is an official startlist.</p></div>`:'';
-  const note=x?`${one||!x.km?'':x.km+' km, '}${x.name||'Route TBD'}. Route: ${ext(x.src[1],x.src[0])}. ${x.src[0]==='Wikipedia'?'':'Type is our reading of the route. '}${about()}`:PROF[pid(stage-1)]?about():`The organiser has not announced the 2027 route yet.`;
+  const lead=x&&!one?`${x.km?x.km+' km, ':''}${x.name||'Route TBD'}`:'';
+  const note=x?`Route: ${ext(x.src[1],x.src[0])}. ${x.src[0]==='Wikipedia'?'':'Type is our reading of the route. '}${about()}`:PROF[pid(stage-1)]?about():`The organiser has not announced the 2027 route yet.`;
   const n=d.start.reduce((a,[,l])=>a+l.length,0);
-  body=`${wrapStages(cards)}${fav}${prof(note)}</section>
-  <section id="start"><div class="proftop"><h2>Startlist</h2><span class="note">${d.start.length} ${d.start.length===1?'team':'teams'} and ${n} ${n===1?'rider':'riders'}${OFFICIAL[c.key]?'':' confirmed so far'}</span></div>
+  body=`${wrapStages(cards)}${fav}${prof(note,lead)}</section>
+  ${!d.start.length?'<section id="start"><h2>Startlist</h2><p class="note">Not announced yet.</p></section>':`<section id="start"><div class="proftop"><h2>Startlist</h2><span class="note">${d.start.length} ${d.start.length===1?'team':'teams'} and ${n} ${n===1?'rider':'riders'}${OFFICIAL[c.key]?'':' listed so far'}</span></div>
   <div class="lineups">${[...d.start,...(OFFICIAL[c.key]?[]:[['Other teams',[]]])].map(([t,l])=>lineup(t,l)).join('')}</div>
-  ${d.sources.length?`<p class="note" style="margin-top:20px">Sources: ${d.sources.map(([n,u])=>ext(u,n)).join(', ')}, ${OFFICIAL[c.key]?'official startlist':'checked 29 December 2026'}.</p>`:''}</section>`;
+  ${d.sources.length?`<p class="note" style="margin-top:20px">Sources: ${d.sources.map(([n,u])=>ext(u,n)).join(', ')}, ${OFFICIAL[c.key]?'official startlist':'checked 29 December 2026'}.</p>`:''}</section>`}`;
  }else{
   const tbl=rows=>`<table><thead><tr><th>Pos</th><th>Rider</th><th class="r">Time</th></tr></thead><tbody>${rows.map(([n,t,g],i)=>`<tr><td>${i+1}</td><td>${link(n)}<span class="sub">${t}</span></td><td class="r">${g}</td></tr>`).join('')}</tbody></table>`;
   const ttt=rows=>`<table><thead><tr><th>Pos</th><th>Team</th><th class="r">Time</th></tr></thead><tbody>${rows.map((r,i)=>`<tr><td>${i+1}</td><td>${r.team}<span class="sub">Team time trial</span></td><td class="r">${r.time||r.gap}</td></tr>`).join('')}</tbody></table>`;
   const list=e.stages.length?e.stages:[{date:e.date,name:c.name,km:e.km,res:e.gc}],x=list[stage-1]||list[0],lab=(v,i)=>v.label||stageName(i);
   const cards=list.map((v,i)=>card(i,lab(v,i),v.date,v.name,v.km,v.type,v.res.length||v.winnerText?winTag(v.res.length?sur(v.res[0][0]):v.winnerText,one?'Winner':'Stage winner'):'')).join('');
-  const note=one?`${about()}`:`${x.km?x.km+' km':''}${x.type?(x.km?', ':'')+x.type.toLowerCase():''}${x.km||x.type?'. ':''}${x.res.length?`Winner: <b>${link(x.res[0][0])}</b>. `:x.team&&x.winnerText?`Winner: <b>${x.winnerText}</b>. `:''}${x.note?x.note+' ':''}${about()}`;
-  body=`${wrapStages(cards)}${ELE[pid(stage-1)]?prof(note).replace('Stage '+stage,lab(x,stage-1)):one?'':`<p class="note" style="margin-top:16px">${note.replace('The profile is not loaded yet.','')}</p>`}</section>
+  const win=x.res.length?link(x.res[0][0]):x.team&&x.winnerText?x.winnerText:'';
+  const lead=one?'':[[x.km?x.km+' km':'',x.type?x.type.toLowerCase():''].filter(Boolean).join(', '),win?`Winner: <b>${win}</b>`:''].filter(Boolean).join('. ');
+  const note=about();
+  body=`${wrapStages(cards)}${ELE[pid(stage-1)]?prof(note,lead).replace('Stage '+stage,lab(x,stage-1)):one?'':`<p class="note" style="margin-top:16px">${[lead,note.replace('The profile is not loaded yet.','')].filter(Boolean).join('. ')}</p>`}</section>
   <section id="results" style="padding-top:0"><div class="cols"${one?' style="grid-template-columns:1fr"':''}>${one?'':`<div><h2>${lab(x,stage-1)} ${x.res.length===1||(!x.res.length&&x.winnerText&&!x.team)?'winner':'result'}</h2>${x.res.length?tbl(x.res):x.team?ttt(x.team):`<p>${x.winnerText||'No result loaded yet.'}</p>`}</div>`}<div><h2>${one?'Race result':'Final overall'}</h2>${e.gc.length?tbl(e.gc):'<p>Not finished yet.</p>'}</div></div>
   <p class="note">Source: ${ext(e.src[1],e.src[0])}. ${!one&&list.every(v=>v.res.length<2)?'Overall top 10. Stages list the winner only.':'Top 10 only.'}</p></section>`;
  }
  return `<div class="band"><div class="wrap"><div><p class="crumb"><a href="#races">Races</a> / ${c.name}</p><p class="rtag">${raceTag(c)}<span>${c.wt?'UCI WorldTour':'UCI ProSeries'}, ${c.country}</span></p><h1>${c.name}</h1></div>
- <div class="facts"><div><b>${when(c)}</b>2027</div>${live?'':`<div><b>${days>0?days:'—'}</b>${days>0?'days to go':'race dates reached'}</div>`}</div></div></div>
+ <div class="facts"><div><b>${when(c)}</b>2027</div>${live?'':`<div><b>${days>0?days:'—'}</b>${days>0?'days to go':'race dates reached'}</div>`}</div></div>${bandArt(c)}</div>
  <div class="tabs"><div class="wrap">${[2027,2026,2025].filter(v=>v===2027||d.y[v]||v===2026&&c.key==='c-tour-de-france'||c.key==='algarve').map(v=>`<button class="pill" data-y="${v}" aria-pressed="${v===y}">${v}</button>`).join('')}<span style="margin-left:auto"></span>${[['stages',one?'Profile':'Stages'],e?['results','Results']:['start','Startlist']].map(([i,l])=>`<button data-go="${i}">${l}</button>`).join('')}</div></div>
  <div class="wrap">${body}</div>`;
 }
 function stub(c){
  if(PAST[c.key])return raced(c);
- return `<div class="band"><div class="wrap"><div><p class="crumb"><a href="#races">Races</a> / ${c.name}</p><p class="rtag">${raceTag(c)}</p><h1>${c.name}</h1></div><div class="facts"><div><b>${when(c)}</b>2027, ${c.country}</div></div></div></div>
- <div class="wrap"><section><h2>Not loaded yet</h2><p>Stages, results and the full startlist have not been added for this race.</p>${ALM.includes(c.name)?`<div class="row"><span>${link('João Almeida')}<span class="sub">Announced programme, December 2026</span></span><span class="tag">Announced</span></div>`:''}</section></div>`;
+ return `<div class="band"><div class="wrap"><div><p class="crumb"><a href="#races">Races</a> / ${c.name}</p><p class="rtag">${raceTag(c)}</p><h1>${c.name}</h1></div><div class="facts"><div><b>${when(c)}</b>2027, ${c.country}</div></div></div>${bandArt(c)}</div>
+ <div class="wrap"><section><h2>Not loaded yet</h2><p>Stages, results and the full startlist have not been added for this race.</p>${ALM.includes(c.name)?`<div class="row"><span>${link('João Almeida')}<span class="sub">Announced programme, December 2026</span></span></div>`:''}</section></div>`;
 }
-let fTeam='',fNat='';
-function riderRows(){
- const list=Object.entries(R).filter(([,r])=>(!fTeam||r.team===fTeam)&&(!fNat||r.nat===fNat)).sort((a,b)=>a[1].name.localeCompare(b[1].name));
- return list.length?list.map(([k,r])=>`<tr><td><a href="#${k}">${r.name}</a></td><td>${r.team}</td><td class="r">${r.nat}</td></tr>`).join(''):'<tr><td colspan="3">No rider matches both filters.</td></tr>';
+let fTeam='',fNat='',fQ='';
+const cname=c=>FLAGS[c]?FLAGS[c][0]:c||'';
+const natLine=(c,sep='')=>c?flag(c)+cname(c)+sep:'';
+function riderList(){
+ const v=plain(fQ.trim());
+ return Object.entries(R).filter(([,r])=>(!fTeam||r.team===fTeam)&&(!fNat||r.nat===fNat)&&(!v||plain(r.name).includes(v))).sort((a,b)=>a[1].name.localeCompare(b[1].name));
+}
+const riderCount=n=>`${n} ${n===1?'rider':'riders'}`;
+function riderRows(list=riderList()){
+ return list.length?list.map(([k,r])=>`<tr><td><a class="rcell" href="#${k}">${face(r.name)}<span>${r.name}</span></a></td><td>${r.team||''}</td><td>${natLine(r.nat)}</td></tr>`).join(''):'<tr><td colspan="3">No rider matches. Clear the name or pick another team or country.</td></tr>';
 }
 function riders(){
- const opt=(vals,sel,all)=>`<option value="">${all}</option>`+[...new Set(vals)].filter(Boolean).sort().map(v=>`<option${v===sel?' selected':''}>${v}</option>`).join('');
- return `<div class="wrap"><section><h2>Riders</h2><div class="filters"><select id="fTeam" aria-label="Team">${opt(Object.values(R).map(r=>r.team),fTeam,'All teams')}</select><select id="fNat" aria-label="Country">${opt(Object.values(R).map(r=>r.nat),fNat,'All countries')}</select></div>
- <table><thead><tr><th>Rider</th><th>Team</th><th class="r">Country</th></tr></thead><tbody id="rows">${riderRows()}</tbody></table><p class="note">2027 WorldTeam squads, plus riders with a top 10 in the races covered here.</p></section></div>`;
+ const opt=(vals,sel,all,label=v=>v)=>`<option value="">${all}</option>`+[...new Set(vals)].filter(Boolean).sort((a,b)=>label(a).localeCompare(label(b))).map(v=>`<option value="${v}"${v===sel?' selected':''}>${label(v)}</option>`).join('');
+ const list=riderList();
+ return `<div class="wrap"><section><h2>Riders</h2><div class="filters"><input type="search" id="fQ" placeholder="Rider name" aria-label="Rider name" value="${fQ.replace(/[&"<>]/g,'')}"><select id="fTeam" aria-label="Team">${opt(Object.values(R).map(r=>r.team),fTeam,'All teams')}</select><select id="fNat" aria-label="Country">${opt(Object.values(R).map(r=>r.nat),fNat,'All countries',cname)}</select><span class="note" id="rcount" aria-live="polite">${riderCount(list.length)}</span></div>
+ <table class="rtable"><thead><tr><th>Rider</th><th>Team</th><th>Country</th></tr></thead><tbody id="rows">${riderRows(list)}</tbody></table><p class="note">2027 WorldTeam squads, plus riders with a top 10 in the races covered here.</p></section></div>`;
 }
+function drawRiders(){const list=riderList();document.getElementById('rows').innerHTML=riderRows(list);document.getElementById('rcount').textContent=riderCount(list.length)}
 let season=0;
 // every loaded result of a rider in one shape: race key, year, stage (0 = overall or one-day), position
 function riderResults(r){
@@ -632,7 +1131,7 @@ function edition(key,y){
 }
 function confirmed2027(r){
  const has=l=>(l||[]).some(([,riders])=>riders.some(v=>v[0]===r.name));
- return CAL.filter(c=>(FAVS[c.name]||[]).some(f=>f[0]===r.name)||has(PAST[c.key]?.start)||(c.key==='algarve'&&has(ENTRIES))||(r.name==='João Almeida'&&ALM.includes(c.name)));
+ return CAL.filter(c=>(FAVS[c.name]||[]).some(f=>f[0]===r.name)||has(PAST[c.key]?.start)||(c.key==='c-tour-de-france'&&has(TDF_ENTRIES))||(c.key==='algarve'&&has(ENTRIES))||(r.name==='João Almeida'&&ALM.includes(c.name)));
 }
 function profile(k){
  const r=R[k],all=riderResults(r),next=confirmed2027(r);
@@ -649,7 +1148,7 @@ function profile(k){
  });
  let body,facts=[];
  if(y===2027&&!past.includes(2027)){
-  body=`<h2>Confirmed for 2027</h2><div class="rlist">${next.map(c=>`<div class="rr"><div class="rrow"><span class="rname"><a href="#${c.key}">${c.name}</a> ${raceTag(c)}<small>${when(c)} · ${c.country}</small></span><span class="tag">Announced</span></div></div>`).join('')}</div><p class="note">Announced plans, not official startlists. They can change.</p>`;
+  body=`<h2>Confirmed for 2027</h2><div class="rlist">${next.map(c=>`<div class="rr"><div class="rrow"><span class="rname"><a href="#${c.key}">${c.name}</a> ${raceTag(c)}<small>${when(c)} · ${c.country}</small></span>${isMaybe(c,r.name)?'<span class="tag maybe">Rumoured</span>':''}</div></div>`).join('')}</div><p class="note">Announced plans, not official startlists. They can change.</p>`;
  }else if(!y){body='<h2>Results</h2><p>No top 10 in the races covered here in 2025 or 2026.</p>'}
  else{
   // whole races (final overall or one-day) and single stages are counted apart
@@ -673,11 +1172,24 @@ function profile(k){
   body=`${high}<div class="rcols"><div><h2>Results by race</h2><div class="rlist">${rows}</div></div><div>${terrain||cmp?'<h2>Statistics</h2>':''}${terrain}${cmp}</div></div>
   <p class="note">Based on the top 10s loaded for this site; team time trials and cancelled stages are not counted. This is not a full season record.</p>`;
  }
- return `<div class="band"><div class="wrap"><div><p class="crumb"><a href="#riders">Riders</a> / ${r.name}</p><div class="rid">${face(r.name)}<div><h1>${r.name}</h1><p>${[r.teams[y]||r.team,r.nat].filter(Boolean).join(' · ')}</p>${credit(r.name)}${MOVES.filter(m=>m[0]===r.name).map(m=>`<span class="tag">Joins ${m[2]} for 2027</span>`).join('')}</div></div></div>
+ return `<div class="band"><div class="wrap"><div><p class="crumb"><a href="#riders">Riders</a> / ${r.name}</p><div class="rid">${face(r.name)}<div><h1>${r.name}</h1><p class="rmeta">${[r.teams[y]||r.team,natLine(r.nat)].filter(Boolean).map(t=>`<span>${t}</span>`).join('')}</p>${credit(r.name)}${MOVES.filter(m=>m[0]===r.name).map(m=>`<span class="tag">Joins ${m[2]} for 2027</span>`).join('')}</div></div></div>
  ${facts.length?`<div class="rsum">${facts.map(([t,sub,c])=>`<div class="rgroup"><h2>${t}, ${y}<small>${sub}</small></h2><div class="facts">${[[c.wins,c.wins===1?'Win':'Wins'],[c.pod,c.pod===1?'Podium':'Podiums'],[c.top,c.top===1?'Top 10':'Top 10s']].map(([v,l])=>`<div><b>${v}</b>${l}</div>`).join('')}</div></div>`).join('')}</div>`:''}</div></div>
+ ${profileCard(r)}
  <div class="tabs"><div class="wrap">${years.map(v=>`<button class="pill" data-season="${v}" aria-pressed="${v===y}">${v}</button>`).join('')}</div></div>
  <div class="wrap"><section>${body}</section></div>`;
 }
+const BIO=__BIO__;
+const nth=n=>n+(n%100>10&&n%100<14?'th':['th','st','nd','rd'][n%10]||'th');
+function profileCard(r){const b=BIO[slug(r.name)];if(!b)return'';
+ const now=new Date(),d=b.d&&new Date(b.d+'T00:00:00'),age=d&&now.getFullYear()-d.getFullYear()-(now<new Date(now.getFullYear(),d.getMonth(),d.getDate())?1:0);
+ const f=[['UCI ranking',b.r?nth(b.r[0]):'Outside top 100',b.r?`${Math.round(b.r[1]).toLocaleString('en-GB')} points, end of 2026`:'end of 2026'],
+  d&&['Age',age,'Born '+d.toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})],
+  b.h&&['Height',b.h+' cm'],b.w&&['Weight',b.w+' kg'],b.b&&['Birthplace',b.b],
+  b.p&&['Turned pro',b.p,2027-b.p+1>0?nth(2027-b.p+1)+' season in 2027':'']].filter(Boolean);
+ const teams=(b.t||[]).slice().reverse();
+ return`<div class="wrap rbio"><div class="pcard"><div><h2>Profile</h2><dl>${f.map(([k,v,x],i)=>`<div${!i&&!b.r?' class="none"':''}><dt>${k}</dt><dd>${v}</dd>${x?`<dd class="x">${x}</dd>`:''}</div>`).join('')}</dl></div>
+ ${teams.length?`<div><h2>Teams</h2><div class="pline">${(b.t||[]).map(([a,z,n],i,l)=>{const end=i<l.length-1?l[i+1][0]:2028,now=i===l.length-1&&!z;return`<div class="${now?'now':''}" style="flex-grow:${Math.max(1,end-a)};--i:${i};--c:var(--t${i%5})"><i></i><b>${n}</b><span>${now?a+'–now':z>a?a+'–'+z:a}</span></div>`}).join('')}</div><ol>${teams.map(([a,z,n],i)=>`<li${!i&&!z?' class="now"':''} style="--c:var(--t${(teams.length-1-i)%5})"><span>${!z?a+'–now':z>a?a+'–'+z:a}</span><b>${n}</b></li>`).join('')}</ol></div>`:''}</div>
+ <p class="note">${b.q?`Personal details and teams from <a href="https://www.wikidata.org/wiki/${b.q}" target="_blank" rel="noopener"><u>Wikidata</u></a> (teams under today’s names). `:''}UCI ranking from <a href="https://cyclinguptodate.com/cycling/uci-world-tour-riders-ranking-update-pidcock-makes-a-late-top-5-claim-widar-flies-up-the-ranking-but-tadej-pogacar-retains-the-crown" target="_blank" rel="noopener"><u>CyclingUpToDate</u></a>. Checked 2 January 2027.</p></div>`}
 const PH={},PHOTOS=JSON.parse(document.getElementById('db').textContent).photos||{};
 const credit=n=>{const c=PHOTOS[slug(n)]?.credit;return c?`<p class="note">${c.replace(/[&<>"]/g,ch=>'&#'+ch.charCodeAt(0)+';')}</p>`:''};
 // a photo from the photos folder wins over one added in this browser only
@@ -687,12 +1199,12 @@ const keepNew=async(k,d)=>{try{const h=await crypto.subtle.digest('SHA-1',Uint8A
  localStorage.setItem('ph-new-'+k,JSON.stringify({d,t:Date.now(),v:[...new Uint8Array(h)].map(b=>b.toString(16).padStart(2,'0')).join('').slice(0,10)}))}catch(e){}};
 let saving=0;
 addEventListener('beforeunload',e=>{if(saving){e.preventDefault();e.returnValue=''}});
-const face=n=>{const k=slug(n),saved=newPhoto(k),own=saved||PHOTOS[k]?.src;let src=own||PH[k];if(!src){try{src=localStorage.getItem('ph-'+k)}catch(e){}}return`<div class="face" data-face="${k}">${src&&(own||src.startsWith('data:image/'))?`<img src="${src}" alt="${n}">`:n.split(' ').map(w=>w[0]).slice(0,2).join('')}</div>`};
+const face=n=>{const k=slug(n),saved=newPhoto(k),own=saved||PHOTOS[k]?.src;let src=own||PH[k];if(!src){try{src=localStorage.getItem('ph-'+k)}catch(e){}}return`<div class="face" data-face="${k}">${src&&(own||src.startsWith('data:image/'))?`<img src="${src}" alt="${n}" loading="lazy">`:n.split(' ').map(w=>w[0]).slice(0,2).join('')}</div>`};
 function teams(){
- return `<div class="wrap"><section><h2>2027 WorldTeams</h2>${keyBox()}
+ return `<div class="wrap"><section><h2>2027 WorldTeams</h2>
  <div class="filters"><select id="fJump" aria-label="Go to team"><option value="">Go to team…</option>${SQUADS.map(([n],i)=>`<option value="${i}">${n}</option>`).join('')}</select></div>
- ${SQUADS.map(([n,l],i)=>{return`<div class="team" id="team${i}"><h2>${n}</h2>${l.length?`<div class="squad">${l.map(([rn,c])=>`<div>${face(rn)}<div>${link(rn)}</div><span class="sub">${flag(c)} ${FLAGS[c]?FLAGS[c][0]:c}</span><label class="add">Add photo<input type="file" accept="image/*" data-photo="${slug(rn)}" aria-label="Add photo of ${rn}"></label></div>`).join('')}</div>`:'<p class="note">No riders loaded yet.</p>'}</div>`}).join('')}
- <p class="note">Squads as listed on ${new Date(SQUADDATE+'T12:00').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'})}. Sources: ${SQUADSRC.join(', ')}.</p></section></div>`;
+ ${SQUADS.map(([n,l],i)=>{return`<div class="team" id="team${i}"><div class="proftop"><h2>${n}</h2><span class="note">${riderCount(l.length)}</span></div>${l.length?`<div class="squad">${l.map(([rn,c])=>`<div>${face(rn)}<div>${link(rn)}</div><span class="sub">${flag(c)} ${FLAGS[c]?FLAGS[c][0]:c}</span>${ghKey()?`<label class="add">Add photo<input type="file" accept="image/*" data-photo="${slug(rn)}" aria-label="Add photo of ${rn}"></label>`:''}</div>`).join('')}</div>`:'<p class="note">No riders loaded yet.</p>'}</div>`}).join('')}
+ <p class="note">Squads as listed on ${new Date(SQUADDATE+'T12:00').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'})}. Sources: ${SQUADSRC.join(', ')}.</p>${keyBox()}</section></div>`;
 }
 // Saving to GitHub works only on the live site, with an access key kept in the owner's browser
 const GH='https://api.github.com/repos/catarinalegria/pelotao';
@@ -753,15 +1265,28 @@ function go(h){route=h;try{history.pushState(null,'','#'+h)}catch(e){}hits.hidde
 document.addEventListener('click',e=>{const b=e.target.closest('.hlmore');if(!b)return;const open=b.getAttribute('aria-expanded')!=='true';
  b.previousElementSibling.querySelectorAll(':scope>a').forEach((a,i)=>{if(i>7)a.hidden=!open});b.setAttribute('aria-expanded',open);b.textContent=open?'Show fewer':b.dataset.more});
 document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a||e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();go(a.getAttribute('href').slice(1))});
+// motion: profiles draw in from the start line; nothing moves for people who ask for less motion
+const calm=matchMedia('(prefers-reduced-motion: reduce)');
+const EASE='cubic-bezier(0.23,1,0.32,1)';
+const draw=(el,ms=480,delay=0)=>{if(el&&!calm.matches)el.animate([{clipPath:'inset(0 100% 0 0)'},{clipPath:'inset(0 0 0 0)'}],{duration:ms,delay,easing:EASE,fill:'backwards'})};
+const settle=el=>{if(el&&!calm.matches)el.animate([{opacity:0,transform:'translateY(4px)'},{opacity:1,transform:'none'}],{duration:180,easing:EASE})};
+let introDone=false;
 function render(){
  const h=route,c=CAL.find(x=>x.key===h);
  const v=R[h]||c||h==='riders'||h==='races'||h==='teams'?h:'home';
  if((v==='algarve'||v==='c-tour-de-france')&&view!==v){year=2027;stage=1}
  if(PAST[v]&&view!==v){year=2027;stage=1}
+ const was=view,oldK=app.querySelector('.plot')?.dataset.k;
  app.innerHTML=R[v]?profile(v):v==='algarve'?race():v==='c-tour-de-france'?tdf():c?stub(c):v==='riders'?riders():v==='races'?calendar():v==='teams'?teams():home();
- if(v!==view)window.scrollTo(0,0);view=v;
+ if(v!==view){window.scrollTo(0,0);if(typeof dlg==='object'&&dlg.open)dlg.close()}view=v;
  const sec=R[v]||v==='riders'?'nRiders':v==='home'?'nHome':v==='teams'?'nTeams':'nRaces';
  ['nHome','nRaces','nRiders','nTeams'].forEach(i=>document.getElementById(i).toggleAttribute('aria-current',i===sec));
+ if(was!==v){
+  if(!calm.matches&&introDone)app.animate([{opacity:.35},{opacity:1}],{duration:200,easing:EASE});
+  if(v==='home'&&!introDone)app.querySelectorAll('.strip svg').forEach((el,i)=>draw(el,560,i*70));
+  else if(v!=='home')draw(app.querySelector('.plot>svg'),520);
+ }else if(app.querySelector('.plot')?.dataset.k!==oldK)draw(app.querySelector('.plot>svg'),360);
+ introDone=true;
 }
 
 // quick preview: one stage profile at a time, picked from numbered tabs
@@ -789,7 +1314,7 @@ function pvPast(c,head){
  const oneStats=[...(oneKm!=null?[[lab('distance'),num(oneKm)+' km']]:nx?[[lab('distance'),'TBD']]:[]),...(oneUp!=null?[[lab('climbing'),num(oneUp)+' m D+']]:[[lab('climbing'),nx?'TBD':'Not published']])];
  const stats=[...(one?oneStats:[...(x?[['Total distance',km]]:!e.km?[]:[[y+' distance',num(e.km)+' km']]),...(gains.length&&gains.every(g=>g!=null)?[['Total climbing',num(gains.reduce((a,b)=>a+b,0))+' m D+']]:[])]),[y+' winner',e.gc[0][0]]];
  const intro=nx?'':`The 2027 route has not been announced.${list.length?` This is the ${y} route.`:''}`;
- dlg.innerHTML=`<div class="pvin">${head}${intro?`<p class="sub">${intro}</p>`:''}${block}${prof||(one&&ELE[pvKey+y+'-1']?`<div class="prof"><div class="proftop"><h3>${y} profile</h3><span class="note">${num(e.km)} km</span></div>${realProfile(ELE[pvKey+y+'-1'],pvKey+y+'-1')}</div>`:'<div class="tbd">Route and profile TBD</div>')}<dl class="pvstats">${stats.map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl><a class="hbtn pvgo" href="#${pvKey}">View race →</a></div>`;
+ dlg.innerHTML=`<div class="pvin">${head}${intro?`<p class="sub">${intro}</p>`:''}${block}${prof||(one&&ELE[pvKey+y+'-1']?`<div class="prof"><div class="proftop"><h3>${y} profile</h3><span class="note">${num(e.km)} km</span></div>${realProfile(ELE[pvKey+y+'-1'],pvKey+y+'-1')}</div>`:'<div class="tbd">Route and profile TBD</div>')}<dl class="pvstats">${stats.map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl><a class="hbtn pvgo" href="#${pvKey}">View race</a></div>`;
 }
 function pvDraw(){
  const c=CAL.find(x=>x.key===pvKey);
@@ -797,34 +1322,38 @@ function pvDraw(){
  <h2 id="pvTitle">${c.name}</h2><p class="note">${when(c)} 2027 · ${c.country} · ${c.from===c.to?'One-day race':'Stage race'}</p>`;
  if(!PV[pvKey]&&PAST[pvKey]){pvPast(c,head);return}
  // races with nothing loaded yet still get dates and confirmed riders
- if(!PV[pvKey]){dlg.innerHTML=`<div class="pvin">${head}<div class="tbd">Route and profile not loaded yet</div><p><a class="hbtn pvgo" href="#${c.key}">View race →</a></p></div>`;return}
+ if(!PV[pvKey]){dlg.innerHTML=`<div class="pvin">${head}<div class="tbd">Route and profile not loaded yet</div><p><a class="hbtn pvgo" href="#${c.key}">View race</a></p></div>`;return}
  const d=pvData(),x=d.stages[pvStage-1],routeYear=pvKey==='algarve'?2026:2027,key=d.prefix+routeYear+'-'+pvStage;
  const total=f=>d.stages.reduce((a,s)=>a+s[f],0);
  dlg.innerHTML=`<div class="pvin">${head}<p class="sub">${d.intro}</p>
  <div class="pvtabs" role="group" aria-label="Stage">${d.stages.map((_,i)=>`<button type="button" data-pv="${i+1}" aria-pressed="${i+1===pvStage}" aria-label="Stage ${i+1}">${i+1}</button>`).join('')}</div>
  <div class="prof"><div class="proftop"><h3>Stage ${pvStage}: ${x.name}</h3><span class="note">${num(x.km)} km · ${x.type} · ${num(x.up)} m D+</span></div>${ELE[key]?realProfile(ELE[key],key):'<div class="tbd">Profile TBD</div>'}</div>
  <dl class="pvstats"><div><dt>Total distance</dt><dd>${num(Math.round(total('km')))} km</dd></div><div><dt>Total climbing</dt><dd>${num(total('up'))} m D+</dd></div><div><dt>2026 winner</dt><dd>${d.winner}</dd></div></dl>
- <a class="hbtn pvgo" href="#${pvKey}">View race →</a></div>`;
+ <a class="hbtn pvgo" href="#${pvKey}">View race</a></div>`;
 }
-function pvOpen(k){pvKey=k;pvStage=1;pvDraw();dlg.showModal();document.documentElement.style.overflow='hidden'}
+function pvOpen(k){pvKey=k;pvStage=1;pvDraw();dlg.showModal();draw(dlg.querySelector('.plot>svg'),520,80);document.documentElement.style.overflow='hidden'}
 dlg.addEventListener('close',()=>document.documentElement.style.overflow='');
 dlg.addEventListener('click',e=>{
  if(e.target===dlg||e.target.closest('[data-close]')||e.target.closest('a[href^="#"]')){dlg.close();return}
- const b=e.target.closest('[data-pv]');if(b){pvStage=+b.dataset.pv;pvDraw();dlg.querySelector(`[data-pv="${pvStage}"]`).focus()}
+ const b=e.target.closest('[data-pv]');if(b){pvStage=+b.dataset.pv;pvDraw();draw(dlg.querySelector('.plot>svg'),360);dlg.querySelector(`[data-pv="${pvStage}"]`).focus()}
 });
 ['pointermove','pointerdown'].forEach(t=>dlg.addEventListener(t,readout));
 document.addEventListener('click',e=>{const b=e.target.closest('[data-preview]');if(b)pvOpen(b.dataset.preview)});
 ['pointermove','pointerdown'].forEach(t=>app.addEventListener(t,readout));
 app.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse')readout(e)});
+app.addEventListener('input',e=>{if(e.target.id==='fQ'){fQ=e.target.value;drawRiders()}});
 app.addEventListener('change',e=>{
  if(e.target.dataset.photo){addPhoto(e.target);return}
  const {id,value}=e.target;
  if(id==='fJump'&&value)document.getElementById('team'+value).scrollIntoView();
  if(id==='fMonth'){month=value;render()}
- if(id==='fTeam'||id==='fNat'){if(id==='fTeam')fTeam=value;else fNat=value;document.getElementById('rows').innerHTML=riderRows()}
+ if(id==='fKind'){kind=value;render()}
+ if(id==='fTeam'||id==='fNat'){if(id==='fTeam')fTeam=value;else fNat=value;drawRiders()}
 });
 app.addEventListener('click',e=>{
  const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.hs){pickStage(+b.dataset.hs);return}
+ if(b.dataset.sr){seasonPick=b.dataset.sr;app.querySelectorAll('[data-sr]').forEach(m=>m.setAttribute('aria-pressed',m===b));document.getElementById('sread').innerHTML=seasonInfo(CAL.find(c=>c.key===seasonPick));settle(document.getElementById('sread'));return}
  if(b.dataset.mode){mode=b.dataset.mode;render();return}
  if(b.dataset.month){calM+=+b.dataset.month;render();return}
  if(b.dataset.season){season=+b.dataset.season;render();return}
@@ -847,18 +1376,450 @@ q.addEventListener('keydown',e=>{if(e.key==='Enter'){const a=hits.querySelector(
 hits.addEventListener('click',e=>{if(e.target.closest('a')){hits.hidden=true;q.value=''}});
 addEventListener('popstate',()=>{route=location.hash.slice(1);hits.hidden=true;q.value='';render()});
 addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(h!==route){route=h;render()}});
-function pal(p){document.documentElement.dataset.palette=p;document.querySelectorAll('.sw button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.p===p));try{localStorage.setItem('pal',p)}catch(e){}}
-document.querySelector('.sw').addEventListener('click',e=>{if(e.target.dataset.p)pal(e.target.dataset.p)});
-let saved='p1';try{saved=localStorage.getItem('pal')||saved}catch(e){}
-if(!['p1','p2','p3','p4','p5'].includes(saved))saved='p1';
-pal(saved);
+document.documentElement.dataset.palette='p1';
 const modeBtn=document.getElementById('mode');
-function setMode(m){document.documentElement.dataset.mode=m;modeBtn.setAttribute('aria-checked',m==='dark');document.getElementById('modeText').textContent=m==='dark'?'White':'Dark';try{localStorage.setItem('mode',m)}catch(e){}}
+function setMode(m){document.documentElement.dataset.mode=m;modeBtn.setAttribute('aria-checked',m==='dark');document.getElementById('modeText').textContent=m==='dark'?'Light':'Dark';try{localStorage.setItem('theme',m)}catch(e){}}
 modeBtn.addEventListener('click',()=>setMode(document.documentElement.dataset.mode==='dark'?'light':'dark'));
-let m='light';try{m=localStorage.getItem('mode')||m}catch(e){}
+let m='dark';try{m=localStorage.getItem('theme')||m}catch(e){}
 setMode(m);render();
 
 // database values are written into the page as HTML, so strip markup characters and non-https links
 const clean=v=>typeof v==='string'?v.replace(/[<>"]/g,''):Array.isArray(v)?v.map(clean):v&&typeof v==='object'?Object.fromEntries(Object.entries(v).map(([k,x])=>[k,(k==='url'||k==='sourceUrl')&&!/^https:\/\//.test(x)?'':clean(x)])):v;
 </script>
+<script>
+// round 10: choreography. Content is visible by default; motion only plays on top of it.
+(()=>{
+const OUT='cubic-bezier(0.23,1,0.32,1)';
+const anim=(el,from,ms,delay=0,ease=OUT)=>el&&!calm.matches&&el.animate([from,{opacity:1,transform:'none',clipPath:'inset(0 0 0 0)'}],{duration:ms,delay,easing:ease,fill:'backwards'});
+// things below the fold arrive as a short wave when they are scrolled to
+const REVEAL='.shead,.sboard,.ncard,.duo .newsbox article,.moves tbody tr,.race,.mhead,.stages button,#app .prof,.sfav,.hl a,.rlist .rr,.side,.squad>div,.lineup,.jerseys>div,.cols>div:has(>table)';
+let io;
+function reveals(){
+ io?.disconnect();if(calm.matches||!window.IntersectionObserver)return;
+ io=new IntersectionObserver(es=>{
+  es.filter(e=>e.isIntersecting).forEach((e,i)=>{const el=e.target;io.unobserve(el);el.style.opacity='';
+   anim(el,{opacity:0,transform:'translateY(28px) scale(.98)'},560,Math.min(i,7)*55);
+   el.querySelectorAll('.spark').forEach(s=>anim(s,{clipPath:'inset(0 100% 0 0)'},900,Math.min(i,7)*55+150));
+   if(el.matches('.sboard'))el.querySelectorAll('.mk').forEach((m,k)=>m.animate([{opacity:0,scale:.4},{opacity:1,scale:1}],{duration:320,delay:150+k*18,easing:OUT,fill:'backwards'}));
+  });
+ },{rootMargin:'0px 0px -4% 0px'});
+ app.querySelectorAll(REVEAL).forEach(el=>{el.style.opacity='0';io.observe(el)});
+}
+addEventListener('beforeprint',()=>app.querySelectorAll('[style*="opacity"]').forEach(e=>e.style.opacity=''));
+function countUp(){
+ if(calm.matches)return;
+ app.querySelectorAll('.facts b,.rsum b').forEach(b=>{const end=+b.textContent;if(!/^\d+$/.test(b.textContent)||end<2)return;const t0=performance.now();
+  const step=t=>{const p=Math.min(1,(t-t0)/900);b.textContent=Math.round(end*(1-Math.pow(1-p,4)));if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)});
+ app.querySelectorAll('.bar i').forEach((el,i)=>{el.style.transformOrigin='left';el.animate([{transform:'scaleX(0)'},{transform:'none'}],{duration:700,delay:200+i*50,easing:OUT,fill:'backwards'})});
+}
+// countdown to the first day of the next race (the visitor's own midnight)
+let timer;
+function clock(){
+ clearInterval(timer);const box=app.querySelector('.hero .count'),c=upcoming()[0];if(!box||!c)return;
+ const end=new Date(2027,+c.from.slice(0,2)-1,+c.from.slice(3)).getTime();if(end<=Date.now())return;
+ box.className='clock';box.setAttribute('role','timer');box.setAttribute('aria-label','Time until '+c.name+' starts on '+day(c.from));
+ box.innerHTML=['days','hours','min','sec'].map(l=>`<div><b><i></i></b><span>${l}</span></div>`).join('');
+ const cells=[...box.querySelectorAll('i')];
+ const tickOnce=()=>{const s=Math.max(0,Math.floor((end-Date.now())/1000));[s/86400,s/3600%24,s/60%60,s%60].forEach((v,i)=>{const t=String(Math.floor(v)).padStart(2,'0'),el=cells[i];if(el.textContent===t)return;const first=!el.textContent;el.textContent=t;if(!first&&!calm.matches)el.animate([{transform:'translateY(100%)'},{transform:'none'}],{duration:260,easing:OUT})})};
+ tickOnce();timer=setInterval(tickOnce,1000);
+}
+// one rider on the chosen stage's road
+let raf=0;
+function rider(){
+ cancelAnimationFrame(raf);app.querySelectorAll('.rdot').forEach(d=>d.remove());
+ if(calm.matches)return;
+ const btn=app.querySelector('.strip button[aria-pressed="true"]')||app.querySelector('.strip button'),path=btn?.querySelector('.ln');if(!path)return;
+ const pts=path.getAttribute('d').slice(1).split('L').map(p=>p.split(' ').map(Number)),svg=path.ownerSVGElement;
+ const dot=document.createElement('span');dot.className='rdot';dot.setAttribute('aria-hidden','true');btn.append(dot);
+ let t0,i=0;
+ const step=t=>{if(!dot.isConnected)return;t0??=t;const x=((t-t0)%9000)/90;if(x<pts[i][0])i=0;while(i<pts.length-2&&pts[i+1][0]<x)i++;
+  const[a,ya]=pts[i],[b,yb]=pts[i+1],y=ya+(yb-ya)*Math.min(1,Math.max(0,(x-a)/((b-a)||1)));
+  dot.style.transform=`translate(${x/100*svg.clientWidth}px,${y/100*svg.clientHeight}px)`;raf=requestAnimationFrame(step)};
+ raf=requestAnimationFrame(step);
+}
+function ticker(){
+ const hero=app.querySelector('.hero');if(!hero||app.querySelector('.tick'))return;
+ const items=hidden=>upcoming().slice(0,10).map(c=>`<li${hidden?' aria-hidden="true"':''}><a href="#${c.key}"${hidden?' tabindex="-1"':''}><b>${c.name}</b><span>${when(c)}, ${c.country}</span></a></li>`).join('');
+ hero.insertAdjacentHTML('afterend',`<nav class="tick" aria-label="Next races"><ul>${items()}${items(true)}</ul></nav>`);
+}
+// route art on the race cards; last year's road, and says so, when 2027 is not out
+function art(){
+ app.querySelectorAll('.ncard').forEach(card=>{if(card.querySelector('.art'))return;const key=card.querySelector('h3 a').getAttribute('href').slice(1),c=CAL.find(x=>x.key===key);
+  let keys=routeKeys(c),old=false;
+  if(!keys.length){const pre=key==='c-tour-de-france'?'t':key==='algarve'?'':key;keys=Array.from({length:23},(_,i)=>pre+'2026-'+(i+1)).filter(k=>ELE[k]);old=true}
+  if(keys.length)card.querySelector('.nfavs').insertAdjacentHTML('beforebegin',`<div class="art">${spark(keys)}</div>${old?'<span class="artnote">2026 route</span>':''}`);
+ });
+}
+function masthead(){
+ const h=app.querySelector(':scope>.wrap>section:first-child>h2');
+ if(h&&(route==='races'||route==='riders'||route==='teams'))app.insertAdjacentHTML('afterbegin',`<div class="mast"><div class="wrap"><h1>${h.textContent}</h1></div></div>`);
+}
+function entrance(){
+ const h=app.querySelector('.hero h1 a,.band h1,.mast h1');
+ if(h){const words=h.textContent.split(' ');h.innerHTML=words.map(w=>`<span class="w"><i>${w}</i></span>`).join(' ');
+  h.querySelectorAll('.w>i').forEach((w,i)=>anim(w,{transform:'translateY(105%)'},760,80+i*90))}
+ anim(app.querySelector('.hero .nextlabel'),{opacity:0},400);
+ anim(app.querySelector('.hero .nexthead p:not(.nextlabel):not(.count)'),{opacity:0,transform:'translateY(12px)'},520,260);
+ app.querySelectorAll('.clock>div').forEach((d,i)=>anim(d,{opacity:0,transform:'translateY(20px) scale(.9)'},520,300+i*60));
+ app.querySelectorAll('.strip li>button>b,.strip li>button>span:not(.rdot)').forEach((e,i)=>anim(e,{opacity:0},400,500+i*30));
+ anim(app.querySelector('.hsinfo'),{opacity:0,transform:'translateY(24px)'},600,620);
+ app.querySelectorAll('.band .facts>div,.band .rsum .rgroup,.band .rid .face').forEach((e,i)=>anim(e,{opacity:0,transform:'translateY(18px)'},560,220+i*80));
+ anim(app.querySelector('.bandpic'),{clipPath:'inset(0 100% 0 0)'},1300,200);
+}
+function enhance(arrived){
+ masthead();ticker();art();clock();
+ if(arrived){entrance();countUp();reveals();if(view==='home')app.querySelectorAll('.strip svg').forEach((el,i)=>draw(el,800,200+i*90))}
+ rider();
+}
+const baseRender=render;
+render=function(){const was=view,had=app.querySelector('.mast h1')?.textContent;io?.disconnect();baseRender();enhance(was!==view)};
+const basePick=pickStage;
+pickStage=function(i){basePick(i);rider()};
+// header steps out of the way on the way down, returns on the way up
+const top=document.querySelector('.top');let last=scrollY;
+const size=()=>document.documentElement.style.setProperty('--hh',top.offsetHeight+'px');size();addEventListener('resize',size);
+addEventListener('scroll',()=>{const y=scrollY,away=y>260&&y>last&&!top.contains(document.activeElement);if(Math.abs(y-last)<6&&y>10)return;top.classList.toggle('away',away);top.classList.toggle('scrolled',y>10);document.documentElement.classList.toggle('navaway',away);last=y},{passive:true});
+top.addEventListener('focusin',()=>{top.classList.remove('away');document.documentElement.classList.remove('navaway')});
+addEventListener('pointermove',e=>{const c=e.target.closest?.('.ncard');if(!c)return;const r=c.getBoundingClientRect();c.style.setProperty('--mx',e.clientX-r.left+'px');c.style.setProperty('--my',e.clientY-r.top+'px')},{passive:true});
+enhance(true);
+})();
+</script>
+<style>
+/* round 14: light look with soft colours */
+:root{--c-sky:#E3ECF6;--d-sky:#2F5D85;--c-sand:#F7EBD0;--d-sand:#7E5A14;--c-sage:#E0EEDF;--d-sage:#356B45;--c-clay:#F9E2D8;--d-clay:#96462B}
+:root[data-palette="ice"]{--head:var(--c-sky);--deep:var(--d-sky)}
+:root[data-palette="ice"][data-sec="races"]{--head:var(--c-sand);--deep:var(--d-sand)}
+:root[data-palette="ice"][data-sec="riders"]{--head:var(--c-clay);--deep:var(--d-clay)}
+:root[data-palette="ice"][data-sec="teams"]{--head:var(--c-sage);--deep:var(--d-sage)}
+:root[data-palette="ice"] :is(.band,.mast){background:var(--head)}
+:root[data-palette="ice"] .band .facts>div+div b{color:var(--deep)}
+:root[data-palette="ice"] .band .bandpic .ln{stroke:var(--deep)}:root[data-palette="ice"] .band .bandpic .fill{fill:color-mix(in srgb,var(--deep) 12%,transparent)}
+:root[data-palette="ice"] .tick{background:var(--c-sand)}
+:root[data-palette="ice"] .ngrid>.ncard{--t:var(--c-sky);--k:var(--d-sky)}
+:root[data-palette="ice"] .ngrid>.ncard:nth-child(4n+2){--t:var(--c-sand);--k:var(--d-sand)}
+:root[data-palette="ice"] .ngrid>.ncard:nth-child(4n+3){--t:var(--c-sage);--k:var(--d-sage)}
+:root[data-palette="ice"] .ngrid>.ncard:nth-child(4n){--t:var(--c-clay);--k:var(--d-clay)}
+:root[data-palette="ice"] .ngrid>.ncard{background:var(--t);border-color:color-mix(in srgb,var(--k) 22%,var(--t))}
+:root[data-palette="ice"] .ngrid>.ncard .art .spark .ln{stroke:var(--k)}:root[data-palette="ice"] .ngrid>.ncard .art .spark .fill{fill:color-mix(in srgb,var(--k) 16%,transparent)}
+:root[data-palette="ice"] .ngrid>.ncard .nlink{color:var(--k)}:root[data-palette="ice"] .ngrid>.ncard .badge{background:var(--k);color:#fff}
+:root[data-palette="ice"] .ngrid>.ncard :is(.sub,.note){color:#3E4654}
+:root[data-palette="ice"] .duo .newsbox article:first-child{background:var(--c-sage);border-color:transparent}
+:root[data-palette="ice"] .cols table.moves tr{border-color:transparent;background:var(--c-sky)}
+:root[data-palette="ice"] .cols table.moves tr:nth-child(4n+2){background:var(--c-sand)}:root[data-palette="ice"] .cols table.moves tr:nth-child(4n+3){background:var(--c-sage)}:root[data-palette="ice"] .cols table.moves tr:nth-child(4n){background:var(--c-clay)}
+:root[data-palette="ice"] .squad>div:nth-child(4n+1) .face{background:var(--c-sky)!important}:root[data-palette="ice"] .squad>div:nth-child(4n+2) .face{background:var(--c-sand)!important}
+:root[data-palette="ice"] .squad>div:nth-child(4n+3) .face{background:var(--c-sage)!important}:root[data-palette="ice"] .squad>div:nth-child(4n) .face{background:var(--c-clay)!important}
+:root[data-palette="ice"] footer.wrap{background:var(--c-sand)}
+</style>
+<script>
+/* light is the default; the Dark switch pairs with the dark version of the same blue */
+(()=>{const r=document.documentElement,btn=document.getElementById('mode');
+const pal=()=>{r.dataset.palette=r.dataset.mode==='dark'?'sky':'ice'};
+const sec=()=>{const h=location.hash.slice(1);r.dataset.sec=/^(r-|riders)/.test(h)?'riders':/^(t-|teams)/.test(h)?'teams':/^(c-|races|calendar|tdf)/.test(h)?'races':'home'};
+new MutationObserver(pal).observe(r,{attributes:true,attributeFilter:['data-mode']});
+addEventListener('hashchange',sec);sec();
+let saved;try{saved=localStorage.getItem('look')}catch(e){}
+if((r.dataset.mode==='dark')!==(saved==='dark'))btn.click();
+pal();btn.addEventListener('click',()=>{try{localStorage.setItem('look',r.dataset.mode==='dark'?'dark':'light')}catch(e){}})})();
+</script>
+<style>
+/* round 16: one solid white-and-blue system. No per-section or rotating colours. */
+:root[data-palette="ice"]{--c-sky:var(--c-sky);--c-sand:var(--c-sky);--c-sage:var(--c-sky);--c-clay:var(--c-sky);--d-sky:var(--d-sky);--d-sand:var(--d-sky);--d-sage:var(--d-sky);--d-clay:var(--d-sky)}
+:root[data-palette="ice"] .ngrid>.ncard:not(:first-child){background:#fff;border-color:#D8E1EC}
+:root[data-palette="ice"] .ngrid>.ncard:first-child{background:var(--c-sky);border-color:#C5D5E6}
+:root[data-palette="ice"] .cols table.moves tr:nth-child(n){background:#fff;border-color:#D8E1EC}
+:root[data-palette="ice"] .duo .newsbox article:first-child{background:var(--c-sky)}
+:root[data-palette="ice"] :is(.tick,footer.wrap){background:#fff}
 
+/* Blue and navy: navy holds the big moments */
+:root[data-palette="ice"][data-block] :is(.tick,footer.wrap,.ngrid>.ncard:first-child,.duo .newsbox article:first-child){background:var(--block);border-color:var(--block);color:#fff}
+:root[data-palette="ice"][data-block] .tick a,:root[data-palette="ice"][data-block] footer.wrap *,:root[data-palette="ice"][data-block] .duo .newsbox article:first-child *,:root[data-palette="ice"][data-block] .ngrid>.ncard:first-child :is(h3,.sub,.note,a,.pvbtn,.nlink){color:#fff}
+:root[data-palette="ice"][data-block] .ngrid>.ncard:first-child :is(.nfavs,.pvbtn){border-color:#ffffff40}
+:root[data-palette="ice"][data-block] .ngrid>.ncard:first-child .badge{background:#fff;color:var(--block)}
+:root[data-palette="ice"][data-block] .ngrid>.ncard:first-child .art .spark .ln{stroke:#A9C7E4}:root[data-palette="ice"][data-block] .ngrid>.ncard:first-child .art .spark .fill{fill:#A9C7E429}
+
+/* Blue and sand: one warm neutral for the quiet surfaces */
+:root[data-palette="ice"][data-set="sand"] :is(.tick,footer.wrap,.duo .newsbox article:first-child){background:#F4EEE2}
+:root[data-palette="ice"][data-set="sand"]{--page:#FBF9F5}
+
+/* Blue and orange: the brand orange only where you act or look first */
+:root[data-palette="ice"][data-set="orange"] .clock>div:first-child{background:#B9481F}
+:root[data-palette="ice"][data-set="orange"] .hero .nextlabel,:root[data-palette="ice"][data-set="orange"] .ngrid .nlink{color:#B9481F}
+:root[data-palette="ice"][data-set="orange"] .nextlabel::before{background:#B9481F}
+:root[data-palette="ice"][data-set="orange"] .hero .hsgo{background:#B9481F;color:#fff}
+:root[data-palette="ice"][data-set="orange"] .ngrid .badge{background:#B9481F;color:#fff}
+:root[data-palette="ice"][data-set="orange"] .strip button[aria-pressed="true"] .ln{stroke:#B9481F}
+:root[data-palette="ice"][data-set="orange"] .strip button[aria-pressed="true"] .fill{fill:#B9481F33}
+:root[data-palette="ice"][data-set="orange"] .strip button[aria-pressed="true"] svg{border-bottom-color:#B9481F}
+
+.looks{position:fixed;z-index:40;left:50%;bottom:calc(12px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);display:flex;gap:4px;width:max-content;max-width:calc(100% - 24px);overflow-x:auto;scrollbar-width:none;padding:6px;border-radius:99px;background:#fff;border:1px solid #10172018;box-shadow:0 12px 32px -10px rgb(16 23 32/.35)}
+.looks button{flex:none;display:flex;align-items:center;gap:8px;min-height:38px;padding:0 14px;border:0;border-radius:99px;background:none;color:#101720;font-size:13px;font-weight:700;font-family:inherit;white-space:nowrap;cursor:pointer;transition:transform .16s var(--ease-out),background-color .16s ease}
+.looks button:active{transform:scale(.97)}
+.looks button[aria-pressed="true"]{background:#101720;color:#fff}
+.looks i{width:16px;height:16px;border-radius:50%;box-shadow:0 0 0 1px #10172030;background:linear-gradient(90deg,#2F5D85 50%,var(--x) 50%)}
+:root[data-mode="dark"] .looks{display:none}
+body{padding-bottom:72px}
+</style>
+<style>
+/* round 18: back to the blue base (round 16), plus ONE companion colour to share the page with the blue */
+:root[data-palette="ice"][data-set="coral"]{--x:#B23A22;--xt:#FCE7E1;--xs:#F08A72;--xon:#1D0E0A}
+:root[data-palette="ice"][data-set="yellow"]{--x:#7A5A00;--xt:#FDF0BF;--xs:#F5C84C;--xon:#1D1604}
+:root[data-palette="ice"][data-set="green"]{--x:#1F6B4A;--xt:#E0F1E7;--xs:#7FCBA4;--xon:#06180F}
+:root[data-palette="ice"][data-block]{--x:#B23A22;--xt:#FCE7E1;--xs:#F08A72;--xon:#1D0E0A}
+:root[data-palette="ice"][data-set] :is(.tick,.clock>div:first-child){background:var(--xs);border-color:var(--xs);color:var(--xon)}
+:root[data-palette="ice"][data-set] .tick a,:root[data-palette="ice"][data-set] .tick a:hover,:root[data-palette="ice"][data-set] .hero .clock>div:first-child :is(b,span,small){color:var(--xon)}
+:root[data-palette="ice"][data-set] .hero .nextlabel,:root[data-palette="ice"][data-set] .ngrid .nlink,:root[data-palette="ice"][data-set] .band .facts>div+div b{color:var(--x)}
+:root[data-palette="ice"][data-set] .nextlabel::before{background:var(--x)}
+:root[data-palette="ice"][data-set] .ngrid>.ncard:first-child{background:var(--xt);border-color:var(--xs)}
+:root[data-palette="ice"][data-set] .ngrid .badge{background:var(--x);color:#fff}
+:root[data-palette="ice"][data-set] .strip button[aria-pressed="true"] .ln{stroke:var(--x)}
+:root[data-palette="ice"][data-set] .strip button[aria-pressed="true"] .fill{fill:color-mix(in srgb,var(--xs) 45%,transparent)}
+:root[data-palette="ice"][data-set] .strip button[aria-pressed="true"] svg{border-bottom-color:var(--x)}
+:root[data-palette="ice"][data-set] .ngrid>.ncard:first-child .art .spark .ln{stroke:var(--x)}:root[data-palette="ice"][data-set] .ngrid>.ncard:first-child .art .spark .fill{fill:color-mix(in srgb,var(--xs) 30%,transparent)}
+:root[data-palette="ice"][data-set] .duo .newsbox article:first-child{background:var(--xt)}
+:root[data-palette="ice"][data-set] footer.wrap{background:var(--xt)}
+:root[data-palette="ice"][data-set] .cols table.moves tr:nth-child(n) td:last-child b{color:var(--x)}
+:root[data-palette="ice"][data-set] .squad>div:nth-child(even) .face{background:var(--xt)!important}
+:root[data-palette="ice"][data-set] .top .tabs [aria-current]{box-shadow:none;border-color:var(--x)}
+/* navy version: navy holds the big blocks, coral stays for the accents */
+:root[data-palette="ice"][data-block] :is(.ngrid>.ncard:first-child,footer.wrap,.duo .newsbox article:first-child){background:var(--block);border-color:var(--block);color:#fff}
+:root[data-palette="ice"][data-block] footer.wrap *,:root[data-palette="ice"][data-block] .duo .newsbox article:first-child *,:root[data-palette="ice"][data-block] .ngrid>.ncard:first-child :is(h3,.sub,.note,a,.pvbtn,.nlink){color:#fff}
+:root[data-palette="ice"][data-block] .ngrid>.ncard:first-child :is(.nfavs,.pvbtn){border-color:#ffffff40}
+:root[data-palette="ice"][data-block] .ngrid>.ncard:first-child .badge{background:var(--xs);color:var(--xon)}
+:root[data-palette="ice"][data-block] .ngrid>.ncard:first-child .art .spark .ln{stroke:var(--xs)}
+.looks i{background:linear-gradient(90deg,var(--a) 50%,var(--b) 50%)}
+</style>
+<style>
+/* round 20: palettes only, same layout as round 18 */
+:root[data-palette="ice"][data-set="coral"]{--c-sky:#E6EDF5;--d-sky:#2F5D85;--c-sand:#E6EDF5;--d-sand:#2F5D85;--c-sage:#E6EDF5;--d-sage:#2F5D85;--c-clay:#E6EDF5;--d-clay:#2F5D85;--x:#B23A22;--xt:#FCE7E1;--xs:#F08A72;--xon:#1D0E0A;--block:#1B3654;--pop:#2F5D85;--accent:#2F5D85;--data:#2F5D85;--hi:color-mix(in srgb,#2F5D85 10%,#fff);--k3:#2F5D85;--lg-r:#2F5D85;--lg-l:#2F5D85;--lg-d1:#2F5D85;--lg-d2:color-mix(in srgb,#2F5D85 65%,#fff);--lg-d3:color-mix(in srgb,#2F5D85 40%,#fff)}
+:root[data-palette="ice"][data-set="navy"]{--c-sky:#E6EDF5;--d-sky:#2F5D85;--c-sand:#E6EDF5;--d-sand:#2F5D85;--c-sage:#E6EDF5;--d-sage:#2F5D85;--c-clay:#E6EDF5;--d-clay:#2F5D85;--x:#B23A22;--xt:#FCE7E1;--xs:#F08A72;--xon:#1D0E0A;--block:#1B3654;--pop:#2F5D85;--accent:#2F5D85;--data:#2F5D85;--hi:color-mix(in srgb,#2F5D85 10%,#fff);--k3:#2F5D85;--lg-r:#2F5D85;--lg-l:#2F5D85;--lg-d1:#2F5D85;--lg-d2:color-mix(in srgb,#2F5D85 65%,#fff);--lg-d3:color-mix(in srgb,#2F5D85 40%,#fff)}
+:root[data-palette="ice"][data-set="cobalt"]{--c-sky:#EBEFFC;--d-sky:#2347C5;--c-sand:#EBEFFC;--d-sand:#2347C5;--c-sage:#EBEFFC;--d-sage:#2347C5;--c-clay:#EBEFFC;--d-clay:#2347C5;--x:#B8361F;--xt:#FDE9E3;--xs:#FF9478;--xon:#200C07;--block:#1B2F82;--pop:#2347C5;--accent:#2347C5;--data:#2347C5;--hi:color-mix(in srgb,#2347C5 10%,#fff);--k3:#2347C5;--lg-r:#2347C5;--lg-l:#2347C5;--lg-d1:#2347C5;--lg-d2:color-mix(in srgb,#2347C5 65%,#fff);--lg-d3:color-mix(in srgb,#2347C5 40%,#fff)}
+:root[data-palette="ice"][data-set="indigo"]{--c-sky:#EDECF8;--d-sky:#453C9C;--c-sand:#EDECF8;--d-sand:#453C9C;--c-sage:#EDECF8;--d-sage:#453C9C;--c-clay:#EDECF8;--d-clay:#453C9C;--x:#8F480A;--xt:#FDEBD9;--xs:#FFB26B;--xon:#221102;--block:#241F57;--pop:#453C9C;--accent:#453C9C;--data:#453C9C;--hi:color-mix(in srgb,#453C9C 10%,#fff);--k3:#453C9C;--lg-r:#453C9C;--lg-l:#453C9C;--lg-d1:#453C9C;--lg-d2:color-mix(in srgb,#453C9C 65%,#fff);--lg-d3:color-mix(in srgb,#453C9C 40%,#fff)}
+:root[data-palette="ice"][data-set="petrol"]{--c-sky:#E5F0F2;--d-sky:#156071;--c-sand:#E5F0F2;--d-sand:#156071;--c-sage:#E5F0F2;--d-sage:#156071;--c-clay:#E5F0F2;--d-clay:#156071;--x:#AE3B25;--xt:#FCE8E2;--xs:#FF9479;--xon:#200C07;--block:#0D3A45;--pop:#156071;--accent:#156071;--data:#156071;--hi:color-mix(in srgb,#156071 10%,#fff);--k3:#156071;--lg-r:#156071;--lg-l:#156071;--lg-d1:#156071;--lg-d2:color-mix(in srgb,#156071 65%,#fff);--lg-d3:color-mix(in srgb,#156071 40%,#fff)}
+:root[data-palette="ice"][data-set="lime"]{--c-sky:#E9EDF5;--d-sky:#2A4674;--c-sand:#E9EDF5;--d-sand:#2A4674;--c-sage:#E9EDF5;--d-sage:#2A4674;--c-clay:#E9EDF5;--d-clay:#2A4674;--x:#4A6108;--xt:#EFF7D2;--xs:#C8E64C;--xon:#151C02;--block:#121F3A;--pop:#2A4674;--accent:#2A4674;--data:#2A4674;--hi:color-mix(in srgb,#2A4674 10%,#fff);--k3:#2A4674;--lg-r:#2A4674;--lg-l:#2A4674;--lg-d1:#2A4674;--lg-d2:color-mix(in srgb,#2A4674 65%,#fff);--lg-d3:color-mix(in srgb,#2A4674 40%,#fff)}
+.looks{border-radius:24px;flex-wrap:wrap;justify-content:center;width:max-content;max-width:min(620px,calc(100% - 20px))}
+@media (max-width:600px){.looks{flex-wrap:nowrap;justify-content:flex-start;width:calc(100% - 20px);border-radius:99px}}
+body{padding-bottom:120px}
+</style>
+<style>
+/* round 19: three modern layouts on the two palettes the team kept (coral, navy) */
+:root[data-palette="ice"][data-set][data-layout="bento"]{--deep:#2F5D85;--hot:#FFB4A2;--R:28px}
+:root[data-palette="ice"][data-set][data-layout="bento"].unused{--deep:#14294A;--hot:#F79A84}
+:root[data-palette="ice"][data-set][data-layout="bento"] body{background:#F6F8FB}
+/* floating glass header, content scrolls under it */
+:root[data-palette="ice"][data-set][data-layout="bento"] .top{background:transparent!important;border:0!important;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none;padding-top:10px;position:sticky;top:env(safe-area-inset-top,0px)}
+:root[data-palette="ice"][data-set][data-layout="bento"] .top>.wrap{background:rgb(255 255 255/.74);backdrop-filter:blur(22px) saturate(180%);-webkit-backdrop-filter:blur(22px) saturate(180%);border:1px solid rgb(16 23 32/.07);border-radius:99px;box-shadow:0 10px 34px -16px rgb(16 30 60/.35);width:min(1320px,calc(100% - 24px));padding-block:8px;padding-inline:24px}
+:root[data-palette="ice"][data-set][data-layout="bento"] .top.away{transform:translateY(calc(-100% - 16px))}
+:root[data-palette="ice"][data-set][data-layout="bento"] h2{font-size:clamp(36px,5vw,68px);letter-spacing:-.04em;line-height:1}
+@media (max-width:700px){:root[data-palette="ice"][data-set][data-layout="bento"] .top>.wrap{border-radius:24px;padding-inline:14px}}
+@media (prefers-reduced-transparency:reduce){:root[data-palette="ice"][data-set][data-layout="bento"] .top>.wrap{background:#fff;backdrop-filter:none}}
+
+/* ---------- BENTO ---------- */
+:root[data-palette="ice"][data-set][data-layout="bento"] .hero{background:transparent;min-height:0;padding-block:14px 30px}
+:root[data-palette="ice"][data-set][data-layout="bento"] .hero .wrap{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:12px;align-items:stretch}
+:root[data-palette="ice"][data-set][data-layout="bento"] .hero :is(.nexthead,.heroside){display:contents}
+:root[data-palette="ice"][data-set][data-layout="bento"] .hero .nexthead>div:first-child{grid-column:1/9;grid-row:1;display:flex;flex-direction:column;justify-content:flex-end;min-height:360px;padding:clamp(24px,3.4vw,48px);border-radius:var(--R);background:var(--c-sky)}
+:root[data-palette="ice"][data-set][data-layout="bento"] .hero h1{font-size:clamp(48px,7.6vw,118px);line-height:.94;margin-block:14px}
+:root[data-palette="ice"][data-set][data-layout="bento"] .hero .clock{grid-column:9/13;grid-row:1;display:grid;grid-template-columns:repeat(3,1fr);align-content:center;margin:0;padding:22px;gap:8px;border-radius:var(--R);background:var(--deep)}
+:root[data-palette="ice"][data-set][data-layout="bento"] .hero .clock>div{background:#ffffff14;border:0;min-width:0}
+:root[data-palette="ice"][data-set][data-layout="bento"] .hero .clock>div:first-child{grid-column:1/-1;background:transparent;padding:0 0 12px}
+:root[data-palette="ice"][data-set][data-layout="bento"] .hero .clock>div:first-child b{font-size:150px;line-height:160px;height:160px;color:var(--xs)}
+:root[data-palette="ice"][data-set][data-layout="bento"] .hero .clock :is(b,span){color:#fff}
+:root[data-palette="ice"][data-set][data-layout="bento"] .hero .clock>div:first-child span{color:#fff;font-size:16px}
+:root[data-palette="ice"][data-set][data-layout="bento"] .hero .strip{grid-column:1/9;grid-row:2;margin:0;padding:22px;border-radius:var(--R);background:#fff;border:1px solid #E1E7EF}
+:root[data-palette="ice"][data-set][data-layout="bento"] .hsinfo{grid-column:9/13;grid-row:2;margin:0;flex-direction:column;align-items:flex-start;justify-content:center;padding:28px;border-radius:var(--R);background:var(--xt);border:0}
+:root[data-palette="ice"][data-set][data-layout="bento"] .hsinfo .hsfavs{flex-direction:column;align-items:flex-start;display:flex;gap:10px}
+:root[data-palette="ice"][data-set][data-layout="bento"] .alsolink{grid-column:1/-1;grid-row:3;display:flex;gap:12px;border:0;padding:14px 24px;border-radius:99px;background:#fff;border:1px solid #E1E7EF;color:#101720}
+:root[data-palette="ice"][data-set][data-layout="bento"] :is(.band,.mast){margin:14px 12px 0;border-radius:var(--R)}
+:root[data-palette="ice"][data-set][data-layout="bento"] .ncard,:root[data-palette="ice"][data-set][data-layout="bento"] .sboard,:root[data-palette="ice"][data-set][data-layout="bento"] .duo .newsbox article,:root[data-palette="ice"][data-set][data-layout="bento"] .cols table.moves tr{border-radius:var(--R)}
+
+
+:root[data-palette="ice"][data-set][data-layout="bento"]{--deep:var(--block)}
+:root[data-palette="ice"][data-set][data-layout="bento"] .hero .nexthead>div:first-child{min-height:310px}
+:root[data-palette="ice"][data-set][data-layout="bento"] .hero .clock>div:first-child b{font-size:124px;line-height:132px;height:132px}
+:root[data-palette="ice"][data-set][data-layout="bento"] .hero .strip svg{height:170px}
+:root[data-palette="ice"][data-set][data-layout="bento"] .hsinfo{justify-content:flex-start;align-content:flex-start;flex-wrap:nowrap;background:var(--yt)}
+:root[data-palette="ice"][data-set][data-layout="bento"] .hsinfo>*{flex:none;margin:0}
+@media (max-width:900px){
+:root[data-palette="ice"][data-set][data-layout="bento"] .hero .wrap{display:flex;flex-direction:column;gap:12px}
+:root[data-palette="ice"][data-set][data-layout="bento"] .hero .wrap>*,:root[data-palette="ice"][data-set][data-layout="bento"] .hero .nexthead>div:first-child,:root[data-palette="ice"][data-set][data-layout="bento"] .hero .clock,:root[data-palette="ice"][data-set][data-layout="bento"] .alsolink{flex:none}
+:root[data-palette="ice"][data-set][data-layout="bento"] .hero .nexthead>div:first-child{min-height:0;padding-block:28px}
+:root[data-palette="ice"][data-set][data-layout="bento"] .hero .strip{padding:14px;width:100%}
+:root[data-palette="ice"][data-set][data-layout="bento"] .hero .clock>div:first-child b{font-size:96px;line-height:104px;height:104px}
+:root[data-palette="ice"][data-set][data-layout="bento"] .alsolink{border-radius:20px}
+}
+
+/* round 21: three colours each, by role (main, accent, third) on white */
+:root[data-palette="ice"][data-set="sun"]{--c-sky:#E6EDF5;--d-sky:#2F5D85;--c-sand:#E6EDF5;--d-sand:#2F5D85;--c-sage:#E6EDF5;--d-sage:#2F5D85;--c-clay:#E6EDF5;--d-clay:#2F5D85;--x:#7A5A00;--xt:#FDF0BF;--xs:#F5C84C;--xon:#1D1604;--y:#1F6B4A;--yt:#E0F1E7;--ys:#8FD3B0;--yon:#06180F;--block:#1B3654;--pop:#2F5D85;--accent:#2F5D85;--data:#2F5D85;--hi:color-mix(in srgb,#2F5D85 10%,#fff);--k3:#2F5D85;--lg-r:#2F5D85;--lg-l:#F5C84C;--lg-d1:#2F5D85;--lg-d2:#F5C84C;--lg-d3:#8FD3B0}
+:root[data-palette="ice"][data-set="volt"]{--c-sky:#EBEFFC;--d-sky:#2347C5;--c-sand:#EBEFFC;--d-sand:#2347C5;--c-sage:#EBEFFC;--d-sage:#2347C5;--c-clay:#EBEFFC;--d-clay:#2347C5;--x:#4A6108;--xt:#EFF7D2;--xs:#C8E64C;--xon:#151C02;--y:#0B6484;--yt:#DFF3FA;--ys:#8AD6EE;--yon:#04202B;--block:#17286E;--pop:#2347C5;--accent:#2347C5;--data:#2347C5;--hi:color-mix(in srgb,#2347C5 10%,#fff);--k3:#2347C5;--lg-r:#2347C5;--lg-l:#C8E64C;--lg-d1:#2347C5;--lg-d2:#C8E64C;--lg-d3:#8AD6EE}
+:root[data-palette="ice"][data-set="dusk"]{--c-sky:#EDECF8;--d-sky:#453C9C;--c-sand:#EDECF8;--d-sand:#453C9C;--c-sage:#EDECF8;--d-sage:#453C9C;--c-clay:#EDECF8;--d-clay:#453C9C;--x:#8F480A;--xt:#FDEBD9;--xs:#FFB26B;--xon:#221102;--y:#16685A;--yt:#DEF2EC;--ys:#86D5C2;--yon:#05201A;--block:#241F57;--pop:#453C9C;--accent:#453C9C;--data:#453C9C;--hi:color-mix(in srgb,#453C9C 10%,#fff);--k3:#453C9C;--lg-r:#453C9C;--lg-l:#FFB26B;--lg-d1:#453C9C;--lg-d2:#FFB26B;--lg-d3:#86D5C2}
+:root[data-palette="ice"][data-set="sea"]{--c-sky:#E5F0F2;--d-sky:#156071;--c-sand:#E5F0F2;--d-sand:#156071;--c-sage:#E5F0F2;--d-sage:#156071;--c-clay:#E5F0F2;--d-clay:#156071;--x:#815300;--xt:#FDEFCB;--xs:#F2B53C;--xon:#1F1300;--y:#2A5A99;--yt:#E4EEFB;--ys:#9CC4F2;--yon:#08182C;--block:#0D3A45;--pop:#156071;--accent:#156071;--data:#156071;--hi:color-mix(in srgb,#156071 10%,#fff);--k3:#156071;--lg-r:#156071;--lg-l:#F2B53C;--lg-d1:#156071;--lg-d2:#F2B53C;--lg-d3:#9CC4F2}
+:root[data-palette="ice"][data-set="berry"]{--c-sky:#E9EDF5;--d-sky:#2A4674;--c-sand:#E9EDF5;--d-sand:#2A4674;--c-sage:#E9EDF5;--d-sage:#2A4674;--c-clay:#E9EDF5;--d-clay:#2A4674;--x:#A8215A;--xt:#FCE4EE;--xs:#D6336C;--xon:#FFFFFF;--y:#0B6484;--yt:#DFF3FA;--ys:#8AD6EE;--yon:#04202B;--block:#121F3A;--pop:#2A4674;--accent:#2A4674;--data:#2A4674;--hi:color-mix(in srgb,#2A4674 10%,#fff);--k3:#2A4674;--lg-r:#2A4674;--lg-l:#D6336C;--lg-d1:#2A4674;--lg-d2:#D6336C;--lg-d3:#8AD6EE}
+:root[data-palette="ice"][data-set="forest"]{--c-sky:#E6F0EB;--d-sky:#1F5C45;--c-sand:#E6F0EB;--d-sand:#1F5C45;--c-sage:#E6F0EB;--d-sage:#1F5C45;--c-clay:#E6F0EB;--d-clay:#1F5C45;--x:#7A5A00;--xt:#FDF0BF;--xs:#F5C84C;--xon:#1D1604;--y:#2A5A99;--yt:#E4EEFB;--ys:#9CC4F2;--yon:#08182C;--block:#123B2C;--pop:#1F5C45;--accent:#1F5C45;--data:#1F5C45;--hi:color-mix(in srgb,#1F5C45 10%,#fff);--k3:#1F5C45;--lg-r:#1F5C45;--lg-l:#F5C84C;--lg-d1:#1F5C45;--lg-d2:#F5C84C;--lg-d3:#9CC4F2}
+:root:root:root:root[data-palette="ice"][data-set] .tick{background:var(--ys);border-color:var(--ys);color:var(--yon)}:root:root:root:root[data-palette="ice"][data-set] .tick :is(a,a:hover,b,span){color:var(--yon)}
+:root:root:root:root[data-palette="ice"][data-set] .hero .nextlabel{color:var(--y)}:root:root:root:root[data-palette="ice"][data-set] .nextlabel::before{background:var(--y)}
+:root:root:root:root[data-palette="ice"][data-set] .alsolink{border-left-color:var(--ys)}
+:root:root:root:root[data-palette="ice"][data-set] .ngrid>.ncard:not(:first-child) .badge{background:var(--yt);color:var(--y)}
+:root:root:root:root[data-palette="ice"][data-set] .ngrid>.ncard:not(:first-child) .art .spark .ln{stroke:var(--y)}:root:root:root:root[data-palette="ice"][data-set] .ngrid>.ncard:not(:first-child) .art .spark .fill{fill:color-mix(in srgb,var(--ys) 35%,transparent)}
+:root:root:root:root[data-palette="ice"][data-set] .duo .newsbox article:first-child{background:var(--yt);border-color:var(--ys);color:#101720}
+:root:root:root:root[data-palette="ice"][data-set] .duo .newsbox article:first-child *{color:#101720}
+:root:root:root:root[data-palette="ice"][data-set] .squad>div:nth-child(3n+2) .face{background:var(--yt)!important}:root:root:root:root[data-palette="ice"][data-set] .squad>div:nth-child(3n) .face{background:var(--xt)!important}
+.looks{border-radius:24px;flex-direction:column;align-items:center;gap:4px;width:max-content;max-width:calc(100% - 20px);overflow:visible}
+.looks [role="group"]{display:flex;flex-wrap:wrap;justify-content:center;gap:4px}
+.looks i{background:linear-gradient(90deg,var(--a) 50%,var(--b) 50%)}
+.looks .hide{position:absolute;top:-14px;right:10px;min-height:28px;padding:0 12px;background:#fff;border:1px solid #10172022}
+.looks.min{background:none;border:0;box-shadow:none}.looks.min [role="group"]{display:none}.looks.min .hide{position:static;min-height:40px;box-shadow:0 8px 24px -10px #10172070}
+@media (max-width:700px){.looks{width:calc(100% - 20px)}.looks [role="group"]{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;width:100%;scrollbar-width:none}.looks{flex-wrap:nowrap}}
+body{padding-bottom:150px}
+</style>
+<style>
+/* round 22: simplified. White and neutrals, one main colour, and the accent in three places only:
+   the countdown days, the selected stage and the featured race profile. */
+:root:root:root:root:root[data-palette="ice"][data-set]{--x:var(--d-sky);--xt:var(--c-sky);--y:var(--d-sky);--yt:var(--c-sky);--ys:var(--c-sky);--yon:#101720;--lg-l:var(--d-sky);--lg-d2:color-mix(in srgb,var(--d-sky) 65%,#fff);--lg-d3:color-mix(in srgb,var(--d-sky) 40%,#fff)}
+:root:root:root:root:root[data-palette="ice"][data-set] .tick{background:#fff;border-block:1px solid #E1E7EF;color:#545D6B}
+:root:root:root:root:root[data-palette="ice"][data-set] .tick :is(a,a:hover,b){color:#101720}:root:root:root:root:root[data-palette="ice"][data-set] .tick span{color:#545D6B}
+:root:root:root:root:root[data-palette="ice"][data-set] .alsolink{border-left-color:#C9D1DD}
+:root:root:root:root:root[data-palette="ice"][data-set] .strip button[aria-pressed="true"] .ln{stroke:var(--block)}
+:root:root:root:root:root[data-palette="ice"][data-set] .strip button[aria-pressed="true"] svg{border-bottom-color:var(--block)}
+:root:root:root:root:root[data-palette="ice"][data-set] .strip button[aria-pressed="true"] .fill{fill:color-mix(in srgb,var(--xs) 70%,transparent)}
+:root:root:root:root:root[data-palette="ice"][data-set] .ngrid>.ncard:not(:first-child) .badge{background:#EEF1F5;color:#3E4654}
+:root:root:root:root:root[data-palette="ice"][data-set] .ngrid>.ncard:not(:first-child) .art .spark .ln{stroke:#8A94A6}
+:root:root:root:root:root[data-palette="ice"][data-set] .ngrid>.ncard:not(:first-child) .art .spark .fill{fill:#8A94A61f}
+:root:root:root:root:root[data-palette="ice"][data-set] .duo .newsbox article:first-child{background:#fff;border-color:#E1E7EF}
+:root:root:root:root:root[data-palette="ice"][data-set] .cols table.moves tr:nth-child(n) td:last-child b{color:var(--d-sky)}
+:root:root:root:root:root[data-palette="ice"][data-set] .squad>div:nth-child(n) .face{background:var(--c-sky)!important}
+:root:root:root:root:root[data-palette="ice"][data-set][data-layout="bento"] .hsinfo{background:#fff;border:1px solid #E1E7EF}
+</style>
+<style>
+/* ---- final: cobalt and lime, current layout, floating top bar ---- */
+:root{--lime:#C8E64C;--lime-ink:#151C02}
+body{padding-bottom:0}
+:root:root[data-palette] .top{background:transparent!important;border:0!important;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none;padding-top:10px;position:sticky;top:env(safe-area-inset-top,0px)}
+:root:root[data-palette] .top>.wrap{background:rgb(255 255 255/.76);backdrop-filter:blur(22px) saturate(180%);-webkit-backdrop-filter:blur(22px) saturate(180%);border:1px solid rgb(16 23 32/.07);border-radius:99px;box-shadow:0 10px 34px -16px rgb(16 30 60/.35);width:min(1320px,calc(100% - 24px));padding-block:8px;padding-inline:24px}
+:root:root[data-palette][data-mode="dark"] .top>.wrap{background:rgb(21 29 69/.78);border-color:rgb(255 255 255/.1)}
+:root:root[data-palette] .top.away{transform:translateY(calc(-100% - 16px))}
+@media (max-width:700px){:root:root[data-palette] .top>.wrap{border-radius:24px;padding-inline:14px}}
+@media (prefers-reduced-transparency:reduce){:root:root[data-palette] .top>.wrap{background:#fff;backdrop-filter:none}:root:root[data-palette][data-mode="dark"] .top>.wrap{background:#151D45}}
+:root:root[data-palette] .top .lg-l{fill:var(--lime)}
+:root:root[data-palette] .brand .lg-l{fill:var(--lime)}
+
+/* lime on the inner pages: secondary, used as on the homepage (the key number and the current choice) */
+:root:root:root:root:root[data-palette="ice"][data-set]:not([data-sec="home"]) .mast h1 .w:last-child>i{box-shadow:inset 0 -.14em 0 var(--lime)}
+:root:root:root:root:root[data-palette="ice"][data-set]:not([data-sec="home"]) .band .wrap>.facts>div+div b,:root:root:root:root:root[data-palette="ice"][data-set]:not([data-sec="home"]) .band .rgroup .facts>div:first-child b{display:block;width:max-content;background:var(--lime);color:var(--lime-ink);border-radius:10px;padding:0 .22em}
+:root:root:root:root:root[data-palette="ice"][data-set]:not([data-sec="home"]) .tabs button[aria-current],:root:root:root:root:root[data-palette="ice"][data-set]:not([data-sec="home"]) .tabs button[aria-pressed="true"]{box-shadow:inset 0 -4px 0 var(--lime);border-bottom-color:var(--lime)}
+:root:root:root:root:root[data-palette="ice"][data-set]:not([data-sec="home"]) .filters button.pill[aria-pressed="true"]{background:var(--lime);color:var(--lime-ink);border-color:var(--lime)}
+:root:root:root:root:root[data-palette="ice"][data-set]:not([data-sec="home"]) .race .rtagc .badge{background:var(--lime);color:var(--lime-ink)}
+:root:root:root:root:root[data-palette="ice"][data-set]:not([data-sec="home"]) .stages button[aria-pressed="true"]{box-shadow:inset 0 5px 0 var(--lime)}
+
+/* dark mode in the same two colours */
+:root:root[data-palette="sky"][data-mode="dark"]{--ink:#0C1230;--page:#0C1230;--bg:#131B42;--alt:#1C2655;--pop:#C8E64C;--pop-ink:#151C02;--accent:#C8E64C;--on:#151C02;--data:#C8E64C;--two:#93A8F0;--k1:#1C2655;--k3:#93A8F0;--hi:color-mix(in srgb,#C8E64C 16%,#131B42);--lg-r:#C8E64C}
+:root:root[data-palette="sky"][data-mode="dark"] body{background:#0C1230}
+</style>
+<script>
+(()=>{const r=document.documentElement;r.dataset.set='volt';r.dataset.layout='current';r.setAttribute('data-block','');
+const app=document.getElementById('app'),sec=()=>{const h=route;r.dataset.sec=/^(r-|riders)/.test(h)?'riders':/^(t-|teams)/.test(h)?'teams':!h||h==='home'?'home':document.querySelector('#app .hero')?'home':'races'};
+new MutationObserver(()=>{sec();sourceNote(route)}).observe(app,{childList:true});sourceNote(route);addEventListener('hashchange',sec);sec()})();
+</script>
+<style>:root:root:root:root #app section#stages{padding-block:48px 0!important}:root:root:root:root #app :is(section#results,section#start){padding-block:48px 56px!important}</style>
+<style>:root:root:root:root[data-sec="riders"] #app .tabs~.wrap>section{padding-top:48px!important}</style>
+<style>
+:root:root:root:root:root[data-set] #app i.w{background:var(--lime)!important}
+:root:root:root:root:root[data-set] #app i.o{background:#2347C5!important}
+:root:root:root:root:root[data-set] #app b.w{color:#566B0C!important}
+:root:root:root:root:root[data-set] #app b.o{color:#2347C5!important}
+:root:root:root:root:root[data-set][data-mode="dark"] #app i.o{background:#7089EE!important}
+:root:root:root:root:root[data-set][data-mode="dark"] #app b.w{color:#C8E64C!important}
+:root:root:root:root:root[data-set][data-mode="dark"] #app b.o{color:#93A8FF!important}
+</style>
+<style>:root:root:root:root:root:root[data-palette][data-set][data-sec="riders"] #app .band .rgroup .facts>div:first-child b{display:block;width:max-content;background:#C8E64C!important;color:#151C02!important;border-radius:10px;padding:0 .22em}</style>
+<style>
+:root:root:root:root:root:root[data-palette][data-set][data-sec="riders"] #app .band .rgroup .facts>div+div b{color:#121621!important}
+:root:root:root:root:root:root[data-palette][data-set][data-sec="riders"][data-mode="dark"] #app .band .rgroup .facts>div+div b{color:#fff!important}
+</style>
+<style>
+@media (min-width:700px){
+:root:root:root:root:root[data-palette][data-sec="riders"] #app .band .wrap:has(>.rsum){display:grid!important;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:clamp(20px,3vw,48px)}
+:root:root:root:root:root[data-palette][data-sec="riders"] #app .band .wrap>.rsum{width:auto!important;margin:0!important;flex-wrap:nowrap;gap:18px clamp(24px,3vw,48px)}
+:root:root:root:root:root[data-palette][data-sec="riders"] #app .band .wrap:has(>.rsum) h1{font-size:clamp(34px,5.4vw,76px)!important}
+}
+:root:root:root:root:root[data-palette][data-sec="riders"] #app .band .wrap>.rsum{display:flex;flex-direction:row;flex-wrap:nowrap}
+:root:root:root:root:root[data-palette][data-sec="riders"] #app .band .wrap>.rsum .rgroup{width:auto;min-width:0}
+@media (max-width:1099px){
+:root:root:root:root:root[data-palette][data-sec="riders"] #app .band .wrap>.rsum{gap:14px 18px}
+:root:root:root:root:root[data-palette][data-sec="riders"] #app .band .wrap>.rsum .facts>div{padding-inline:9px;font-size:11px;white-space:nowrap}
+:root:root:root:root:root[data-palette][data-sec="riders"] #app .band .wrap>.rsum .facts>div:first-child{padding-left:0}
+:root:root:root:root:root[data-palette][data-sec="riders"] #app .band .wrap>.rsum .facts b{font-size:24px!important}
+:root:root:root:root:root[data-palette][data-sec="riders"] #app .band .wrap>.rsum h2{font-size:13px!important;white-space:nowrap}
+:root:root:root:root:root[data-palette][data-sec="riders"] #app .band .wrap>.rsum h2 small{white-space:normal;font-size:11px}
+:root:root:root:root:root[data-palette][data-sec="riders"] #app .band .wrap:has(>.rsum) h1{font-size:clamp(30px,4.4vw,48px)!important}
+:root:root:root:root:root[data-palette][data-sec="riders"] #app .band .wrap:has(>.rsum) .rid{gap:12px}
+:root:root:root:root:root[data-palette][data-sec="riders"] #app .band .wrap:has(>.rsum) .rid .face{width:52px;height:52px;font-size:17px}
+}
+@media (max-width:699px){
+:root:root:root:root:root[data-palette][data-sec="riders"] #app .band .wrap>.rsum{width:100%;justify-content:flex-start;gap:14px}
+:root:root:root:root:root[data-palette][data-sec="riders"] #app .band .wrap>.rsum .rgroup{flex:1 1 0}
+:root:root:root:root:root[data-palette][data-sec="riders"] #app .band .wrap>.rsum .facts{flex-wrap:nowrap}
+:root:root:root:root:root[data-palette][data-sec="riders"] #app .band .wrap>.rsum .facts>div{padding-inline:6px}
+:root:root:root:root:root[data-palette][data-sec="riders"] #app .band .wrap>.rsum .facts>div:first-child{padding-left:0}
+:root:root:root:root:root[data-palette][data-sec="riders"] #app .band .wrap>.rsum .facts b{font-size:21px!important}
+:root:root:root:root:root[data-palette][data-sec="riders"] #app .band .wrap:has(>.rsum) h1{font-size:clamp(34px,10vw,48px)!important}
+}
+</style>
+<style>
+:root:root:root:root:root:root[data-palette][data-sec="riders"] #app .band .wrap>.rsum{gap:16px 32px}
+:root:root:root:root:root:root[data-palette][data-sec="riders"] #app .band .wrap>.rsum .facts>div{padding-inline:16px!important;font-size:12.5px}
+:root:root:root:root:root:root[data-palette][data-sec="riders"] #app .band .wrap>.rsum .facts>div:first-child{padding-left:0!important}
+:root:root:root:root:root:root[data-palette][data-sec="riders"] #app .band .wrap>.rsum .facts b{font-size:29px!important;line-height:1.25}
+:root:root:root:root:root:root[data-palette][data-sec="riders"] #app .band .wrap>.rsum h2{font-size:15px!important;margin-bottom:8px}
+:root:root:root:root:root:root[data-palette][data-sec="riders"] #app .band .wrap>.rsum h2 small{font-size:12px}
+@media (max-width:1099px){:root:root:root:root:root:root[data-palette][data-sec="riders"] #app .band .wrap>.rsum{gap:12px 18px}:root:root:root:root:root:root[data-palette][data-sec="riders"] #app .band .wrap>.rsum .facts>div{padding-inline:9px!important;font-size:11.5px}:root:root:root:root:root:root[data-palette][data-sec="riders"] #app .band .wrap>.rsum .facts b{font-size:23px!important}:root:root:root:root:root:root[data-palette][data-sec="riders"] #app .band .wrap>.rsum h2{font-size:13.5px!important}:root:root:root:root:root:root[data-palette][data-sec="riders"] #app .band .wrap>.rsum h2 small{font-size:11px}}@media (max-width:480px){:root:root:root:root:root:root[data-palette][data-sec="riders"] #app .band .wrap>.rsum .facts>div{padding-inline:5px!important}}
+</style>
+<style>:root:root:root:root[data-palette]:not([data-mode="dark"]) body{background-image:linear-gradient(#EBEFFC,#EBEFFC)!important;background-repeat:no-repeat!important;background-size:100% 220px!important;background-position:0 0!important}</style>
+<style>:root:root:root:root #app .tag.maybe{font-size:10px;line-height:1.3;padding:0 6px;font-weight:600}</style>
+<style>:root:root:root:root:root #app .tag.maybe{font-size:11px;line-height:1.35;padding:0 7px}:root:root:root:root:root #app .lineup .ent .tag.maybe{display:table;margin:1px 0 0!important}:root:root:root:root:root #app .lineup .ent>span:first-of-type{line-height:1.25}</style>
+<style>:root:root:root:root:root #app .race .favs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 16px;align-items:center;justify-items:start}:root:root:root:root:root #app .race .favs .fav{min-width:0;margin:0}@media(max-width:420px),(min-width:761px) and (max-width:1099px){:root:root:root:root:root #app .race .favs{grid-template-columns:minmax(0,1fr)}}</style>
+<style>:root:root:root:root:root:root #app .race .favs{column-gap:6px}:root:root:root:root:root:root #app .race .favs .fav{gap:6px}:root:root:root:root:root:root #app .race .favs .fav b{font-size:13px;letter-spacing:-.005em}</style>
+<style>
+#app .rbio{margin-top:28px;margin-bottom:28px}
+#app .pcard{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:24px 48px;padding:24px 28px;border:1px solid var(--line);border-radius:20px;background:var(--bg)}
+#app .pcard h2{font-size:18px!important;margin:0 0 14px!important;line-height:1.2;letter-spacing:-.01em}
+#app .pcard h2::after{content:none!important}
+#app .pcard dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 20px;margin:0}
+#app .pcard dt{font-size:12px;color:var(--muted);margin-bottom:2px}
+#app .pcard dd{margin:0;font-size:22px;font-weight:700;line-height:1.2;letter-spacing:-.01em;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+#app .pcard .none dd:not(.x){font-size:16px;line-height:1.65}
+#app .pcard dd.x{font-variant-numeric:normal;font-size:12px;font-weight:400;color:var(--muted);letter-spacing:0;margin-top:2px}
+#app .pcard ol{list-style:none;margin:0;padding:0}
+#app .pcard li{display:grid;grid-template-columns:14px 86px minmax(0,1fr);gap:10px;align-items:baseline;padding:7px 0;font-size:14px}
+#app .pcard li::before{content:"";width:10px;height:10px;border-radius:50%;border:2px solid var(--line);box-sizing:border-box}
+#app .pcard li.now::before{background:#C8E64C;border-color:#C8E64C}
+#app .pcard li span{color:var(--muted);font-variant-numeric:tabular-nums}
+#app .pcard li b{font-weight:650}
+#app .rbio .note{margin:10px 4px 0}
+@media(max-width:899px){#app .pcard{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){#app .pcard{padding:18px}#app .pcard dl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<style>
+#app .rbio{--t0:#17286E;--t1:#2347C5;--t2:#5C7AE6;--t3:#93A8F0;--t4:#BFCBF8}
+:root[data-mode=dark] #app .rbio{--t0:#4A63C9;--t1:#7089EE;--t2:#93A8FF;--t3:#B9C7FF;--t4:#DCE3FF}
+#app .pcard{grid-template-columns:minmax(0,1fr);border:0;background:none;padding:0;gap:30px}
+#app .pcard h2{display:none}
+#app .pcard dl{display:flex;flex-wrap:wrap;gap:16px 0}
+#app .pcard dl>div{flex:1 1 140px;border-left:1px solid var(--line);padding:0 18px}
+#app .pcard dl>div:first-child{border-left:0;padding-left:0}
+#app .pcard ol{display:none}
+#app .pline{display:flex;gap:4px}
+#app .pline>div{flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:2px;overflow-wrap:anywhere}
+#app .pline i{height:12px;border-radius:6px;background:var(--c);margin-bottom:8px;transform-origin:left;animation:pgrow .6s cubic-bezier(.22,1,.36,1) both;animation-delay:calc(var(--i)*70ms)}
+#app .pline>div.now i{background:#C8E64C}
+#app .pline b{font-size:14px;line-height:1.3}
+#app .pline span{font-size:12px;color:var(--muted)}
+#app .pcard li::before{background:var(--c);border-color:var(--c)}
+#app .pcard li.now::before{background:#C8E64C;border-color:#C8E64C}
+:root:root:root #app .rbio .note{font-size:10px!important;line-height:1.5;margin:4px 0 0!important;opacity:.85}
+@keyframes pgrow{from{transform:scaleX(0)}}
+@media(prefers-reduced-motion:reduce){#app .pline i{animation:none}}
+@media(max-width:700px){#app .pline{display:none}#app .pcard ol{display:block}#app .pcard dl>div{flex-basis:40%;border-left:0;padding:0}}
+</style>
+<style>:root:root:root #app .rbio .pcard{padding:0!important;margin:0!important}:root:root:root #app .rbio .note{margin:4px 0 0!important;padding:0!important}</style>
+<style>:root:root:root #app .rbio .pline b{font-size:13px;line-height:1.3;padding-right:0}</style>
+<style>:root:root:root:root:root:root footer.wrap.note{padding-block:26px!important;margin-block:0!important}</style>

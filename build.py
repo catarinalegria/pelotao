@@ -45,7 +45,15 @@ def photos():
 
 data["photos"] = photos()
 payload = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
-page = (ROOT / "src" / "page.html").read_text(encoding="utf-8").replace("__DATA__", payload)
+def snapshot(name):
+    """Hand-checked files the daily update does not touch: announced 2027 riders and rider profiles."""
+    text = json.dumps(json.loads((ROOT / "data" / name).read_text(encoding="utf-8")), ensure_ascii=False, separators=(",", ":"))
+    return text.replace("<", "\\u003c")
+
+
+page = (ROOT / "src" / "page.html").read_text(encoding="utf-8")
+page = page.replace("__ANNOUNCED__", snapshot("announced.json")).replace("__BIO__", snapshot("bios.json"))
+page = page.replace("__DATA__", payload)
 head = ('<!doctype html>\n<html lang="en">\n<meta charset="utf-8">\n'
         '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">\n'
         '<style>*,*::before,*::after{box-sizing:border-box}body{margin:0}</style>\n')

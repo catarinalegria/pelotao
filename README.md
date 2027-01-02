@@ -4,6 +4,7 @@
 
 - `src/page.html`: the site
 - `data/*.json`: all the data
+- `data/announced.json`, `data/bios.json`: announced 2027 riders and rider profiles (Wikidata, UCI ranking), a snapshot of 2 January 2027 that the daily update does not refresh
 - `update.py`: daily data update; new results, announced routes and Grand Tour startlists from Wikipedia, headlines from Cyclingnews (`--backtest 2026` compares results without writing)
 - `test_update.py`: offline tests for it
 - `photos/`: rider photos (see `photos/README.md`)
